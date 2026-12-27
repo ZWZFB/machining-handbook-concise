@@ -1,0 +1,68 @@
+[
+  {
+    "formula_id": "HF-p81-1",
+    "name": "可转位车刀刀尖高度与刀杆高度关系式",
+    "formula_latex": "h_1 = h",
+    "formula_plain": "h1 = h",
+    "symbols": [
+      {
+        "symbol": "h_1",
+        "meaning": "刀尖高度（公差 js14）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "h",
+        "meaning": "刀杆高度（公差 h13）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "适用于表3.1-3(1) 可转位车刀（GB/T 5343.2—2007），h = 8、10、12、16、20、25、32、40、50 mm",
+    "book_page": 81,
+    "pdf_page": 89,
+    "modules": ["M3"]
+  },
+  {
+    "formula_id": "HF-p81-2",
+    "name": "可转位车刀方形柄部宽度关系式",
+    "formula_latex": "b = h",
+    "formula_plain": "b = h",
+    "symbols": [
+      {
+        "symbol": "b",
+        "meaning": "刀杆宽度（公差 h13）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "h",
+        "meaning": "刀杆高度（公差 h13）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "适用于表3.1-3(1) 可转位车刀方形刀杆柄部（GB/T 5343.2—2007），h = 8、10、12、16、20、25、32、40、50 mm",
+    "book_page": 81,
+    "pdf_page": 89,
+    "modules": ["M3"]
+  },
+  {
+    "formula_id": "HF-p81-3",
+    "name": "可转位车刀矩形柄部宽度关系式",
+    "formula_latex": "b = 0.8h",
+    "formula_plain": "b = 0.8h",
+    "symbols": [
+      {
+        "symbol": "b",
+        "meaning": "刀杆宽度（公差 h13，取标准系列圆整值）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "h",
+        "meaning": "刀杆高度（公差 h13）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "适用于表3.1-3(1) 可转位车刀矩形刀杆柄部（GB/T 5343.2—2007），h = 10、12、16、20、25、32、40、50 mm（h=8 时该项空白；表列 b 值按优先数系列圆整，如 h=12 取 b=10、h=16 取 b=12）",
+    "book_page": 81,
+    "pdf_page": 89,
+    "modules": ["M3"]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "formula_id": "HF-p148-1",
+    "name": "碗形直齿插齿刀原始截面分度圆齿厚",
+    "formula_latex": "s = \\frac{m\\pi}{2}",
+    "formula_plain": "分度圆齿厚 = mπ/2",
+    "symbols": [
+      {
+        "symbol": "m",
+        "meaning": "模数",
+        "unit": "mm"
+      },
+      {
+        "symbol": "π",
+        "meaning": "圆周率",
+        "unit": "无量纲"
+      }
+    ],
+    "conditions": "表3.1-56 注2：碗形直齿插齿刀原始截面中，公称分度圆直径 50mm、75mm 时齿顶高系数为 1.25；公称分度圆直径 125mm 时齿顶高系数为 1.3；公称分度圆直径 100mm 时，m≤4 齿顶高系数为 1.25，m>4 齿顶高系数为 1.3。注：原文未给出齿厚符号，此处以 s 示意。",
+    "book_page": 148,
+    "pdf_page": 156,
+    "modules": [
+      "M3"
+    ]
+  },
+  {
+    "formula_id": "HF-p148-2",
+    "name": "锥柄直齿插齿刀原始截面分度圆齿厚",
+    "formula_latex": "s = \\frac{m\\pi}{2}",
+    "formula_plain": "分度圆齿厚 = mπ/2",
+    "symbols": [
+      {
+        "symbol": "m",
+        "meaning": "模数",
+        "unit": "mm"
+      },
+      {
+        "symbol": "π",
+        "meaning": "圆周率",
+        "unit": "无量纲"
+      }
+    ],
+    "conditions": "表3.1-57 注：锥柄直齿插齿刀原始截面中，齿顶高系数等于 1.25。注：原文未给出齿厚符号，此处以 s 示意。",
+    "book_page": 148,
+    "pdf_page": 156,
+    "modules": [
+      "M3"
+    ]
+  }
+]

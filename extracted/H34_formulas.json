@@ -1,0 +1,26 @@
+[
+  {
+    "formula_id": "HF-p82-1",
+    "name": "D型圆形刀片刀杆头部最小长度（脚注1）",
+    "formula_latex": "l_{2\\min} = 1.5d",
+    "formula_plain": "l2min = 1.5d",
+    "symbols": [
+      {
+        "symbol": "l2min",
+        "meaning": "刀杆头部最小长度",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "d",
+        "meaning": "圆形刀片直径（表中标作 d (代号)）",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "适用于书 p.82“4. 优先采用的推荐刀杆（续）”中代号 D 的圆形刀片刀杆（D-2 简图脚注 1)）；原文未注明尺寸单位（机械图样常规为 mm）。",
+    "book_page": 82,
+    "pdf_page": 90,
+    "modules": [
+      "M3"
+    ]
+  }
+]

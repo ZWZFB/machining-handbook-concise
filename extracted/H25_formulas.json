@@ -1,0 +1,530 @@
+[
+  {
+    "formula_id": "HF-p271-1",
+    "name": "粗镗孔切削深度计算（φ65^{+0.19}_0 mm 示例）",
+    "formula_latex": "a_{\\text{p}} = \\frac{65 - 62}{2}\\,\\text{mm} = 1.5\\,\\text{mm}",
+    "formula_plain": "a_p = (65 - 62) / 2 mm = 1.5 mm",
+    "symbols": [
+      {"symbol": "a_p", "meaning": "切削深度", "unit": "mm"}
+    ],
+    "conditions": "工序Ⅰ（7.7.1）粗镗孔 φ65^{+0.19}_0 mm，YT5硬质合金直径20mm圆形镗刀，粗镗前孔径62mm",
+    "book_page": 271,
+    "pdf_page": 279,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p271-2",
+    "name": "粗镗孔切削速度计算公式（引自表1.27*）",
+    "formula_latex": "v = \\frac{C_v}{T^m a_{\\text{p}}^{x_v} f^{y_v}} k_v",
+    "formula_plain": "v = (C_v / (T^m * a_p^x_v * f^y_v)) * k_v",
+    "symbols": [
+      {"symbol": "v", "meaning": "切削速度", "unit": "m/min"},
+      {"symbol": "C_v", "meaning": "切削速度系数", "unit": "原文未注单位"},
+      {"symbol": "T", "meaning": "刀具耐用度", "unit": "min"},
+      {"symbol": "m", "meaning": "耐用度指数", "unit": "原文未注单位"},
+      {"symbol": "a_p", "meaning": "切削深度", "unit": "mm"},
+      {"symbol": "x_v", "meaning": "切削深度指数", "unit": "原文未注单位"},
+      {"symbol": "f", "meaning": "进给量", "unit": "mm/r"},
+      {"symbol": "y_v", "meaning": "进给量指数", "unit": "原文未注单位"},
+      {"symbol": "k_v", "meaning": "切削速度修正系数", "unit": "原文未注单位"}
+    ],
+    "conditions": "引用《切削用量简明手册》表1.27*；本例代入 C_v=291, m=0.2, x_v=0.15, y_v=0.2, T=60min, a_p=1.5mm, f=0.2mm/r, k_v=0.9×0.8×0.65=0.468，得 v=78m/min",
+    "book_page": 271,
+    "pdf_page": 279,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p271-3",
+    "name": "主轴转速换算公式",
+    "formula_latex": "n = \\frac{1000 v}{\\pi D}",
+    "formula_plain": "n = 1000 * v / (pi * D)",
+    "symbols": [
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/min"},
+      {"symbol": "v", "meaning": "切削速度", "unit": "m/min"},
+      {"symbol": "D", "meaning": "加工孔径（或工件直径）", "unit": "mm"}
+    ],
+    "conditions": "本例代入 v=78m/min, D=65mm，得 n=382r/min，按C620-1机床选 n=370r/min",
+    "book_page": 271,
+    "pdf_page": 279,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p271-4",
+    "name": "粗车外圆基本时间公式（引自表6.2-1）",
+    "formula_latex": "T_{\\text{j1}} = \\frac{L}{fn} i = \\frac{l + l_1 + l_2 + l_3}{fn} i",
+    "formula_plain": "T_j1 = (L / (f * n)) * i = ((l + l_1 + l_2 + l_3) / (f * n)) * i",
+    "symbols": [
+      {"symbol": "T_j1", "meaning": "粗车外圆φ91.5mm基本时间", "unit": "s"},
+      {"symbol": "L", "meaning": "刀具总行程长度", "unit": "mm"},
+      {"symbol": "l", "meaning": "加工表面长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "l_3", "meaning": "附加长度", "unit": "mm"},
+      {"symbol": "f", "meaning": "进给量", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/s"},
+      {"symbol": "i", "meaning": "走刀次数", "unit": "原文未注单位"}
+    ],
+    "conditions": "引用表6.2-1；本例 l=20mm, l_1=2mm, l_2=0, l_3=0, f=0.65mm/r, n=2.0r/s, i=1，得 T_j1=17s（保留SI单位r/s、s）",
+    "book_page": 271,
+    "pdf_page": 279,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p271-5",
+    "name": "车外圆切入长度计算公式",
+    "formula_latex": "l_1 = \\frac{a_{\\text{p}}}{\\tan \\kappa_{\\text{r}}} + (2 \\sim 3)",
+    "formula_plain": "l_1 = a_p / tan(kappa_r) + (2 ~ 3)",
+    "symbols": [
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "a_p", "meaning": "切削深度", "unit": "mm"},
+      {"symbol": "κ_r", "meaning": "车刀主偏角", "unit": "°"}
+    ],
+    "conditions": "本例 κ_r=90°，取 l_1=2mm",
+    "book_page": 271,
+    "pdf_page": 279,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p272-1",
+    "name": "粗车外圆φ118.5^0_{-0.54}mm基本时间公式",
+    "formula_latex": "T_{\\text{j2}} = \\frac{l + l_1 + l_2 + l_3}{fn} i",
+    "formula_plain": "T_j2 = ((l + l_1 + l_2 + l_3) / (f * n)) * i",
+    "symbols": [
+      {"symbol": "T_j2", "meaning": "粗车外圆φ118.5mm基本时间", "unit": "s"},
+      {"symbol": "l", "meaning": "加工表面长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "l_3", "meaning": "附加长度", "unit": "mm"},
+      {"symbol": "f", "meaning": "进给量", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/s"},
+      {"symbol": "i", "meaning": "走刀次数", "unit": "原文未注单位"}
+    ],
+    "conditions": "本例 l=14.4mm, l_1=0, l_2=4mm, l_3=0, f=0.65mm/r, n=2.0r/s, i=1，得 T_j2=15s（计算值14.15s，原书取15s）",
+    "book_page": 272,
+    "pdf_page": 280,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p272-2",
+    "name": "粗车端面基本时间公式",
+    "formula_latex": "T_{\\text{j3}} = \\frac{L}{fn} i,\\quad L = \\frac{d - d_1}{2} + l_1 + l_2 + l_3",
+    "formula_plain": "T_j3 = (L / (f * n)) * i, L = (d - d_1) / 2 + l_1 + l_2 + l_3",
+    "symbols": [
+      {"symbol": "T_j3", "meaning": "粗车端面基本时间", "unit": "s"},
+      {"symbol": "L", "meaning": "刀具总行程长度", "unit": "mm"},
+      {"symbol": "d", "meaning": "端面外径", "unit": "mm"},
+      {"symbol": "d_1", "meaning": "端面内径", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "l_3", "meaning": "附加长度", "unit": "mm"},
+      {"symbol": "f", "meaning": "进给量", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/s"},
+      {"symbol": "i", "meaning": "走刀次数", "unit": "原文未注单位"}
+    ],
+    "conditions": "本例 d=94mm, d_1=62mm, l_1=2mm, l_2=4mm, l_3=0, f=0.52mm/r, n=2.0r/s, i=1，得 T_j3=22s（计算值21.15s，原书取22s）",
+    "book_page": 272,
+    "pdf_page": 280,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p272-3",
+    "name": "粗车台阶面基本时间公式（原文分子印作小写l）",
+    "formula_latex": "T_{\\text{j4}} = \\frac{l}{fn} i,\\quad L = \\frac{d - d_1}{2} + l_1 + l_2 + l_3",
+    "formula_plain": "T_j4 = (l / (f * n)) * i, L = (d - d_1) / 2 + l_1 + l_2 + l_3",
+    "symbols": [
+      {"symbol": "T_j4", "meaning": "粗车台阶面基本时间", "unit": "s"},
+      {"symbol": "l", "meaning": "原文印作小写l（疑为总行程长度L之排印误）", "unit": "mm"},
+      {"symbol": "L", "meaning": "刀具总行程长度", "unit": "mm"},
+      {"symbol": "d", "meaning": "台阶面外径", "unit": "mm"},
+      {"symbol": "d_1", "meaning": "台阶面内径", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "l_3", "meaning": "附加长度", "unit": "mm"},
+      {"symbol": "f", "meaning": "进给量", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/s"},
+      {"symbol": "i", "meaning": "走刀次数", "unit": "原文未注单位"}
+    ],
+    "conditions": "本例 d=121mm, d_1=91.5mm, l_1=0, l_2=4mm, l_3=0, f=0.52mm/r, n=2.0r/s, i=1，得 T_j4=(14.75+4)/(0.52×2) s=18s；原文分子印作小写l",
+    "book_page": 272,
+    "pdf_page": 280,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p272-4",
+    "name": "工序Ⅰ基本时间汇总公式",
+    "formula_latex": "T_{\\text{j}} = \\sum_{i=1}^{5} T_{\\text{j}i} = (17 + 15 + 22 + 18 + 35)\\,\\text{s} = 107\\,\\text{s}",
+    "formula_plain": "T_j = sum(i=1..5, T_ji) = (17 + 15 + 22 + 18 + 35) s = 107 s",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "工序Ⅰ总基本时间", "unit": "s"},
+      {"symbol": "T_ji", "meaning": "第i工步基本时间", "unit": "s"}
+    ],
+    "conditions": "工序Ⅰ（7.7.1）5个工步基本时间之和；第5工步粗镗原文印作主偏角x_r=45°（疑为κ_r），n=6.17r/s，T_j5=35s",
+    "book_page": 272,
+    "pdf_page": 280,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p273-1",
+    "name": "半精车外圆φ117^0_{-0.22}mm切削深度计算示例",
+    "formula_latex": "a_{\\text{p}} = \\frac{118.5 - 117}{2}\\,\\text{mm} = 0.75\\,\\text{mm}",
+    "formula_plain": "a_p = (118.5 - 117) / 2 mm = 0.75 mm",
+    "symbols": [
+      {"symbol": "a_p", "meaning": "切削深度", "unit": "mm"}
+    ],
+    "conditions": "工序Ⅲ（7.7.3）半精车外圆 φ117^0_{-0.22}mm，YT15硬质合金可转位车刀，粗车后直径118.5mm",
+    "book_page": 273,
+    "pdf_page": 281,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p273-2",
+    "name": "半精车外圆修正后切削速度计算示例",
+    "formula_latex": "v = 156 \\times 0.81 \\times 1.15\\,\\text{m/min} = 145.3\\,\\text{m/min}",
+    "formula_plain": "v = 156 * 0.81 * 1.15 m/min = 145.3 m/min",
+    "symbols": [
+      {"symbol": "v", "meaning": "修正后切削速度", "unit": "m/min"}
+    ],
+    "conditions": "按表1.10*（YT15车R_m=630~700MPa钢料、a_p≤1.4mm、f≤0.38mm/r、T=30min）得基础v=156m/min，表1.28*修正系数k_{κ_r v}=0.81、k_{Tv}=1.15，其余为1",
+    "book_page": 273,
+    "pdf_page": 281,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p273-3",
+    "name": "半精车外圆主轴转速计算示例",
+    "formula_latex": "n = \\frac{1000 \\times 145.3}{\\pi \\times 118.5} = 390\\,\\text{r/min}",
+    "formula_plain": "n = 1000 * 145.3 / (pi * 118.5) = 390 r/min",
+    "symbols": [
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/min"}
+    ],
+    "conditions": "按C620-1转速表（表4.2-8）选 n=380r/min=6.33r/s；原文写实际v=2.33m/s=141.6m/min（两者换算略有差异）",
+    "book_page": 273,
+    "pdf_page": 281,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p273-4",
+    "name": "半精镗孔φ67^{+0.074}_0 mm切削深度计算示例",
+    "formula_latex": "a_{\\text{p}} = \\frac{67 - 65}{2}\\,\\text{mm} = 1\\,\\text{mm}",
+    "formula_plain": "a_p = (67 - 65) / 2 mm = 1 mm",
+    "symbols": [
+      {"symbol": "a_p", "meaning": "切削深度", "unit": "mm"}
+    ],
+    "conditions": "工序Ⅲ（7.7.3）半精镗孔 φ67^{+0.074}_0 mm，YT15硬质合金、κ_r=45°、直径20mm圆形镗刀，T=60min",
+    "book_page": 273,
+    "pdf_page": 281,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p273-5",
+    "name": "半精镗孔切削速度计算示例",
+    "formula_latex": "v = \\frac{291}{60^{0.2} \\times 1^{0.15} \\times 0.1^{0.2}} \\times 0.9\\,\\text{m/min} = 183\\,\\text{m/min}",
+    "formula_plain": "v = 291 / (60^0.2 * 1^0.15 * 0.1^0.2) * 0.9 m/min = 183 m/min",
+    "symbols": [
+      {"symbol": "v", "meaning": "切削速度", "unit": "m/min"}
+    ],
+    "conditions": "T=60min, a_p=1mm, f=0.1mm/r，修正系数0.9",
+    "book_page": 273,
+    "pdf_page": 281,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p273-6",
+    "name": "半精镗孔主轴转速计算示例",
+    "formula_latex": "n = \\frac{1000 \\times 183}{\\pi \\times 67}\\,\\text{r/min} = 869.4\\,\\text{r/min}",
+    "formula_plain": "n = 1000 * 183 / (pi * 67) r/min = 869.4 r/min",
+    "symbols": [
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/min"}
+    ],
+    "conditions": "接下页选C620-1转速 n=760r/min=12.7r/s，实际 v=2.67m/s",
+    "book_page": 273,
+    "pdf_page": 281,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p274-1",
+    "name": "精镗孔φ68^{+0.009}_{-0.021}mm切削深度计算示例",
+    "formula_latex": "a_{\\text{p}} = \\frac{68 - 67}{2}\\,\\text{mm} = 0.5\\,\\text{mm}",
+    "formula_plain": "a_p = (68 - 67) / 2 mm = 0.5 mm",
+    "symbols": [
+      {"symbol": "a_p", "meaning": "切削深度", "unit": "mm"}
+    ],
+    "conditions": "工序Ⅳ（7.7.4）精镗孔 φ68^{+0.009}_{-0.021}mm，YT30硬质合金、κ_r=45°、直径20mm圆形镗刀，T=60min",
+    "book_page": 274,
+    "pdf_page": 282,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p274-2",
+    "name": "精镗孔切削速度计算示例（原文混排单位误）",
+    "formula_latex": "v = \\frac{291}{60^{0.2} \\times 0.5^{0.15} \\times 0.04^{0.2}} \\times 0.9 \\times 1.4\\,\\text{m/s} = 5.52\\,\\text{m/min}",
+    "formula_plain": "v = 291 / (60^0.2 * 0.5^0.15 * 0.04^0.2) * 0.9 * 1.4 m/s = 5.52 m/min",
+    "symbols": [
+      {"symbol": "v", "meaning": "切削速度", "unit": "m/min（左侧误印为m/s）"}
+    ],
+    "conditions": "原样照录：左侧印m/s、右侧印=5.52m/min，存在单位与数值排印误；按原式算得约341.48m/min（5.69m/s）",
+    "book_page": 274,
+    "pdf_page": 282,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p274-3",
+    "name": "精镗孔主轴转速计算示例（原文分子误印）",
+    "formula_latex": "n = \\frac{1000 \\times 5.52}{\\pi \\times 68}\\,\\text{r/min} = 1598.6\\,\\text{r/min}",
+    "formula_plain": "n = 1000 * 5.52 / (pi * 68) r/min = 1598.6 r/min",
+    "symbols": [
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/min"}
+    ],
+    "conditions": "原样照录：分子印作1000×5.52，但按1000×341.5/(π×68)≈1598.6r/min；根据C616A转速表（表4.2-8）选n=1400r/min=23.3r/s，实际v=4.98m/s",
+    "book_page": 274,
+    "pdf_page": 282,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p274-4",
+    "name": "精镗φ68mm孔基本时间计算示例",
+    "formula_latex": "T_{\\text{j}} = \\frac{33 + 3.5 + 4}{0.04 \\times 23.3}\\,\\text{s} = 44\\,\\text{s}",
+    "formula_plain": "T_j = (33 + 3.5 + 4) / (0.04 * 23.3) s = 44 s",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "精镗φ68mm孔基本时间", "unit": "s"}
+    ],
+    "conditions": "f=0.04mm/r, n=23.3r/s（计算值43.45s，原书取44s）",
+    "book_page": 274,
+    "pdf_page": 282,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p275-1",
+    "name": "齿轮滚刀切削速度计算公式（引自表4.10*）",
+    "formula_latex": "v = \\frac{C_v}{T^{m_v} f_{\\text{a}}^{y_v} m^{x_v}} k_v",
+    "formula_plain": "v = (C_v / (T^m_v * f_a^y_v * m^x_v)) * k_v",
+    "symbols": [
+      {"symbol": "v", "meaning": "齿轮滚刀切削速度", "unit": "m/min"},
+      {"symbol": "C_v", "meaning": "切削速度系数", "unit": "原文未注单位"},
+      {"symbol": "T", "meaning": "滚刀耐用度", "unit": "min"},
+      {"symbol": "m_v", "meaning": "耐用度指数", "unit": "原文未注单位"},
+      {"symbol": "f_a", "meaning": "工件每转滚刀轴向进给量", "unit": "mm/r"},
+      {"symbol": "y_v", "meaning": "进给量指数", "unit": "原文未注单位"},
+      {"symbol": "m", "meaning": "齿轮模数", "unit": "mm"},
+      {"symbol": "x_v", "meaning": "模数指数", "unit": "原文未注单位"},
+      {"symbol": "k_v", "meaning": "切削速度修正系数", "unit": "原文未注单位"}
+    ],
+    "conditions": "引用《切削用量简明手册》第四部分表4.10*；高速钢单头滚刀，m=2.25mm，φ63mm，C_v=364, T=240min, f_a=0.83mm/r, m_v=0.5, y_v=0.85, x_v=-0.5, k_v=0.8×0.8=0.64，得 v=26.4m/min",
+    "book_page": 275,
+    "pdf_page": 283,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p275-2",
+    "name": "滚齿切削功率计算公式（引自表4.15*）",
+    "formula_latex": "P_{\\text{c}} = \\frac{C_{P_{\\text{c}}} f^{y_{P_{\\text{c}}}} m^{x_{P_{\\text{c}}}} d^{u_{P_{\\text{c}}}} z^{q_{P_{\\text{c}}}} v}{10^3} k_{P_{\\text{c}}}",
+    "formula_plain": "P_c = (C_Pc * f^y_Pc * m^x_Pc * d^u_Pc * z^q_Pc * v / 10^3) * k_Pc",
+    "symbols": [
+      {"symbol": "P_c", "meaning": "切削功率", "unit": "kW"},
+      {"symbol": "C_Pc", "meaning": "功率系数", "unit": "原文未注单位"},
+      {"symbol": "f", "meaning": "轴向进给量", "unit": "mm/r"},
+      {"symbol": "y_Pc", "meaning": "进给量指数", "unit": "原文未注单位"},
+      {"symbol": "m", "meaning": "模数", "unit": "mm"},
+      {"symbol": "x_Pc", "meaning": "模数指数", "unit": "原文未注单位"},
+      {"symbol": "d", "meaning": "滚刀直径", "unit": "mm"},
+      {"symbol": "u_Pc", "meaning": "滚刀直径指数", "unit": "原文未注单位"},
+      {"symbol": "z", "meaning": "工件齿数", "unit": "原文未注单位"},
+      {"symbol": "q_Pc", "meaning": "齿数指数", "unit": "原文未注单位"},
+      {"symbol": "v", "meaning": "切削速度", "unit": "m/min"},
+      {"symbol": "k_Pc", "meaning": "功率修正系数", "unit": "原文未注单位"}
+    ],
+    "conditions": "引用表4.15*；Y3150滚齿机，C_Pc=124, y_Pc=0.9, x_Pc=1.7, u_Pc=-1.0, q_Pc=0, f=0.83mm/r, m=2.25mm, d=63mm, z=50, v=26.7m/min, k_Pc=1.2，得 P_c=0.21kW < P_E=3kW",
+    "book_page": 275,
+    "pdf_page": 283,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p275-3",
+    "name": "滚刀滚圆柱齿轮基本时间公式（引自表6.2-13）",
+    "formula_latex": "T_{\\text{j}} = \\frac{\\left(\\frac{B}{\\cos\\beta} + l_1 + l_2\\right) z}{q n f_{\\text{a}}}",
+    "formula_plain": "T_j = ((B / cos(beta) + l_1 + l_2) * z) / (q * n * f_a)",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "滚齿基本时间", "unit": "s"},
+      {"symbol": "B", "meaning": "齿宽", "unit": "mm"},
+      {"symbol": "β", "meaning": "螺旋角", "unit": "°"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "z", "meaning": "工件齿数", "unit": "原文未注单位"},
+      {"symbol": "q", "meaning": "滚刀头数", "unit": "原文未注单位"},
+      {"symbol": "n", "meaning": "滚刀主轴转速", "unit": "r/s"},
+      {"symbol": "f_a", "meaning": "工件每转滚刀轴向进给量", "unit": "mm/r"}
+    ],
+    "conditions": "引用表6.2-13；B=12mm, β=0°, z=50, q=1, l_1=19mm, l_2=3mm, f_a=0.83mm/r；原文代入 n=1.72r/s 得 T_j=1191s（注意与前文选定n=2.25r/s不一致）",
+    "book_page": 275,
+    "pdf_page": 283,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p275-4",
+    "name": "滚齿切入长度公式",
+    "formula_latex": "l_1 = \\sqrt{h(d - h)} + (2 \\sim 3)\\,\\text{mm}",
+    "formula_plain": "l_1 = sqrt(h * (d - h)) + (2 ~ 3) mm",
+    "symbols": [
+      {"symbol": "l_1", "meaning": "滚齿切入长度", "unit": "mm"},
+      {"symbol": "h", "meaning": "全齿高（本例取5.06）", "unit": "mm"},
+      {"symbol": "d", "meaning": "滚刀直径", "unit": "mm"}
+    ],
+    "conditions": "本例代入 h=5.06mm, d=63mm，取+2mm，得 l_1=19mm",
+    "book_page": 275,
+    "pdf_page": 283,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p276-1",
+    "name": "铣削切削速度计算公式（引自表3.27*）",
+    "formula_latex": "v = \\frac{C_v d^{q_v}}{T^m a_{\\text{p}}^{x_v} f_z^{y_v} a_{\\text{e}}^{u_v} z^{P_v}} k_v",
+    "formula_plain": "v = (C_v * d^q_v / (T^m * a_p^x_v * f_z^y_v * a_e^u_v * z^P_v)) * k_v",
+    "symbols": [
+      {"symbol": "v", "meaning": "铣削切削速度", "unit": "m/min"},
+      {"symbol": "C_v", "meaning": "切削速度系数", "unit": "原文未注单位"},
+      {"symbol": "d", "meaning": "铣刀直径", "unit": "mm"},
+      {"symbol": "q_v", "meaning": "铣刀直径指数", "unit": "原文未注单位"},
+      {"symbol": "T", "meaning": "铣刀耐用度", "unit": "min"},
+      {"symbol": "m", "meaning": "耐用度指数", "unit": "原文未注单位"},
+      {"symbol": "a_p", "meaning": "铣削深度", "unit": "mm"},
+      {"symbol": "x_v", "meaning": "铣削深度指数", "unit": "原文未注单位"},
+      {"symbol": "f_z", "meaning": "每齿进给量", "unit": "mm/z"},
+      {"symbol": "y_v", "meaning": "每齿进给量指数", "unit": "原文未注单位"},
+      {"symbol": "a_e", "meaning": "铣削宽度", "unit": "mm"},
+      {"symbol": "u_v", "meaning": "铣削宽度指数", "unit": "原文未注单位"},
+      {"symbol": "z", "meaning": "铣刀齿数", "unit": "原文未注单位"},
+      {"symbol": "P_v", "meaning": "铣刀齿数指数（原文印作大写P）", "unit": "原文未注单位"},
+      {"symbol": "k_v", "meaning": "切削速度修正系数", "unit": "原文未注单位"}
+    ],
+    "conditions": "引用《切削用量简明手册》表3.27*；工序Ⅵ粗铣槽，高速钢错齿三面刃铣刀，C_v=48, q_v=0.25, x_v=0.1, y_v=0.2, u_v=0.3, P_v=0.1, m=0.2, T=120min, a_p=13mm, f_z=0.07mm/z, a_e=13mm, z=20, d=125mm, k_v=1.0，得 v=27.86m/min",
+    "book_page": 276,
+    "pdf_page": 284,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p276-2",
+    "name": "工作台每分钟进给量计算示例",
+    "formula_latex": "f_{\\text{Mz}} = 0.07 \\times 20 \\times 60\\,\\text{mm/min} = 84\\,\\text{mm/min}",
+    "formula_plain": "f_Mz = 0.07 * 20 * 60 mm/min = 84 mm/min",
+    "symbols": [
+      {"symbol": "f_Mz", "meaning": "工作台每分钟进给量", "unit": "mm/min"}
+    ],
+    "conditions": "f_z=0.07mm/z, z=20, n=60r/min；按X62进给量表（表4.2-40）选 f_Mz=75mm/min",
+    "book_page": 276,
+    "pdf_page": 284,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p276-3",
+    "name": "实际每齿进给量反算示例",
+    "formula_latex": "f_z = \\frac{75}{20 \\times 60}\\,\\text{mm/z} = 0.063\\,\\text{mm/z}",
+    "formula_plain": "f_z = 75 / (20 * 60) mm/z = 0.063 mm/z",
+    "symbols": [
+      {"symbol": "f_z", "meaning": "实际每齿进给量", "unit": "mm/z"}
+    ],
+    "conditions": "按已选 X62 进给量 f_Mz=75mm/min、z=20、n=60r/min 反算",
+    "book_page": 276,
+    "pdf_page": 284,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p276-4",
+    "name": "铣削功率计算公式（引自表3.28*）",
+    "formula_latex": "P_{\\text{c}} = \\frac{F_{\\text{c}} v}{1000}",
+    "formula_plain": "P_c = F_c * v / 1000",
+    "symbols": [
+      {"symbol": "P_c", "meaning": "铣削功率", "unit": "kW"},
+      {"symbol": "F_c", "meaning": "铣削力", "unit": "N"},
+      {"symbol": "v", "meaning": "实际切削速度", "unit": "m/s"}
+    ],
+    "conditions": "引用表3.28*；本例代入 F_c=2076.8N, v=0.39m/s，得 P_c=0.81kW < 7.5kW",
+    "book_page": 276,
+    "pdf_page": 284,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p276-5",
+    "name": "铣削力计算公式（引自表3.28*，原文分母排印误）",
+    "formula_latex": "F_{\\text{c}} = \\frac{C_F a_{\\text{p}}^{x_F} f_z^{y_F} a_{\\text{e}}^{u_F} z}{d^{q_F} n W_F} k_{F_{\\text{c}}}",
+    "formula_plain": "F_c = (C_F * a_p^x_F * f_z^y_F * a_e^u_F * z / (d^q_F * n * W_F)) * k_Fc",
+    "symbols": [
+      {"symbol": "F_c", "meaning": "铣削力", "unit": "N"},
+      {"symbol": "C_F", "meaning": "铣削力系数", "unit": "原文未注单位"},
+      {"symbol": "a_p", "meaning": "铣削深度", "unit": "mm"},
+      {"symbol": "x_F", "meaning": "铣削深度指数", "unit": "原文未注单位"},
+      {"symbol": "f_z", "meaning": "每齿进给量", "unit": "mm/z"},
+      {"symbol": "y_F", "meaning": "每齿进给量指数", "unit": "原文未注单位"},
+      {"symbol": "a_e", "meaning": "铣削宽度", "unit": "mm"},
+      {"symbol": "u_F", "meaning": "铣削宽度指数", "unit": "原文未注单位"},
+      {"symbol": "z", "meaning": "铣刀齿数", "unit": "原文未注单位"},
+      {"symbol": "d", "meaning": "铣刀直径", "unit": "mm"},
+      {"symbol": "q_F", "meaning": "铣刀直径指数", "unit": "原文未注单位"},
+      {"symbol": "n", "meaning": "主轴转速", "unit": "r/min"},
+      {"symbol": "W_F", "meaning": "转速指数（原文落至基线误印为乘项）", "unit": "原文未注单位"},
+      {"symbol": "k_Fc", "meaning": "铣削力修正系数", "unit": "原文未注单位"}
+    ],
+    "conditions": "引用表3.28*；原文分母印作d^{q_F} n W_F，代入式分母印作125^{0.86}×60°（疑为n^{W_F}与60^0之排印误）；C_F=650, x_F=1.0, y_F=0.72, u_F=0.86, W_F=0, q_F=0.86, a_p=13mm, f_z=0.063mm/z, a_e=13mm, z=20, d=125mm, n=60r/min, k_Fc=0.63，得 F_c=2076.8N",
+    "book_page": 276,
+    "pdf_page": 284,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p277-1",
+    "name": "三面刃铣刀铣槽基本时间公式（引自表6.2-7）",
+    "formula_latex": "T_{\\text{j}} = \\frac{l + l_1 + l_2}{f_{\\text{Mz}}} i",
+    "formula_plain": "T_j = ((l + l_1 + l_2) / f_Mz) * i",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "铣槽基本时间", "unit": "min（可换算为s）"},
+      {"symbol": "l", "meaning": "铣削行程长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "f_Mz", "meaning": "工作台每分钟进给量", "unit": "mm/min"},
+      {"symbol": "i", "meaning": "槽数（走刀次数）", "unit": "原文未注单位"}
+    ],
+    "conditions": "引用表6.2-7；工序Ⅵ粗铣槽，l=7.5mm, l_1=40mm, l_2=4mm, f_Mz=75mm/min, i=4，得 T_j=2.75min=165s",
+    "book_page": 277,
+    "pdf_page": 285,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p277-2",
+    "name": "铣槽切入长度公式",
+    "formula_latex": "l_1 = \\sqrt{a_{\\text{e}}(d - a_{\\text{e}})} + (1 \\sim 3)",
+    "formula_plain": "l_1 = sqrt(a_e * (d - a_e)) + (1 ~ 3)",
+    "symbols": [
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "a_e", "meaning": "铣削宽度（原文此处按切深代入）", "unit": "mm"},
+      {"symbol": "d", "meaning": "铣刀直径", "unit": "mm"}
+    ],
+    "conditions": "本例 a_e=13mm, d=125mm，得 l_1=40mm",
+    "book_page": 277,
+    "pdf_page": 285,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p277-3",
+    "name": "半精铣槽每齿进给量换算示例",
+    "formula_latex": "f_z = \\frac{0.6}{20}\\,\\text{mm/z} = 0.03\\,\\text{mm/z}",
+    "formula_plain": "f_z = 0.6 / 20 mm/z = 0.03 mm/z",
+    "symbols": [
+      {"symbol": "f_z", "meaning": "每齿进给量", "unit": "mm/z"}
+    ],
+    "conditions": "工序Ⅶ（7.7.7）半精铣槽，Ra3.2μm，表3.3*查得 f_r=0.5~1.2mm/r，取 f_r=0.6mm/r，铣刀齿数 z=20",
+    "book_page": 277,
+    "pdf_page": 285,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p277-4",
+    "name": "半精铣槽基本时间计算示例",
+    "formula_latex": "T_{\\text{j}} = \\left(\\frac{7.5 + 43 + 4}{95} \\times 4\\right)\\text{min} = 2.3\\,\\text{min} = 138\\,\\text{s}",
+    "formula_plain": "T_j = ((7.5 + 43 + 4) / 95 * 4) min = 2.3 min = 138 s",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "半精铣槽基本时间", "unit": "s（并列min）"}
+    ],
+    "conditions": "工序Ⅶ（7.7.7）半精铣槽，d=125mm, L=16mm, D=32mm, z=20, f_Mz=95mm/min, i=4",
+    "book_page": 277,
+    "pdf_page": 285,
+    "modules": ["M7"]
+  }
+]

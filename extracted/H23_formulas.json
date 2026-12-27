@@ -1,0 +1,50 @@
+[
+  {
+    "formula_id": "HF-p260-1",
+    "name": "生产纲领计算公式",
+    "formula_latex": "N = Qn(1 + \\alpha\\% + \\beta\\%)",
+    "formula_plain": "N = Qn(1 + α% + β%)",
+    "symbols": [
+      {"symbol": "N", "meaning": "零件年产量/生产纲领（例中算得 2220）", "unit": "件/年"},
+      {"symbol": "Q", "meaning": "产品年产量（例中为 2000）", "unit": "台/年"},
+      {"symbol": "n", "meaning": "每台产品中该零件的数量（例中为 1）", "unit": "件/台"},
+      {"symbol": "α%", "meaning": "备品率（例中为 10%）", "unit": "%"},
+      {"symbol": "β%", "meaning": "机械加工废品率（例中为 1%）", "unit": "%"}
+    ],
+    "conditions": "轻型机械齿轮零件算例：N = 2000 × 1(1 + 10% + 1%) 件/年 = 2220 件/年；按表 1.1-2 判定为中批生产。公式符号说明依据例题上下文整理，原文未单列符号表。",
+    "book_page": 260,
+    "pdf_page": 268,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p263-1",
+    "name": "锻件形状复杂系数",
+    "formula_latex": "S = \\frac{m_{\\text{锻件}}}{m_{\\text{外廓包容体}}}",
+    "formula_plain": "S = m_锻件 / m_外廓包容体",
+    "symbols": [
+      {"symbol": "S", "meaning": "锻件形状复杂系数（例中算得 0.358，按表 2.2-11 定为 S₂）", "unit": "无量纲"},
+      {"symbol": "m_锻件", "meaning": "锻件质量（例中按毛坯草图估算为 2.2kg）", "unit": "kg"},
+      {"symbol": "m_外廓包容体", "meaning": "锻件外廓包容体质量（例中为 6.138kg）", "unit": "kg"}
+    ],
+    "conditions": "钢质模锻件算例：S = 2.2kg / 6.138kg = 0.358，按表 2.2-11 确定为 S₂（一般级别）。",
+    "book_page": 263,
+    "pdf_page": 271,
+    "modules": ["M7"]
+  },
+  {
+    "formula_id": "HF-p263-2",
+    "name": "圆柱体外廓包容体质量估算算式",
+    "formula_latex": "m_{\\text{外廓包容体}} = \\pi\\left(\\frac{12.1}{2}\\right)^2 \\times 6.8 \\times 7.85\\,\\text{kg} = 6.138\\,\\text{kg}",
+    "formula_plain": "m_外廓包容体 = π(12.1/2)^2 × 6.8 × 7.85kg = 6.138kg",
+    "symbols": [
+      {"symbol": "m_外廓包容体", "meaning": "外廓包容体质量（算得 6.138kg）", "unit": "kg"},
+      {"symbol": "12.1", "meaning": "假设圆柱体外径 φ121mm 换算为 cm 后的数值", "unit": "原文未注单位"},
+      {"symbol": "6.8", "meaning": "假设圆柱体长度 68mm 换算为 cm 后的数值", "unit": "原文未注单位"},
+      {"symbol": "7.85", "meaning": "钢材密度（7.85 g/cm³；原式乘积后直接写 kg）", "unit": "原文未注单位"}
+    ],
+    "conditions": "假设锻件为直径 φ121mm、长 68mm 的圆柱体；原文算式隐含将长度单位换算为 cm、密度取 7.85 g/cm³ 并将质量结果由 g 换算为 kg（6138.28g ≈ 6.138kg）。",
+    "book_page": 263,
+    "pdf_page": 271,
+    "modules": ["M7"]
+  }
+]

@@ -1,0 +1,8369 @@
+[
+ {
+  "formula_id": "HF-p32-1",
+  "name": "加工总余量与工序余量的关系",
+  "formula_latex": "z_{\\mathrm{b0}} = \\sum_{i=1}^{n} z_{\\mathrm{bi}}",
+  "formula_plain": "z_b0 = Σ(i=1 to n) z_bi",
+  "symbols": [
+   {
+    "symbol": "z_b0",
+    "meaning": "加工总余量（毛坯余量）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bi",
+    "meaning": "第 i 工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工序或工步数目",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "原文未注明",
+  "book_page": 32,
+  "pdf_page": 40,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p32-2",
+  "name": "外圆表面双面（直径）加工余量",
+  "formula_latex": "2z_{\\mathrm{b}} = d_{\\mathrm{a}} - d_{\\mathrm{b}}",
+  "formula_plain": "2z_b = d_a - d_b",
+  "symbols": [
+   {
+    "symbol": "2z_b",
+    "meaning": "双面（直径）余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_a",
+    "meaning": "上工序直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_b",
+    "meaning": "本工序直径尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "回转表面外圆加工（图2.1-1a）",
+  "book_page": 32,
+  "pdf_page": 40,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p32-3",
+  "name": "内孔表面双面（直径）加工余量",
+  "formula_latex": "2z_{\\mathrm{b}} = D_{\\mathrm{b}} - D_{\\mathrm{a}}",
+  "formula_plain": "2z_b = D_b - D_a",
+  "symbols": [
+   {
+    "symbol": "2z_b",
+    "meaning": "双面（直径）余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_a",
+    "meaning": "上工序直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_b",
+    "meaning": "本工序直径尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "回转表面内孔加工（图2.1-1b）",
+  "book_page": 32,
+  "pdf_page": 40,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p32-4",
+  "name": "外表面平面加工单面余量",
+  "formula_latex": "z_{\\mathrm{b}} = a - b",
+  "formula_plain": "z_b = a - b",
+  "symbols": [
+   {
+    "symbol": "z_b",
+    "meaning": "单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a",
+    "meaning": "上工序的工序尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b",
+    "meaning": "下工序的工序尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "平面外表面单面加工（图2.1-2a），以一个表面为基准加工另一个表面",
+  "book_page": 32,
+  "pdf_page": 40,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p32-5",
+  "name": "外表面平面加工双面余量",
+  "formula_latex": "2z_{\\mathrm{b}} = a - b",
+  "formula_plain": "2z_b = a - b",
+  "symbols": [
+   {
+    "symbol": "2z_b",
+    "meaning": "双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a",
+    "meaning": "上工序的工序尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b",
+    "meaning": "下工序的工序尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "平面外表面双面加工（图2.1-2c），以加工表面的对称平面为基准同时加工两表面",
+  "book_page": 32,
+  "pdf_page": 40,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p32-6",
+  "name": "内表面平面加工单面余量",
+  "formula_latex": "z_{\\mathrm{b}} = b - a",
+  "formula_plain": "z_b = b - a",
+  "symbols": [
+   {
+    "symbol": "z_b",
+    "meaning": "单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a",
+    "meaning": "上工序的工序尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b",
+    "meaning": "下工序的工序尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "平面内表面单面加工（图2.1-2b），以一个表面为基准加工另一个表面",
+  "book_page": 32,
+  "pdf_page": 40,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p32-7",
+  "name": "内表面平面加工双面余量",
+  "formula_latex": "2z_{\\mathrm{b}} = b - a",
+  "formula_plain": "2z_b = b - a",
+  "symbols": [
+   {
+    "symbol": "2z_b",
+    "meaning": "双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a",
+    "meaning": "上工序的工序尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b",
+    "meaning": "下工序的工序尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "平面内表面双面加工（图2.1-2d），以加工表面的对称平面为基准同时加工两表面",
+  "book_page": 32,
+  "pdf_page": 40,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-1",
+  "name": "极值计算法—外表面最大单面余量",
+  "formula_latex": "z_{\\mathrm{bmax}} = a_{\\max} - b_{\\min} = z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+  "formula_plain": "z_bmax = a_max - b_min = z_bj + T_b",
+  "symbols": [
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，外表面加工，工序尺寸公差按“入体原则”（原文印作“偏偏差入体”）标注（图2.1-3）",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-2",
+  "name": "极值计算法—外表面最小单面余量",
+  "formula_latex": "z_{\\mathrm{bmin}} = a_{\\min} - b_{\\max} = z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+  "formula_plain": "z_bmin = a_min - b_max = z_bj - T_a",
+  "symbols": [
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，外表面加工，工序尺寸公差按“入体原则”标注（图2.1-3）",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-3",
+  "name": "极值计算法—外表面单面余量公差",
+  "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = a_{\\max} - a_{\\min} + b_{\\max} - b_{\\min} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+  "formula_plain": "Tz_b = z_bmax - z_bmin = a_max - a_min + b_max - b_min = T_a + T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "本工序单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，外表面加工",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-4",
+  "name": "极值计算法—外圆最大双面余量",
+  "formula_latex": "2z_{\\mathrm{bmax}} = d_{\\mathrm{amax}} - d_{\\mathrm{bmin}} = 2z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+  "formula_plain": "2z_bmax = d_amax - d_bmin = 2z_bj + T_b",
+  "symbols": [
+   {
+    "symbol": "2z_bmax",
+    "meaning": "本工序最大双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_amax",
+    "meaning": "上工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_bmin",
+    "meaning": "本工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bj",
+    "meaning": "基本双面工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，外圆加工，工序尺寸公差按“入体原则”标注",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-5",
+  "name": "极值计算法—外圆最小双面余量",
+  "formula_latex": "2z_{\\mathrm{bmin}} = d_{\\mathrm{amin}} - d_{\\mathrm{bmax}} = 2z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+  "formula_plain": "2z_bmin = d_amin - d_bmax = 2z_bj - T_a",
+  "symbols": [
+   {
+    "symbol": "2z_bmin",
+    "meaning": "本工序最小双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_amin",
+    "meaning": "上工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_bmax",
+    "meaning": "本工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bj",
+    "meaning": "基本双面工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，外圆加工，工序尺寸公差按“入体原则”标注",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-6",
+  "name": "极值计算法—外圆双面余量公差",
+  "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+  "formula_plain": "2Tz_b = T_a + T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "本工序单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，外圆加工",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-7",
+  "name": "极值计算法—内表面最大单面余量",
+  "formula_latex": "z_{\\mathrm{bmax}} = b_{\\max} - a_{\\min} = z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+  "formula_plain": "z_bmax = b_max - a_min = z_bj + T_b",
+  "symbols": [
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，内表面加工，工序尺寸公差按“入体原则”标注",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-8",
+  "name": "极值计算法—内表面最小单面余量",
+  "formula_latex": "z_{\\mathrm{bmin}} = b_{\\min} - a_{\\max} = z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+  "formula_plain": "z_bmin = b_min - a_max = z_bj - T_a",
+  "symbols": [
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，内表面加工，工序尺寸公差按“入体原则”标注",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-9",
+  "name": "极值计算法—内表面单面余量公差",
+  "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = b_{\\max} - b_{\\min} + a_{\\max} - a_{\\min} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+  "formula_plain": "Tz_b = z_bmax - z_bmin = b_max - b_min + a_max - a_min = T_a + T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "本工序单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，内表面加工",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-10",
+  "name": "极值计算法—内圆最大双面余量",
+  "formula_latex": "2z_{\\mathrm{bmax}} = D_{\\mathrm{bmax}} - D_{\\mathrm{amin}} = 2z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+  "formula_plain": "2z_bmax = D_bmax - D_amin = 2z_bj + T_b",
+  "symbols": [
+   {
+    "symbol": "2z_bmax",
+    "meaning": "本工序最大双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_bmax",
+    "meaning": "本工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_amin",
+    "meaning": "上工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bj",
+    "meaning": "基本双面工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，内圆加工，工序尺寸公差按“入体原则”标注",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-11",
+  "name": "极值计算法—内圆最小双面余量",
+  "formula_latex": "2z_{\\mathrm{bmin}} = D_{\\mathrm{bmin}} - D_{\\mathrm{amax}} = 2z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+  "formula_plain": "2z_bmin = D_bmin - D_amax = 2z_bj - T_a",
+  "symbols": [
+   {
+    "symbol": "2z_bmin",
+    "meaning": "本工序最小双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_bmin",
+    "meaning": "本工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_amax",
+    "meaning": "上工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bj",
+    "meaning": "基本双面工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，内圆加工，工序尺寸公差按“入体原则”标注",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p33-12",
+  "name": "极值计算法—内圆双面余量公差",
+  "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+  "formula_plain": "2Tz_b = T_a + T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "本工序单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法，内圆加工",
+  "book_page": 33,
+  "pdf_page": 41,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-1",
+  "name": "误差复映计算法—外表面最大单面余量",
+  "formula_latex": "z_{\\mathrm{bmax}} = a_{\\max} - b_{\\max}",
+  "formula_plain": "z_bmax = a_max - b_max",
+  "symbols": [
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法（调整法加工较适宜），外表面加工（图2.1-4）",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-2",
+  "name": "误差复映计算法—外表面最小单面余量",
+  "formula_latex": "z_{\\mathrm{bmin}} = a_{\\min} - b_{\\min}",
+  "formula_plain": "z_bmin = a_min - b_min",
+  "symbols": [
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，外表面加工（图2.1-4）",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-3",
+  "name": "误差复映计算法—内表面最大单面余量",
+  "formula_latex": "z_{\\mathrm{bmax}} = b_{\\min} - a_{\\min}",
+  "formula_plain": "z_bmax = b_min - a_min",
+  "symbols": [
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内表面加工（图2.1-5）",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-4",
+  "name": "误差复映计算法—内表面最小单面余量",
+  "formula_latex": "z_{\\mathrm{bmin}} = b_{\\max} - a_{\\max}",
+  "formula_plain": "z_bmin = b_max - a_max",
+  "symbols": [
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内表面加工（图2.1-5）",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-5",
+  "name": "误差复映计算法—外圆最大双面余量",
+  "formula_latex": "2z_{\\mathrm{bmax}} = d_{\\mathrm{amax}} - d_{\\mathrm{bmax}}",
+  "formula_plain": "2z_bmax = d_amax - d_bmax",
+  "symbols": [
+   {
+    "symbol": "2z_bmax",
+    "meaning": "本工序最大双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_amax",
+    "meaning": "上工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_bmax",
+    "meaning": "本工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，外圆加工",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-6",
+  "name": "误差复映计算法—外圆最小双面余量",
+  "formula_latex": "2z_{\\mathrm{bmin}} = d_{\\mathrm{amin}} - d_{\\mathrm{bmin}}",
+  "formula_plain": "2z_bmin = d_amin - d_bmin",
+  "symbols": [
+   {
+    "symbol": "2z_bmin",
+    "meaning": "本工序最小双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_amin",
+    "meaning": "上工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_bmin",
+    "meaning": "本工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，外圆加工",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-7",
+  "name": "误差复映计算法—内孔最大双面余量",
+  "formula_latex": "2z_{\\mathrm{bmax}} = D_{\\mathrm{bmin}} - D_{\\mathrm{amin}}",
+  "formula_plain": "2z_bmax = D_bmin - D_amin",
+  "symbols": [
+   {
+    "symbol": "2z_bmax",
+    "meaning": "本工序最大双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_bmin",
+    "meaning": "本工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_amin",
+    "meaning": "上工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内孔加工（图2.1-5）",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-8",
+  "name": "误差复映计算法—内孔最小双面余量",
+  "formula_latex": "2z_{\\mathrm{bmin}} = D_{\\mathrm{bmax}} - D_{\\mathrm{amax}}",
+  "formula_plain": "2z_bmin = D_bmax - D_amax",
+  "symbols": [
+   {
+    "symbol": "2z_bmin",
+    "meaning": "本工序最小双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_bmax",
+    "meaning": "本工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_amax",
+    "meaning": "上工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内孔加工（图2.1-5）",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-9",
+  "name": "误差复映计算法—外表面基本余量",
+  "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmax}} = a_{\\max} - b_{\\max} = (a_{\\min} + T_{\\mathrm{a}}) - (b_{\\min} + T_{\\mathrm{b}}) = z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "z_bj = z_bmax = a_max - b_max = (a_min + T_a) - (b_min + T_b) = z_bmin + T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，外表面加工，工序尺寸偏差按“入体原则”标注",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p34-10",
+  "name": "误差复映计算法—外表面单面余量公差",
+  "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "Tz_b = z_bmax - z_bmin = T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "本工序单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，外表面加工",
+  "book_page": 34,
+  "pdf_page": 42,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-1",
+  "name": "误差复映计算法—内表面基本余量",
+  "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmax}} = b_{\\min} - a_{\\min} = (b_{\\max} - T_{\\mathrm{b}}) - (a_{\\max} - T_{\\mathrm{a}}) = z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "z_bj = z_bmax = b_min - a_min = (b_max - T_b) - (a_max - T_a) = z_bmin + T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_min",
+    "meaning": "本工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b_max",
+    "meaning": "本工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_min",
+    "meaning": "上工序最小极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_max",
+    "meaning": "上工序最大极限尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内表面加工，工序尺寸偏差按“入体原则”标注",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-2",
+  "name": "误差复映计算法—内表面单面余量公差",
+  "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "Tz_b = z_bmax - z_bmin = T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "本工序单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmax",
+    "meaning": "本工序最大单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "本工序最小单面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内表面加工",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-3",
+  "name": "误差复映计算法—外圆基本余量",
+  "formula_latex": "2z_{\\mathrm{bj}} = 2z_{\\mathrm{bmax}} = d_{\\mathrm{amax}} - d_{\\mathrm{bmax}} = 2z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "2z_bj = 2z_bmax = d_amax - d_bmax = 2z_bmin + T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "2z_bj",
+    "meaning": "基本双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bmax",
+    "meaning": "本工序最大双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bmin",
+    "meaning": "本工序最小双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_amax",
+    "meaning": "上工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_bmax",
+    "meaning": "本工序最大极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，外圆加工",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-4",
+  "name": "误差复映计算法—外圆双面余量公差",
+  "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "2Tz_b = T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，外圆加工",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-5",
+  "name": "误差复映计算法—内孔基本余量",
+  "formula_latex": "2z_{\\mathrm{bj}} = 2z_{\\mathrm{bmax}} = D_{\\mathrm{bmin}} - D_{\\mathrm{amin}} = 2z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "2z_bj = 2z_bmax = D_bmin - D_amin = 2z_bmin + T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "2z_bj",
+    "meaning": "基本双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bmax",
+    "meaning": "本工序最大双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "2z_bmin",
+    "meaning": "本工序最小双面余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_bmin",
+    "meaning": "本工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_amin",
+    "meaning": "上工序最小极限直径尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内孔加工",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-6",
+  "name": "误差复映计算法—内孔双面余量公差",
+  "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "2Tz_b = T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "Tz_b",
+    "meaning": "单面余量公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序直径公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序直径公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法，内孔加工",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-7",
+  "name": "极值计算法基本余量（内文汇总式）",
+  "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmin}} + T_{\\mathrm{a}}",
+  "formula_plain": "z_bj = z_bmin + T_a",
+  "symbols": [
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "最小工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "极值计算法（对应图2.1-7）",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-8",
+  "name": "误差复映计算法基本余量（内文汇总式）",
+  "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+  "formula_plain": "z_bj = z_bmin + T_a - T_b",
+  "symbols": [
+   {
+    "symbol": "z_bj",
+    "meaning": "基本工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bmin",
+    "meaning": "最小工序余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_a",
+    "meaning": "上工序尺寸公差",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T_b",
+    "meaning": "本工序尺寸公差",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "误差复映计算法（对应图2.1-7）",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-9",
+  "name": "分析计算法—平面加工最小单面余量",
+  "formula_latex": "z_{\\mathrm{bmin}} = Rz_{\\mathrm{a}} + H_{\\mathrm{a}} + \\sqrt{\\rho_{\\mathrm{a}}^2 + \\varepsilon_{\\mathrm{b}}^2}",
+  "formula_plain": "z_bmin = Rz_a + H_a + sqrt(ρ_a^2 + ε_b^2)",
+  "symbols": [
+   {
+    "symbol": "z_bmin",
+    "meaning": "最小单面加工余量",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "Rz_a",
+    "meaning": "上工序表面粗糙度数值",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "H_a",
+    "meaning": "上工序表面缺陷层深度",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "ρ_a",
+    "meaning": "上工序表面形状和位置误差",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "ε_b",
+    "meaning": "本工序工件装夹（定位和夹紧）误差",
+    "unit": "原文未注单位（需量纲一致）"
+   }
+  ],
+  "conditions": "平面加工；特殊情况（见书p.36）：试切法加工平面时不考虑ε_b；研磨、超精加工时不考虑H_a、ρ_a、ε_b，抛光时仅考虑Rz_a；未计入热处理变形与扩张量",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p35-10",
+  "name": "分析计算法—回转表面加工最小双面余量",
+  "formula_latex": "2z_{\\mathrm{bmin}} = 2(Rz_{\\mathrm{a}} + H_{\\mathrm{a}}) + 2\\sqrt{\\rho_{\\mathrm{a}}^2 + \\varepsilon_{\\mathrm{b}}^2}",
+  "formula_plain": "2z_bmin = 2(Rz_a + H_a) + 2*sqrt(ρ_a^2 + ε_b^2)",
+  "symbols": [
+   {
+    "symbol": "2z_bmin",
+    "meaning": "最小双面加工余量",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "Rz_a",
+    "meaning": "上工序表面粗糙度数值",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "H_a",
+    "meaning": "上工序表面缺陷层深度",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "ρ_a",
+    "meaning": "上工序表面形状和位置误差",
+    "unit": "原文未注单位（需量纲一致）"
+   },
+   {
+    "symbol": "ε_b",
+    "meaning": "本工序工件装夹（定位和夹紧）误差",
+    "unit": "原文未注单位（需量纲一致）"
+   }
+  ],
+  "conditions": "回转表面加工；特殊情况（见书p.36）：加工孔所用定位基准是用该孔定位加工时不考虑ρ_a；用拉刀及浮动铰刀、浮动镗刀加工孔时不考虑ρ_a和ε_b；研磨、超精加工时不考虑H_a、ρ_a、ε_b，抛光时仅考虑Rz_a；未计入热处理变形与扩张量",
+  "book_page": 35,
+  "pdf_page": 43,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p36-1",
+  "name": "半精加工工序尺寸",
+  "formula_latex": "B_2 = B_3 + z_{\\mathrm{bj3}}",
+  "formula_plain": "B_2 = B_3 + z_bj3",
+  "symbols": [
+   {
+    "symbol": "B_2",
+    "meaning": "半精加工工序尺寸（公差为 T_2）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "B_3",
+    "meaning": "终加工（精加工）工序尺寸（公差为 T_3，由零件图规定）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj3",
+    "meaning": "精加工基本余量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "按粗—半精—终（精）三道工序由最终尺寸向前推算（图2.1-7）",
+  "book_page": 36,
+  "pdf_page": 44,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p36-2",
+  "name": "粗加工工序尺寸（原书误印为“精加工的工序尺寸”）",
+  "formula_latex": "B_1 = B_2 + z_{\\mathrm{bj2}} = B_3 + z_{\\mathrm{bj3}} + z_{\\mathrm{bj2}}",
+  "formula_plain": "B_1 = B_2 + z_bj2 = B_3 + z_bj3 + z_bj2",
+  "symbols": [
+   {
+    "symbol": "B_1",
+    "meaning": "粗加工工序尺寸（公差为 T_1）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "B_2",
+    "meaning": "半精加工工序尺寸（公差为 T_2）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "B_3",
+    "meaning": "终加工（精加工）工序尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj2",
+    "meaning": "半精加工基本余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj3",
+    "meaning": "精加工基本余量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "原书误印为“精加工的工序尺寸 B1 = ...，尺寸公差为 T1”，依前文及图2.1-7实为粗加工工序尺寸；按由最终尺寸向前推算",
+  "book_page": 36,
+  "pdf_page": 44,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p36-3",
+  "name": "毛坯尺寸",
+  "formula_latex": "B_0 = B_1 + z_{\\mathrm{bj1}} = B_3 + z_{\\mathrm{bj3}} + z_{\\mathrm{bj2}} + z_{\\mathrm{bj1}}",
+  "formula_plain": "B_0 = B_1 + z_bj1 = B_3 + z_bj3 + z_bj2 + z_bj1",
+  "symbols": [
+   {
+    "symbol": "B_0",
+    "meaning": "毛坯尺寸（公差为 T_0）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "B_1",
+    "meaning": "粗加工工序尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "B_3",
+    "meaning": "终加工（精加工）工序尺寸",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj1",
+    "meaning": "粗加工基本余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj2",
+    "meaning": "半精加工基本余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj3",
+    "meaning": "精加工基本余量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "按粗—半精—终（精）三道工序由最终尺寸向前推算（图2.1-7）",
+  "book_page": 36,
+  "pdf_page": 44,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p36-4",
+  "name": "三工序加工总余量",
+  "formula_latex": "z_{\\mathrm{b0}} = z_{\\mathrm{bj1}} + z_{\\mathrm{bj2}} + z_{\\mathrm{bj3}}",
+  "formula_plain": "z_b0 = z_bj1 + z_bj2 + z_bj3",
+  "symbols": [
+   {
+    "symbol": "z_b0",
+    "meaning": "加工总余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj1",
+    "meaning": "粗加工基本余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj2",
+    "meaning": "半精加工基本余量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z_bj3",
+    "meaning": "精加工基本余量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "粗加工、半精加工、精加工三工序情况（图2.1-7）",
+  "book_page": 36,
+  "pdf_page": 44,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H01"
+ },
+ {
+  "formula_id": "HF-p41-1",
+  "name": "砂型铸造圆角半径计算公式（表2.2-10）",
+  "formula_latex": "R = \\frac{1}{5} \\sim \\frac{1}{10}(A+B)\\,\\mathrm{mm}",
+  "formula_plain": "R = (1/5 ~ 1/10)(A + B) mm",
+  "symbols": [
+   {
+    "symbol": "R",
+    "meaning": "铸造圆角半径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "A",
+    "meaning": "相交铸壁之一的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "相交铸壁另一壁的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "砂型铸造；系数区间按原书印刷顺序照录；最小圆角半径：铝合金2mm、镁合金3mm、铜合金3mm、锌合金2mm、黑色金属3mm；算出后按GB/T 2822—2005选取标准值，一般统一用R3或R5。",
+  "book_page": 41,
+  "pdf_page": 49,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H02"
+ },
+ {
+  "formula_id": "HF-p41-2",
+  "name": "金属型铸造圆角半径计算公式（表2.2-10）",
+  "formula_latex": "R = \\frac{1}{4} \\sim \\frac{1}{6}(A+B)\\,\\mathrm{mm}",
+  "formula_plain": "R = (1/4 ~ 1/6)(A + B) mm",
+  "symbols": [
+   {
+    "symbol": "R",
+    "meaning": "铸造圆角半径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "A",
+    "meaning": "相交铸壁之一的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "相交铸壁另一壁的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "金属型铸造；系数区间按原书印刷顺序照录；最小圆角半径：铝合金1mm、镁合金2mm、铜合金2mm、黑色金属2mm（锌合金为—）；算出后按GB/T 2822—2005选取标准值，一般统一用R3或R5。",
+  "book_page": 41,
+  "pdf_page": 49,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H02"
+ },
+ {
+  "formula_id": "HF-p41-3",
+  "name": "壳型铸造圆角半径计算公式（表2.2-10）",
+  "formula_latex": "R = \\frac{1}{3} \\sim \\frac{1}{5}(A+B)\\,\\mathrm{mm}",
+  "formula_plain": "R = (1/3 ~ 1/5)(A + B) mm",
+  "symbols": [
+   {
+    "symbol": "R",
+    "meaning": "铸造圆角半径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "A",
+    "meaning": "相交铸壁之一的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "相交铸壁另一壁的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "壳型铸造；系数区间按原书印刷顺序照录；最小圆角半径：铝合金1mm、镁合金1.5mm、铜合金1.5mm、黑色金属2mm（锌合金为—）；算出后按GB/T 2822—2005选取标准值。",
+  "book_page": 41,
+  "pdf_page": 49,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H02"
+ },
+ {
+  "formula_id": "HF-p41-4",
+  "name": "压力铸造圆角半径计算公式（表2.2-10）",
+  "formula_latex": "R = \\frac{1}{3} \\sim \\frac{1}{4}(A+B)\\,\\mathrm{mm}",
+  "formula_plain": "R = (1/3 ~ 1/4)(A + B) mm",
+  "symbols": [
+   {
+    "symbol": "R",
+    "meaning": "铸造圆角半径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "A",
+    "meaning": "相交铸壁之一的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "相交铸壁另一壁的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "压力铸造；系数区间按原书印刷顺序照录；最小圆角半径：铝合金1mm、镁合金1mm、铜合金1.5mm、锌合金1mm、黑色金属2mm；算出后按GB/T 2822—2005选取标准值，对压铸件一般用R1或R2。",
+  "book_page": 41,
+  "pdf_page": 49,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H02"
+ },
+ {
+  "formula_id": "HF-p41-5",
+  "name": "熔模铸造圆角半径计算公式（表2.2-10）",
+  "formula_latex": "R = \\frac{1}{3} \\sim \\frac{1}{5}(A+B)\\,\\mathrm{mm}",
+  "formula_plain": "R = (1/3 ~ 1/5)(A + B) mm",
+  "symbols": [
+   {
+    "symbol": "R",
+    "meaning": "铸造圆角半径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "A",
+    "meaning": "相交铸壁之一的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "相交铸壁另一壁的壁厚（见表2.2-10示意图）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "熔模铸造；系数区间按原书印刷顺序照录；最小圆角半径：铝合金1mm、铜合金1mm、黑色金属1mm（镁合金、锌合金为—）；算出后按GB/T 2822—2005选取标准值。",
+  "book_page": 41,
+  "pdf_page": 49,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H02"
+ },
+ {
+  "formula_id": "HF-p43-1",
+  "name": "锻件形状复杂系数",
+  "formula_latex": "S = m_{\\mathrm{i}} / m_{\\mathrm{N}}",
+  "formula_plain": "S = m_i / m_N",
+  "symbols": [
+   {
+    "symbol": "S",
+    "meaning": "锻件形状复杂系数（无量纲，分 S1~S4 级）",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "m_i",
+    "meaning": "锻件质量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "m_N",
+    "meaning": "相应的锻件外廓包容体质量（与 m_i 同单位）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "原文未注明",
+  "book_page": 43,
+  "pdf_page": 51,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H03"
+ },
+ {
+  "formula_id": "HF-p43-2",
+  "name": "圆形锻件外廓包容体质量",
+  "formula_latex": "m_{\\mathrm{N}} = \\frac{1}{4}\\pi d^2 h \\rho",
+  "formula_plain": "m_N = (1/4) * π * d^2 * h * ρ",
+  "symbols": [
+   {
+    "symbol": "m_N",
+    "meaning": "锻件外廓包容体质量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d",
+    "meaning": "包容圆形锻件最大轮廓圆柱体直径（见图2.2-5）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "h",
+    "meaning": "包容圆形锻件最大轮廓圆柱体高度（见图2.2-5）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "ρ",
+    "meaning": "钢材密度（7.85g/cm³）",
+    "unit": "g/cm³"
+   }
+  ],
+  "conditions": "圆形锻件（图2.2-5）；计算时 d、h 单位应与 ρ（g/cm³）匹配换算",
+  "book_page": 43,
+  "pdf_page": 51,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H03"
+ },
+ {
+  "formula_id": "HF-p43-3",
+  "name": "非圆形锻件外廓包容体质量",
+  "formula_latex": "m_{\\mathrm{N}} = l b h \\rho",
+  "formula_plain": "m_N = l * b * h * ρ",
+  "symbols": [
+   {
+    "symbol": "m_N",
+    "meaning": "锻件外廓包容体质量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "l",
+    "meaning": "包容非圆形锻件最大轮廓长方体长度（见图2.2-6）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b",
+    "meaning": "包容非圆形锻件最大轮廓长方体宽度（见图2.2-6）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "h",
+    "meaning": "包容非圆形锻件最大轮廓长方体高度（见图2.2-6）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "ρ",
+    "meaning": "钢材密度（7.85g/cm³）",
+    "unit": "g/cm³"
+   }
+  ],
+  "conditions": "非圆形锻件（图2.2-6）；计算时 l、b、h 单位应与 ρ（g/cm³）匹配换算",
+  "book_page": 43,
+  "pdf_page": 51,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H03"
+ },
+ {
+  "formula_id": "HF-p45-1",
+  "name": "错差",
+  "formula_latex": "\\text{错差} = \\frac{l_1 - l_2}{2} \\text{ 或 } \\frac{b_1 - b_2}{2}",
+  "formula_plain": "错差 = (l_1 - l_2)/2 或 (b_1 - b_2)/2",
+  "symbols": [
+   {
+    "symbol": "l_1、b_1",
+    "meaning": "平行于分模线最大投影长度、宽度",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "l_2、b_2",
+    "meaning": "平行于分模线最小投影长度、宽度",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "锻件在分模线上、下两部分对应点所偏移的距离（图2.2-9）；错差公差由表2.2-14或表2.2-15确定，其应用与其他公差无关",
+  "book_page": 45,
+  "pdf_page": 53,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H03"
+ },
+ {
+  "formula_id": "HF-p49-1",
+  "name": "模锻件厚度公差上、下偏差分配比例",
+  "formula_latex": "ES = +\\frac{3}{4}T,\\quad EI = -\\frac{1}{4}T \\quad (\\text{或按 } +\\frac{2}{3}T,\\ -\\frac{1}{3}T)",
+  "formula_plain": "ES = +(3/4)*T, EI = -(1/4)*T（若有需要也可按 +(2/3)*T, -(1/3)*T）",
+  "symbols": [
+   {
+    "symbol": "ES",
+    "meaning": "上偏差，mm"
+   },
+   {
+    "symbol": "EI",
+    "meaning": "下偏差，mm"
+   },
+   {
+    "symbol": "T",
+    "meaning": "公差值，mm"
+   }
+  ],
+  "conditions": "表2.2-17 钢质模锻件厚度公差（普通级，GB/T 12362—2003）上、下偏差分配；默认 +3/4、-1/4，若有需要也可按 +2/3、-1/3 比例分配",
+  "book_page": 49,
+  "pdf_page": 57,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H04"
+ },
+ {
+  "formula_id": "HF-p50-1",
+  "name": "模锻件加工面直线度和平面度公差上限",
+  "formula_latex": "t_{\\text{直线度/平面度}} \\le \\frac{2}{3} Z",
+  "formula_plain": "t_直线度/平面度 <= (2/3) * Z",
+  "symbols": [
+   {
+    "symbol": "t_直线度/平面度",
+    "meaning": "锻件加工面的直线度和平面度公差（由表2.2-19确定），mm"
+   },
+   {
+    "symbol": "Z",
+    "meaning": "该表面机械加工余量，mm"
+   }
+  ],
+  "conditions": "锻件加工面；由表2.2-19确定后不得超过该表面机械加工余量的2/3",
+  "book_page": 50,
+  "pdf_page": 58,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H04"
+ },
+ {
+  "formula_id": "HF-p50-2",
+  "name": "内模锻斜度确定规则",
+  "formula_latex": "\\beta = \\alpha + (2^\\circ \\text{ 或 } 3^\\circ)",
+  "formula_plain": "beta = alpha + (2° 或 3°)",
+  "symbols": [
+   {
+    "symbol": "β",
+    "meaning": "内模锻斜度（冷缩时趋向贴紧模壁部分），(°)"
+   },
+   {
+    "symbol": "α",
+    "meaning": "外模锻斜度（冷缩时离开模壁部分，由表2.2-23确定），(°)"
+   }
+  ],
+  "conditions": "模锻锤、热模锻压力机、螺旋压力机；α=15° 除外",
+  "book_page": 50,
+  "pdf_page": 58,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H04"
+ },
+ {
+  "formula_id": "HF-p50-3",
+  "name": "有顶料机构时的外模锻斜度",
+  "formula_latex": "\\alpha_{\\text{顶料}} = \\alpha - (2^\\circ \\text{ 或 } 3^\\circ),\\quad \\alpha_{\\text{顶料}} \\ge 3^\\circ",
+  "formula_plain": "alpha_顶料 = alpha - (2° 或 3°)，且不宜小于 3°",
+  "symbols": [
+   {
+    "symbol": "α_顶料",
+    "meaning": "模锻设备具有顶料机构时的外模锻斜度，(°)"
+   },
+   {
+    "symbol": "α",
+    "meaning": "按表2.2-23查得的外模锻斜度，(°)"
+   }
+  ],
+  "conditions": "模锻设备具有顶料机构时，但不宜小于 3°",
+  "book_page": 50,
+  "pdf_page": 58,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H04"
+ },
+ {
+  "formula_id": "HF-p52-1",
+  "name": "加工面表面缺陷深度允许值（实际尺寸等于基本尺寸）",
+  "formula_latex": "h_{\\text{缺陷}} \\le \\frac{Z_{\\text{基本}}}{2}",
+  "formula_plain": "h_缺陷 <= 基本加工余量 / 2",
+  "symbols": [
+   {
+    "symbol": "h_缺陷",
+    "meaning": "加工面允许表面缺陷深度（凹陷、麻点、碰伤、折叠、裂纹实际深度），mm"
+   },
+   {
+    "symbol": "Z_基本",
+    "meaning": "基本加工余量，mm"
+   }
+  ],
+  "conditions": "表2.2-21；锻件实际尺寸等于基本尺寸",
+  "book_page": 52,
+  "pdf_page": 60,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H04"
+ },
+ {
+  "formula_id": "HF-p52-2",
+  "name": "加工面表面缺陷深度允许值（实际尺寸大于或小于基本尺寸）",
+  "formula_latex": "h_{\\text{缺陷}} \\le \\frac{Z_{\\text{基本}}}{2} \\pm \\Delta_{\\text{单边实际偏差}}",
+  "formula_plain": "h_缺陷 <= 基本加工余量/2 +（-）单边实际偏差值",
+  "symbols": [
+   {
+    "symbol": "h_缺陷",
+    "meaning": "加工面允许表面缺陷深度，mm"
+   },
+   {
+    "symbol": "Z_基本",
+    "meaning": "基本加工余量，mm"
+   },
+   {
+    "symbol": "Δ_单边实际偏差",
+    "meaning": "单边实际偏差值（实际尺寸大于基本尺寸取+，小于基本尺寸取-），mm"
+   }
+  ],
+  "conditions": "表2.2-21；锻件实际尺寸大于（或小于）基本尺寸",
+  "book_page": 52,
+  "pdf_page": 60,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H04"
+ },
+ {
+  "formula_id": "HF-p52-3",
+  "name": "非加工面表面缺陷深度允许值",
+  "formula_latex": "h_{\\text{缺陷,非加工}} \\le \\frac{T_{\\text{最大厚度}}}{3}",
+  "formula_plain": "h_缺陷_非加工 <= 最大厚度公差的 1/3",
+  "symbols": [
+   {
+    "symbol": "h_缺陷_非加工",
+    "meaning": "非加工面允许表面缺陷深度，mm"
+   },
+   {
+    "symbol": "T_最大厚度",
+    "meaning": "锻件最大厚度公差，mm"
+   }
+  ],
+  "conditions": "表2.2-21；锻件非加工表面",
+  "book_page": 52,
+  "pdf_page": 60,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H04"
+ },
+ {
+  "formula_id": "HF-p61-1",
+  "name": "轴的折算长度（表2.3-1 情形(1)、(2)）",
+  "formula_latex": "L = l",
+  "formula_plain": "L = l",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "轴的折算长度，用于查表2.3-2确定半精车及磨削加工余量（原文未注单位，与表2.3-2同用 mm）"
+   },
+   {
+    "symbol": "l",
+    "meaning": "轴的全长（左端面至右端面距离；原文未注单位）"
+   }
+  ],
+  "conditions": "轴件装在顶尖间或装在卡盘与顶尖间（相当二支梁）；情形(1)为光轴，情形(2)为加工台阶轴的中段。见表2.3-1。",
+  "book_page": 61,
+  "pdf_page": 69,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H06"
+ },
+ {
+  "formula_id": "HF-p61-2",
+  "name": "轴的折算长度（表2.3-1 情形(3)、(4)、(5)）",
+  "formula_latex": "L = 2l",
+  "formula_plain": "L = 2l",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "轴的折算长度，用于查表2.3-2确定半精车及磨削加工余量（原文未注单位，与表2.3-2同用 mm）"
+   },
+   {
+    "symbol": "l",
+    "meaning": "情形(3)：轴的端面到加工部分最远一端之间的距离；情形(4)、(5)：卡爪端面到加工部分最远一端之间的距离（原文未注单位）"
+   }
+  ],
+  "conditions": "情形(3)为轴件装在顶尖间或卡盘与顶尖间且加工台阶轴边缘（靠近端部的两段，相当二支梁）；情形(4)、(5)为轴件仅一端夹紧在卡盘内（相当悬臂梁）。见表2.3-1。",
+  "book_page": 61,
+  "pdf_page": 69,
+  "modules": [
+   "M2"
+  ],
+  "batch_id": "H06"
+ },
+ {
+  "formula_id": "HF-p208-1",
+  "name": "计量器具不确定度允许值",
+  "formula_latex": "U_1 = 0.9A",
+  "formula_plain": "U1 = 0.9A",
+  "symbols": [
+   {
+    "symbol": "U_1",
+    "meaning": "计量器具不确定度允许值（单位：mm）"
+   },
+   {
+    "symbol": "A",
+    "meaning": "安全裕度（单位：mm）"
+   }
+  ],
+  "conditions": "见表 5.1-1 表头，适用于工件公差 0.009~3.200 mm；表 5.1-1 表列值与 0.9A 理论值存在小数修约或尾零省略差异。",
+  "book_page": 208,
+  "pdf_page": 216,
+  "modules": [
+   "M5"
+  ],
+  "batch_id": "H16"
+ },
+ {
+  "formula_id": "HF-p208-2",
+  "name": "按计量器具不确定度选择条件",
+  "formula_latex": "U \\le U_1",
+  "formula_plain": "U <= U1",
+  "symbols": [
+   {
+    "symbol": "U",
+    "meaning": "所选计量器具的不确定度数值（单位：mm）"
+   },
+   {
+    "symbol": "U_1",
+    "meaning": "计量器具不确定度允许值（单位：mm）"
+   }
+  ],
+  "conditions": "按 §5.1.1 条目 2：根据被测工件公差查表 5.1-1 得 U1，再由表 5.1-2、表 5.1-3、表 5.1-4 选取（原文印作“选择符号 U≤U1 条件的计量器具”）。",
+  "book_page": 208,
+  "pdf_page": 216,
+  "modules": [
+   "M5"
+  ],
+  "batch_id": "H16"
+ },
+ {
+  "formula_id": "HF-p210-1",
+  "name": "计量器具测量方法的极限误差",
+  "formula_latex": "\\Delta_{\\lim} = KT",
+  "formula_plain": "Δlim = KT",
+  "symbols": [
+   {
+    "symbol": "\\Delta_{\\lim}",
+    "meaning": "计量器具测量方法的极限误差（原文公式处未注单位；表 5.1-6 中测量极限误差表列单位为 μm）"
+   },
+   {
+    "symbol": "K",
+    "meaning": "精度系数（单位：%，按表 5.1-5 由工件公差等级 IT 确定）"
+   },
+   {
+    "symbol": "T",
+    "meaning": "被测工件公差（原文公式处未注单位，查表 5.1-6 时需换算为与 μm 一致）"
+   }
+  ],
+  "conditions": "按 §5.1.2 条目 1–3：先根据工件公差等级 IT（IT5~IT16）查表 5.1-5 确定 K(%)，计算 Δlim 后查表 5.1-6（被测尺寸 1~500 mm）选取合适的计量器具。",
+  "book_page": 210,
+  "pdf_page": 218,
+  "modules": [
+   "M5"
+  ],
+  "batch_id": "H16"
+ },
+ {
+  "formula_id": "HF-p230-1",
+  "name": "成批生产单件时间定额",
+  "formula_latex": "T_{\\mathrm{d}} = (T_{\\mathrm{j}} + T_{\\mathrm{f}})(1 + K\\%) + T_{\\mathrm{z}}/N",
+  "formula_plain": "T_d = (T_j + T_f)(1 + K%) + T_z/N",
+  "symbols": [
+   {
+    "symbol": "T_d",
+    "meaning": "单件时间定额（min）",
+    "unit": "min"
+   },
+   {
+    "symbol": "T_j",
+    "meaning": "基本时间（又称机动时间）",
+    "unit": "min"
+   },
+   {
+    "symbol": "T_f",
+    "meaning": "辅助时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "K%",
+    "meaning": "布置工作地时间 T_fw 与休息与生理需要时间 T_x 之和占作业时间（T_j + T_f）的百分比",
+    "unit": "%"
+   },
+   {
+    "symbol": "T_z",
+    "meaning": "准备与终结时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "N",
+    "meaning": "工件批量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "成批生产时；大量生产时准备终结时间分摊项 T_z/N 可忽略不计",
+  "book_page": 230,
+  "pdf_page": 238,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p231-1",
+  "name": "车外圆和镗孔机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i = \\frac{l + l_1 + l_2 + l_3}{fn}i",
+  "formula_plain": "T_j = (L/(f*n))*i = ((l+l_1+l_2+l_3)/(f*n))*i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具或工作台行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "切削加工长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度（加工到台阶时 l_2=0）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_3",
+    "meaning": "单件小批生产时的试切附加长度（见表6.2-2）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转刀具进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "机床主轴转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "进给次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-1 行①：车外圆和镗孔；加工到台阶时 l_2=0；l_3 见表6.2-2",
+  "book_page": 231,
+  "pdf_page": 239,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p231-2",
+  "name": "车外圆和镗孔刀具切入长度",
+  "formula_latex": "l_1 = \\frac{a_{\\mathrm{p}}}{\\tan \\kappa_{\\mathrm{r}}} + (2 \\sim 3)",
+  "formula_plain": "l_1 = a_p/tan(κ_r) + (2~3)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "κ_r",
+    "meaning": "主偏角",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-1 行①：车外圆和镗孔；主偏角 κ_r=90° 时 l_1=2~3",
+  "book_page": 231,
+  "pdf_page": 239,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p231-3",
+  "name": "车外圆和镗孔刀具切出长度",
+  "formula_latex": "l_2 = 3 \\sim 5",
+  "formula_plain": "l_2 = 3~5",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-1 行①：车外圆和镗孔；当加工到台阶时 l_2=0",
+  "book_page": 231,
+  "pdf_page": 239,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p231-4",
+  "name": "车端面、切断或车圆环端面、切槽机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i",
+  "formula_plain": "T_j = (L/(f*n))*i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具或工作台行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转刀具进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "机床主轴转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "进给次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-1 行②：车端面、切断或车圆环端面、切槽",
+  "book_page": 231,
+  "pdf_page": 239,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p231-5",
+  "name": "车端面、切断或车圆环端面、切槽行程长度",
+  "formula_latex": "L = \\frac{d - d_1}{2} + l_1 + l_2 + l_3",
+  "formula_plain": "L = (d-d_1)/2 + l_1 + l_2 + l_3",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "刀具或工作台行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "工件或刀具直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_1",
+    "meaning": "车圆环的内径或车槽后的底径（车实体端面和切断时 d_1=0）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度（同表6.2-1 行①）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度（同表6.2-1 行①）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_3",
+    "meaning": "单件小批生产时的试切附加长度（同表6.2-1 行①，见表6.2-2）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-1 行②：车槽时 l_2=l_3=0，切断时 l_3=0；车实体端面和切断时 d_1=0",
+  "book_page": 231,
+  "pdf_page": 239,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-1",
+  "name": "成形车削机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}",
+  "formula_plain": "T_j = L/(f*n)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转刀具进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "机床主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "表6.2-1（续）行③：成形车削",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-2",
+  "name": "成形车削行程长度",
+  "formula_latex": "L = \\frac{d - d_1}{2} + l_1",
+  "formula_plain": "L = (d-d_1)/2 + l_1",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "工件直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_1",
+    "meaning": "车削后的最小直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度（同表6.2-1 行①）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-1（续）行③：成形车削",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-3",
+  "name": "多刀车削（每个台阶一把刀）机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}",
+  "formula_plain": "T_j = L/(f*n)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转刀具进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "机床主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "表6.2-1（续）行④：多刀车削，每个台阶一把刀",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-4",
+  "name": "多刀车削（每个台阶一把刀）行程长度",
+  "formula_latex": "L = l_{\\max} + l_1 + l_2",
+  "formula_plain": "L = l_max + l_1 + l_2",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_max",
+    "meaning": "最长台阶的切削加工长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-1（续）行④：多刀车削，每个台阶一把刀",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-5",
+  "name": "多刀车削（每个台阶一把刀）切入长度",
+  "formula_latex": "l_1 = a_{\\mathrm{p}}\\left(\\frac{1}{\\tan \\kappa_{\\mathrm{r}}} + \\frac{1}{\\tan \\theta}\\right) + (3 \\sim 5)",
+  "formula_plain": "l_1 = a_p*(1/tan(κ_r) + 1/tan(θ)) + (3~5)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "κ_r",
+    "meaning": "主偏角",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "θ",
+    "meaning": "斜向切入角（图示 θ < κ'_r）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-1（续）行④：多刀车削（图中标示 θ < κ'_r）",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-6",
+  "name": "多刀车削（每个台阶一把刀）切出长度",
+  "formula_latex": "l_2 = 1 \\sim 3",
+  "formula_plain": "l_2 = 1~3",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-1（续）行④：多刀车削",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-7",
+  "name": "多刀车削（最长台阶用 m 把刀）机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}",
+  "formula_plain": "T_j = L/(f*n)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转刀具进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "机床主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "表6.2-1（续）行④：多刀车削，最长台阶用 m 把刀",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-8",
+  "name": "多刀车削（最长台阶用 m 把刀）行程长度",
+  "formula_latex": "L = l + l_1 + l_2 = \\frac{l_{\\max}}{m} + l_1 + l_2",
+  "formula_plain": "L = l + l_1 + l_2 = l_max/m + l_1 + l_2",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "单刀切削加工长度（l_max/m）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_max",
+    "meaning": "最长台阶的切削加工长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "m",
+    "meaning": "加工最长台阶的刀具数目",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度（同上，即 HF-p232-5）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度（同上，即 HF-p232-6）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-1（续）行④：当 l_max/m 大于其余各台阶的加工长度时",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p232-9",
+  "name": "刨削和插削每分钟的双行程次数",
+  "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{L(1 + k)}",
+  "formula_plain": "n_d = 1000*v / (L*(1+k))",
+  "symbols": [
+   {
+    "symbol": "n_d",
+    "meaning": "每分钟的双行程次数",
+    "unit": "双行程/min"
+   },
+   {
+    "symbol": "v",
+    "meaning": "切削速度（6.2.2处未单列单位，表6.2-3行2备注3注为机床平均速度 m/min）",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具或工作台行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "考虑刨削或插削空回行程快于工作行程的系数（龙门刨床 0.4~0.75；牛头刨床 0.7~0.9；插床 0.65~0.93）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "6.2.2 刨削和插削加工；龙门刨床 k=0.4~0.75，牛头刨床 k=0.7~0.9，插床 k=0.65~0.93",
+  "book_page": 232,
+  "pdf_page": 240,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p233-1",
+  "name": "刨平面或插平面机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{B + l_1 + l_2 + l_3}{f_{\\mathrm{d}} n_{\\mathrm{d}}}i",
+  "formula_plain": "T_j = ((B+l_1+l_2+l_3)/(f_d*n_d))*i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "B",
+    "meaning": "刨削或插削的宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度（计算和确定同车削）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度（计算和确定同车削）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_3",
+    "meaning": "试切附加长度（计算和确定同车削，见表6.2-2）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_d",
+    "meaning": "每双行程刀具进给量",
+    "unit": "mm/双行程"
+   },
+   {
+    "symbol": "n_d",
+    "meaning": "每分钟的双行程次数",
+    "unit": "双行程/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "进给次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-3：刨平面或插平面；l_1、l_2、l_3 同车削；l_4、l_5 见表6.2-4",
+  "book_page": 233,
+  "pdf_page": 241,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p233-2",
+  "name": "刨削和插削每分钟双行程次数（表6.2-3）",
+  "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{L(1 + k)}",
+  "formula_plain": "n_d = 1000*v / (L*(1+k))",
+  "symbols": [
+   {
+    "symbol": "n_d",
+    "meaning": "每分钟的双行程次数",
+    "unit": "双行程/min"
+   },
+   {
+    "symbol": "v",
+    "meaning": "机床平均速度（见表6.2-3 刨槽或插槽备注 3）",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具或工作台行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "考虑空回行程快于工作行程的系数（同 6.2.2）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-3：刨平面或插平面、刨槽或插槽",
+  "book_page": 233,
+  "pdf_page": 241,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p233-3",
+  "name": "刨削和插削行程长度",
+  "formula_latex": "L = l + l_4 + l_5",
+  "formula_plain": "L = l + l_4 + l_5",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "刀具或工作台行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "切削加工长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_4",
+    "meaning": "工作行程开始时刀具对工件的超出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_5",
+    "meaning": "工作行程结束时刀具对工件的超出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-3：刨平面或插平面、刨槽或插槽；l_4+l_5 值见表6.2-4",
+  "book_page": 233,
+  "pdf_page": 241,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p233-4",
+  "name": "刨槽或插槽机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{H}{f_{\\mathrm{d}} n_{\\mathrm{d}}}",
+  "formula_plain": "T_j = H / (f_d*n_d)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "H",
+    "meaning": "切刀行程量（手动进给时 H=h，机动进给时 H=h+1）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "h",
+    "meaning": "被加工槽的深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_d",
+    "meaning": "每双行程刀具进给量",
+    "unit": "mm/双行程"
+   },
+   {
+    "symbol": "n_d",
+    "meaning": "每分钟的双行程次数",
+    "unit": "双行程/min"
+   }
+  ],
+  "conditions": "表6.2-3：刨槽或插槽；手动进给时 H=h，机动进给时 H=h+1；l_4、l_5 值见表6.2-4",
+  "book_page": 233,
+  "pdf_page": 241,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p233-5",
+  "name": "钻孔和钻中心孔机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn} = \\frac{l + l_1 + l_2}{fn}",
+  "formula_plain": "T_j = L/(f*n) = (l+l_1+l_2)/(f*n)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "切削加工长度（孔深）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度（钻中心孔和钻盲孔时 l_2=0）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "每转进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "表6.2-5 行1：钻孔和钻中心孔；钻中心孔和钻盲孔时 l_2=0",
+  "book_page": 233,
+  "pdf_page": 241,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p233-6",
+  "name": "钻孔和钻中心孔刀具切入长度",
+  "formula_latex": "l_1 = \\frac{D}{2}\\cot \\kappa_{\\mathrm{r}} + (1 \\sim 2)",
+  "formula_plain": "l_1 = (D/2)*cot(κ_r) + (1~2)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "D",
+    "meaning": "孔径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "κ_r",
+    "meaning": "主偏角",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-5 行1：钻孔和钻中心孔",
+  "book_page": 233,
+  "pdf_page": 241,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p233-7",
+  "name": "钻孔和钻中心孔刀具切出长度",
+  "formula_latex": "l_2 = 1 \\sim 4",
+  "formula_plain": "l_2 = 1~4",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-5 行1：钻通孔；钻中心孔和钻盲孔时 l_2=0",
+  "book_page": 233,
+  "pdf_page": 241,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-1",
+  "name": "扩钻、扩孔和铰圆柱孔机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn} = \\frac{l + l_1 + l_2}{fn}",
+  "formula_plain": "T_j = L/(f*n) = (l+l_1+l_2)/(f*n)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "加工长度（孔深）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度（扩钻盲孔、扩盲孔和铰盲孔时 l_2=0；扩钻、扩孔时 l_2=2~4；铰圆柱孔时见表6.2-6）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "每转进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "表6.2-5（续）行2：扩钻、扩孔和铰圆柱孔；盲孔 l_2=0；扩钻/扩孔通孔 l_2=2~4；铰圆柱孔 l_2 见表6.2-6",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-2",
+  "name": "扩钻、扩孔和铰圆柱孔刀具切入长度",
+  "formula_latex": "l_1 = \\frac{D - d_1}{2}\\cot \\kappa_{\\mathrm{r}} + (1 \\sim 2)",
+  "formula_plain": "l_1 = ((D-d_1)/2)*cot(κ_r) + (1~2)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "D",
+    "meaning": "扩、铰后的孔径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_1",
+    "meaning": "扩、铰前的孔径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "κ_r",
+    "meaning": "主偏角",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-5（续）行2：扩钻、扩孔和铰圆柱孔",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-3",
+  "name": "锪倒角、锪埋头孔和锪凸台机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn} = \\frac{l + l_1}{fn}",
+  "formula_plain": "T_j = L/(f*n) = (l+l_1)/(f*n)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "加工深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "每转进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "表6.2-5（续）行3：锪倒角、锪埋头孔和锪凸台",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-4",
+  "name": "锪倒角、锪埋头孔和锪凸台刀具切入长度",
+  "formula_latex": "l_1 = 1 \\sim 2",
+  "formula_plain": "l_1 = 1~2",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-5（续）行3：锪倒角、锪埋头孔和锪凸台",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-5",
+  "name": "扩和铰圆锥孔机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i = \\frac{L_{\\mathrm{p}} + l_2}{fn}i",
+  "formula_plain": "T_j = (L/(f*n))*i = ((L_p+l_2)/(f*n))*i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_p",
+    "meaning": "行程计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "原书主公式写作 l_2（但下方辅助式误印作 l_1=1~2，需人工核对）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "每转进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "进给次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-5（续）行4：扩和铰圆锥孔",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-6",
+  "name": "扩和铰圆锥孔切入/超出长度（原文印作 l1）",
+  "formula_latex": "l_1 = 1 \\sim 2",
+  "formula_plain": "l_1 = 1~2",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "原文印作 l_1（疑与 HF-p234-5 中的 l_2 印刷不一致，保留原样）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-5（续）行4：扩和铰圆锥孔（原书如此印刷）",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-7",
+  "name": "扩和铰圆锥孔行程计算长度",
+  "formula_latex": "L_{\\mathrm{p}} = \\frac{D - d}{2\\tan \\kappa_{\\mathrm{r}}}",
+  "formula_plain": "L_p = (D-d)/(2*tan(κ_r))",
+  "symbols": [
+   {
+    "symbol": "L_p",
+    "meaning": "行程计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "D",
+    "meaning": "圆锥孔大端直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "圆锥孔小端/预制孔直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "κ_r",
+    "meaning": "主偏角（κ_r = α/2）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-5（续）行4：扩和铰圆锥孔",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-8",
+  "name": "扩和铰圆锥孔主偏角",
+  "formula_latex": "\\kappa_{\\mathrm{r}} = \\frac{\\alpha}{2}",
+  "formula_plain": "κ_r = α/2",
+  "symbols": [
+   {
+    "symbol": "κ_r",
+    "meaning": "主偏角",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "α",
+    "meaning": "圆锥角",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-5（续）行4：扩和铰圆锥孔",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p234-9",
+  "name": "铰圆柱孔背吃刀量（表6.2-6表头定义）",
+  "formula_latex": "a_{\\mathrm{p}} = \\frac{D - d}{2}",
+  "formula_plain": "a_p = (D-d)/2",
+  "symbols": [
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度/单边铰削余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "D",
+    "meaning": "铰后孔径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铰前孔径（注意表6.2-5行2记作 d_1）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-6：铰圆柱孔的超出长度 l_2 查表参数",
+  "book_page": 234,
+  "pdf_page": 242,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H17"
+ },
+ {
+  "formula_id": "HF-p235-1",
+  "name": "工作台的进给量",
+  "formula_latex": "f_{\\mathrm{M}} = f_z z n",
+  "formula_plain": "f_M = f_z * z * n",
+  "symbols": [
+   {
+    "symbol": "f_M",
+    "meaning": "工作台的进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "f_z",
+    "meaning": "铣刀每齿的进给量",
+    "unit": "mm/z"
+   },
+   {
+    "symbol": "z",
+    "meaning": "铣刀齿数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "铣刀转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "6.2.4 铣削常用符号",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-2",
+  "name": "铣键槽（两端开口）机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{f_{\\mathrm{Mz}}} i",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / f_Mz) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "键槽长度（见示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mz",
+    "meaning": "工作台的水平进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数（通常 i=1，即一次铣削到规定深度）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-7：铣键槽（两端开口）；通常 i=1",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-3",
+  "name": "铣键槽（两端开口）切入长度",
+  "formula_latex": "l_1 = 0.5d + (1 \\sim 2)",
+  "formula_plain": "l_1 = 0.5*d + (1~2)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7：铣键槽（两端开口）",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-4",
+  "name": "铣键槽（两端开口）切出长度",
+  "formula_latex": "l_2 = 1 \\sim 3",
+  "formula_plain": "l_2 = 1~3",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7：铣键槽（两端开口）",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-5",
+  "name": "铣键槽（两端开口）走刀次数",
+  "formula_latex": "i = \\frac{h}{a_{\\mathrm{p}}}",
+  "formula_plain": "i = h / a_p",
+  "symbols": [
+   {
+    "symbol": "i",
+    "meaning": "走刀次数（通常 i=1，即一次铣削到规定深度）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "h",
+    "meaning": "键槽深度",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "铣削深度（平行于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7：铣键槽（两端开口）；通常 i=1，即一次铣削到规定深度",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-6",
+  "name": "铣键槽（一端闭口）切出长度",
+  "formula_latex": "l_2 = 0",
+  "formula_plain": "l_2 = 0",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7：铣键槽（一端闭口）；其余计算同铣键槽（两端开口）",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-7",
+  "name": "铣键槽（两端闭口）机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{h + l_1}{f_{\\mathrm{Mc}}} + \\frac{l - d}{f_{\\mathrm{Mz}}}",
+  "formula_plain": "T_j = (h + l_1)/f_Mc + (l - d)/f_Mz",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "h",
+    "meaning": "键槽深度",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mc",
+    "meaning": "工作台的垂直进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "键槽长度（见示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mz",
+    "meaning": "工作台的水平进给量",
+    "unit": "mm/min"
+   }
+  ],
+  "conditions": "表6.2-7：铣键槽（两端闭口）",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-8",
+  "name": "铣键槽（两端闭口）切入长度",
+  "formula_latex": "l_1 = 1 \\sim 2",
+  "formula_plain": "l_1 = 1~2",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7：铣键槽（两端闭口）",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-9",
+  "name": "铣半圆键槽机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1}{f_{\\mathrm{Mc}}} = \\frac{h + l_1}{f_{\\mathrm{Mc}}}",
+  "formula_plain": "T_j = (l + l_1)/f_Mc = (h + l_1)/f_Mc",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "原文印作 l（与 h 等同）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "h",
+    "meaning": "键槽深度",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mc",
+    "meaning": "工作台的垂直进给量",
+    "unit": "mm/min"
+   }
+  ],
+  "conditions": "表6.2-7：铣半圆键槽",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p235-10",
+  "name": "铣半圆键槽切入长度",
+  "formula_latex": "l_1 = 1 \\sim 2",
+  "formula_plain": "l_1 = 1~2",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7：铣半圆键槽",
+  "book_page": 235,
+  "pdf_page": 243,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-1",
+  "name": "圆柱铣刀铣平面、三面刃铣刀铣槽机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{f_{\\mathrm{Mz}}} i",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / f_Mz) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "加工长度（见示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mz",
+    "meaning": "工作台的水平进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-7（续）：圆柱铣刀铣平面、三面刃铣刀铣槽",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-2",
+  "name": "圆柱铣刀铣平面、三面刃铣刀铣槽切入长度",
+  "formula_latex": "l_1 = \\sqrt{a_{\\mathrm{e}}(d - a_{\\mathrm{e}})} + (1 \\sim 3)",
+  "formula_plain": "l_1 = sqrt(a_e*(d - a_e)) + (1~3)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_e",
+    "meaning": "铣削宽度（垂直于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：圆柱铣刀铣平面、三面刃铣刀铣槽",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-3",
+  "name": "圆柱铣刀铣平面、三面刃铣刀铣槽切出长度",
+  "formula_latex": "l_2 = 2 \\sim 5",
+  "formula_plain": "l_2 = 2~5",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：圆柱铣刀铣平面、三面刃铣刀铣槽",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-4",
+  "name": "端面铣刀铣平面（对称铣削）机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{f_{\\mathrm{Mz}}}",
+  "formula_plain": "T_j = (l + l_1 + l_2) / f_Mz",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "加工长度（见示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mz",
+    "meaning": "工作台的水平进给量",
+    "unit": "mm/min"
+   }
+  ],
+  "conditions": "表6.2-7（续）：端面铣刀铣平面（对称铣削）",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-5",
+  "name": "端面铣刀铣平面（对称铣削，κ_r=90°）切入长度",
+  "formula_latex": "l_1 = 0.5\\left(d - \\sqrt{d^2 - a_{\\mathrm{e}}^2}\\right) + (1 \\sim 3)",
+  "formula_plain": "l_1 = 0.5*(d - sqrt(d^2 - a_e^2)) + (1~3)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_e",
+    "meaning": "铣削宽度（垂直于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：端面铣刀铣平面（对称铣削），当主偏角 κ_r=90° 时",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-6",
+  "name": "端面铣刀铣平面（对称铣削，κ_r<90°）切入长度",
+  "formula_latex": "l_1 = 0.5\\left(d - \\sqrt{d^2 - a_{\\mathrm{e}}^2}\\right) + \\frac{a_{\\mathrm{p}}}{\\tan\\kappa_{\\mathrm{r}}} + (1 \\sim 2)",
+  "formula_plain": "l_1 = 0.5*(d - sqrt(d^2 - a_e^2)) + a_p/tan(κ_r) + (1~2)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_e",
+    "meaning": "铣削宽度（垂直于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "铣削深度（平行于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "κ_r",
+    "meaning": "主偏角",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-7（续）：端面铣刀铣平面（对称铣削），当主偏角 κ_r<90° 时",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-7",
+  "name": "端面铣刀铣平面（对称铣削）切出长度",
+  "formula_latex": "l_2 = 1 \\sim 3",
+  "formula_plain": "l_2 = 1~3",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：端面铣刀铣平面（对称铣削）",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-8",
+  "name": "端面铣刀铣平面（不对称铣削）切入长度",
+  "formula_latex": "l_1 = 0.5d - \\sqrt{C_0(d - C_0)} + (1 \\sim 3)",
+  "formula_plain": "l_1 = 0.5*d - sqrt(C_0*(d - C_0)) + (1~3)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "C_0",
+    "meaning": "示意图所示边距/偏置量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-7（续）：端面铣刀铣平面（不对称铣削）；示意图注 a_e > 0.6d",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-9",
+  "name": "端面铣刀铣平面（不对称铣削）边距 C_0",
+  "formula_latex": "C_0 = (0.03 \\sim 0.05)d",
+  "formula_plain": "C_0 = (0.03~0.05)*d",
+  "symbols": [
+   {
+    "symbol": "C_0",
+    "meaning": "示意图所示边距/偏置量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：端面铣刀铣平面（不对称铣削）；示意图注 a_e > 0.6d",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-10",
+  "name": "端面铣刀铣平面（不对称铣削）切出长度",
+  "formula_latex": "l_2 = 3 \\sim 5",
+  "formula_plain": "l_2 = 3~5",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：端面铣刀铣平面（不对称铣削）；示意图注 a_e > 0.6d",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-11",
+  "name": "轮廓铣削和仿形铣削机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{f_{\\mathrm{Mz}}} i",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / f_Mz) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "铣削轮廓的实际长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mz",
+    "meaning": "工作台的水平进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-7（续）：轮廓铣削和仿形铣削",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-12",
+  "name": "轮廓铣削和仿形铣削切入长度",
+  "formula_latex": "l_1 = a_{\\mathrm{p}} + (1 \\sim 2)",
+  "formula_plain": "l_1 = a_p + (1~2)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "铣削深度（平行于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：轮廓铣削和仿形铣削",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-13",
+  "name": "轮廓铣削和仿形铣削切出长度",
+  "formula_latex": "l_2 = \\begin{cases} 0 & \\text{（封闭轮廓铣削时）} \\\\ 1 \\sim 3 & \\text{（非封闭轮廓铣削时）} \\end{cases}",
+  "formula_plain": "封闭轮廓铣削时 l_2 = 0；非封闭轮廓铣削时 l_2 = 1~3",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：封闭轮廓铣削时 l_2=0；非封闭轮廓铣削时 l_2=1~3",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p236-14",
+  "name": "回转铣削机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{f_{\\mathrm{M}}} = \\frac{\\pi D_0}{f_{\\mathrm{M}}}",
+  "formula_plain": "T_j = L / f_M = π * D_0 / f_M",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "回转行程长度（π D_0）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D_0",
+    "meaning": "工作台直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_M",
+    "meaning": "工作台的进给量",
+    "unit": "mm/min"
+   }
+  ],
+  "conditions": "表6.2-7（续）：回转铣削",
+  "book_page": 236,
+  "pdf_page": 244,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p237-1",
+  "name": "圆柱铣刀、圆盘铣刀铣削圆形表面机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{f_{\\mathrm{M}}} i",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / f_M) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "切削长度（见 HF-p237-2）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度（见 HF-p237-3）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度（见 HF-p237-4）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_M",
+    "meaning": "工作台的进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-7（续）：圆柱铣刀、圆盘铣刀铣削圆形表面",
+  "book_page": 237,
+  "pdf_page": 245,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p237-2",
+  "name": "圆柱铣刀、圆盘铣刀铣削圆形表面切削长度",
+  "formula_latex": "l = \\sqrt{d_1^2 - (d_1 - 2a_{\\mathrm{p}})^2}",
+  "formula_plain": "l = sqrt(d_1^2 - (d_1 - 2*a_p)^2)",
+  "symbols": [
+   {
+    "symbol": "l",
+    "meaning": "切削长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_1",
+    "meaning": "工件直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "铣削深度（平行于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：圆柱铣刀、圆盘铣刀铣削圆形表面",
+  "book_page": 237,
+  "pdf_page": 245,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p237-3",
+  "name": "圆柱铣刀、圆盘铣刀铣削圆形表面切入长度（原书照录）",
+  "formula_latex": "l_1 = \\sqrt{(d_1 a_{\\mathrm{p}} - a_{\\mathrm{p}}^2) + d_1 a_{\\mathrm{p}}} - \\sqrt{d_1 a_{\\mathrm{p}} - a_{\\mathrm{p}}} + (1 \\sim 3)",
+  "formula_plain": "l_1 = sqrt((d_1*a_p - a_p^2) + d_1*a_p) - sqrt(d_1*a_p - a_p) + (1~3)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "刀具切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_1",
+    "meaning": "工件直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "铣削深度（平行于铣刀轴线方向测量的切削层尺寸）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：圆柱铣刀、圆盘铣刀铣削圆形表面；注：原书印式第一根号内含 +d_1*a_p、第二根号内为 -a_p（疑为原书误植，工程应用前需人工核对）",
+  "book_page": 237,
+  "pdf_page": 245,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p237-4",
+  "name": "圆柱铣刀、圆盘铣刀铣削圆形表面切出长度",
+  "formula_latex": "l_2 = 2 \\sim 5",
+  "formula_plain": "l_2 = 2~5",
+  "symbols": [
+   {
+    "symbol": "l_2",
+    "meaning": "刀具切出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-7（续）：圆柱铣刀、圆盘铣刀铣削圆形表面",
+  "book_page": 237,
+  "pdf_page": 245,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p237-5",
+  "name": "纵进给法磨外圆机动时间（单行程横向进给）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L z_{\\mathrm{b}} k}{n f_{\\mathrm{a}} f_{\\mathrm{rs}}}",
+  "formula_plain": "T_j = (L * z_b * k) / (n * f_a * f_rs)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "磨轮行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-9和表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工件每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "轴（纵）向进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "f_rs",
+    "meaning": "单行程磨削深度（或横向）进给量",
+    "unit": "mm/单行程"
+   }
+  ],
+  "conditions": "表6.2-8：纵进给法磨外圆，磨轮按工作台单行程横向进给时",
+  "book_page": 237,
+  "pdf_page": 245,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p237-6",
+  "name": "纵进给法磨外圆机动时间（双行程横向进给）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{2 L z_{\\mathrm{b}} k}{n f_{\\mathrm{a}} f_{\\mathrm{rd}}}",
+  "formula_plain": "T_j = (2 * L * z_b * k) / (n * f_a * f_rd)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "磨轮行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-9和表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工件每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "轴（纵）向进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "f_rd",
+    "meaning": "双行程磨削深度（或横向）进给量",
+    "unit": "mm/双行程"
+   }
+  ],
+  "conditions": "表6.2-8：纵进给法磨外圆，磨轮按工作台双行程横向进给时",
+  "book_page": 237,
+  "pdf_page": 245,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p237-7",
+  "name": "纵进给法磨外圆磨轮行程长度",
+  "formula_latex": "L = \\begin{cases} l & \\text{（通磨时，图 a）} \\\\ l - \\frac{B}{2} & \\text{（一面有端面和圆角时，图 b）} \\\\ l - B & \\text{（两面都有端面和圆角时，图 c）} \\end{cases}",
+  "formula_plain": "通磨时（图 a），L = l；一面有端面和圆角时（图 b），L = l - B/2；两面都有端面和圆角时（图 c），L = l - B",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "磨轮行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "加工面长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "砂轮宽度（图中标 B，节首符号表为 B_M）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-8：纵进给法磨外圆（图 a、b、c）",
+  "book_page": 237,
+  "pdf_page": 245,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p238-1",
+  "name": "切入法磨外圆机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\left(\\frac{z_{\\mathrm{b}} A}{f_{\\mathrm{r}}} + t k_1\\right) k",
+  "formula_plain": "T_j = (z_b * A / f_r + t * k_1) * k",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "A",
+    "meaning": "切入次数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_r",
+    "meaning": "切入法磨削进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "t",
+    "meaning": "光磨时间（见表6.2-11）",
+    "unit": "min"
+   },
+   {
+    "symbol": "k_1",
+    "meaning": "光磨时间的修正系数（见表6.2-12）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-9和表6.2-10）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：切入法磨外圆",
+  "book_page": 238,
+  "pdf_page": 246,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p238-2",
+  "name": "无心磨床磨外圆（通磨法）机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{(l q + B_{\\mathrm{M}}) i k}{f_{\\mathrm{a}} q}",
+  "formula_plain": "T_j = ((l * q + B_M) * i * k) / (f_a * q)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "工件磨削长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "q",
+    "meaning": "每批工件数量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "B_M",
+    "meaning": "砂轮宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "i",
+    "meaning": "原文未在本节定义（疑似磨削通过次数）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "轴向进给量（见 HF-p238-3，此处量纲为 mm/min）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：无心磨床磨外圆，通磨法",
+  "book_page": 238,
+  "pdf_page": 246,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p238-3",
+  "name": "无心磨床磨外圆（通磨法）轴向进给量",
+  "formula_latex": "f_{\\mathrm{a}} = 1000 v \\sin\\alpha = \\pi d_{\\text{导}} n_{\\text{导}} (\\sin\\alpha) \\eta",
+  "formula_plain": "f_a = 1000 * v * sin(α) = π * d_导 * n_导 * (sin(α)) * η",
+  "symbols": [
+   {
+    "symbol": "f_a",
+    "meaning": "轴向进给量（此式量纲 mm/min，与 6.2.5 节首符号表 mm/r 不同）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "v",
+    "meaning": "工件速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "α",
+    "meaning": "导轮倾斜角（粗磨时 α=3°~5°，精磨时 α=1°~3.5°）",
+    "unit": "°"
+   },
+   {
+    "symbol": "d_导",
+    "meaning": "导轮直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "n_导",
+    "meaning": "导轮每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "η",
+    "meaning": "系数（0.85~0.90）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：无心磨床磨外圆，通磨法；粗磨时 α=3°~5°，精磨时 α=1°~3.5°；η=0.85~0.90",
+  "book_page": 238,
+  "pdf_page": 246,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p238-4",
+  "name": "无心磨床磨外圆系数 η",
+  "formula_latex": "\\eta = 0.85 \\sim 0.90",
+  "formula_plain": "η = 0.85~0.90",
+  "symbols": [
+   {
+    "symbol": "η",
+    "meaning": "无心磨床进给速度滑移/修正系数（原文未具名）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：无心磨床磨外圆（通磨法与备注均标注 η=0.85~0.90）",
+  "book_page": 238,
+  "pdf_page": 246,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p238-5",
+  "name": "无心磨床磨外圆（切入法）机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{z_{\\mathrm{b}} d k}{d_{\\text{导}} n_{\\text{导}} \\eta f_{\\mathrm{ra}}}",
+  "formula_plain": "T_j = (z_b * d * k) / (d_导 * n_导 * η * f_ra)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "工件直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d_导",
+    "meaning": "导轮直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "n_导",
+    "meaning": "导轮每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "η",
+    "meaning": "系数（0.85~0.90）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_ra",
+    "meaning": "切入法磨削深度进给量",
+    "unit": "mm/r"
+   }
+  ],
+  "conditions": "表6.2-8（续）：无心磨床磨外圆，切入法（原式照录，分母无 π，详见核对清单）",
+  "book_page": 238,
+  "pdf_page": 246,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p238-6",
+  "name": "磨内圆机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{2 l z_{\\mathrm{b}} k}{n f_{\\mathrm{a}} f_{\\mathrm{rd}}}",
+  "formula_plain": "T_j = (2 * l * z_b * k) / (n * f_a * f_rd)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "内孔磨削行程/加工长度（见示意图）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工件每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "轴（纵）向进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "f_rd",
+    "meaning": "双行程磨削深度（或横向）进给量",
+    "unit": "mm/双行程"
+   }
+  ],
+  "conditions": "表6.2-8（续）：磨内圆",
+  "book_page": 238,
+  "pdf_page": 246,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p238-7",
+  "name": "无心磨床磨内圆机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{z_{\\mathrm{b}}}{n_{\\mathrm{d}} f_{\\mathrm{rd}}}",
+  "formula_plain": "T_j = z_b / (n_d * f_rd)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "n_d",
+    "meaning": "磨轮每分钟双行程数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_rd",
+    "meaning": "双行程磨削深度（或横向）进给量",
+    "unit": "mm/双行程"
+   }
+  ],
+  "conditions": "表6.2-8（续）：无心磨床磨内圆",
+  "book_page": 238,
+  "pdf_page": 246,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-1",
+  "name": "在矩台磨床上用磨轮圆周磨平面机动时间（单行程进给）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L b z_{\\mathrm{b}} k}{1000 v f_{\\mathrm{a}} f_{\\mathrm{rs}} z}",
+  "formula_plain": "T_j = (L * b * z_b * k) / (1000 * v * f_a * f_rs * z)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "磨削计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "b",
+    "meaning": "工件磨削宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "v",
+    "meaning": "工作台往复运动的速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "工作台往复一次砂轮轴向进给量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_rs",
+    "meaning": "单行程磨削深度（或横向）进给量",
+    "unit": "mm/单行程"
+   },
+   {
+    "symbol": "z",
+    "meaning": "同时磨削工件数量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在矩台磨床上用磨轮圆周磨平面，单行程进给时",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-2",
+  "name": "在矩台磨床上用磨轮圆周磨平面机动时间（双行程进给）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{2 L b z_{\\mathrm{b}} k}{1000 v f_{\\mathrm{a}} f_{\\mathrm{rd}} z}",
+  "formula_plain": "T_j = (2 * L * b * z_b * k) / (1000 * v * f_a * f_rd * z)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "磨削计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "b",
+    "meaning": "工件磨削宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "v",
+    "meaning": "工作台往复运动的速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "工作台往复一次砂轮轴向进给量",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_rd",
+    "meaning": "双行程磨削深度（或横向）进给量",
+    "unit": "mm/双行程"
+   },
+   {
+    "symbol": "z",
+    "meaning": "同时磨削工件数量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在矩台磨床上用磨轮圆周磨平面，双行程进给时",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-3",
+  "name": "在矩台磨床上用磨轮圆周磨平面计算长度",
+  "formula_latex": "L = l + 20",
+  "formula_plain": "L = l + 20",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "磨削计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "工件磨削面长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在矩台磨床上用磨轮圆周磨平面",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-4",
+  "name": "在矩台磨床上用砂轮端面磨平面机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L z_{\\mathrm{b}} k}{1000 v f_{\\mathrm{rs}} z}",
+  "formula_plain": "T_j = (L * z_b * k) / (1000 * v * f_rs * z)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "磨削计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "v",
+    "meaning": "工作台往复运动的速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "f_rs",
+    "meaning": "单行程磨削深度（或横向）进给量",
+    "unit": "mm/单行程"
+   },
+   {
+    "symbol": "z",
+    "meaning": "同时磨削工件数量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在矩台磨床上用砂轮端面磨平面",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-5",
+  "name": "在矩台磨床上用砂轮端面磨平面计算长度",
+  "formula_latex": "L = l + d_{\\mathrm{M}} + 10",
+  "formula_plain": "L = l + d_M + 10",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "磨削计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "工件磨削面长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_M",
+    "meaning": "砂轮直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在矩台磨床上用砂轮端面磨平面",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-6",
+  "name": "在圆台磨床上用磨轮圆周磨平面机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L z_{\\mathrm{b}} k}{n f_{\\mathrm{a}} f_{\\mathrm{rs}} z}",
+  "formula_plain": "T_j = (L * z_b * k) / (n * f_a * f_rs * z)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "磨削计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工作台每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "工作台往复一次砂轮轴向进给量（或轴向进给量，备注称其余符号意义同上）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_rs",
+    "meaning": "单行程磨削深度（或横向）进给量",
+    "unit": "mm/单行程"
+   },
+   {
+    "symbol": "z",
+    "meaning": "同时磨削工件数量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在圆台磨床上用磨轮圆周磨平面",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-7",
+  "name": "在圆台磨床上用磨轮圆周磨平面计算长度",
+  "formula_latex": "L = B + b + 10",
+  "formula_plain": "L = B + b + 10",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "磨削计算长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "环形工作台径向宽度（见示意图）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "b",
+    "meaning": "工件磨削面宽度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在圆台磨床上用磨轮圆周磨平面",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-8",
+  "name": "在圆台磨床上用磨轮端面磨平面机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{z_{\\mathrm{b}} k}{n f_{\\mathrm{ra}} z}",
+  "formula_plain": "T_j = (z_b * k) / (n * f_ra * z)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "k",
+    "meaning": "修磨系数（见表6.2-10）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工作台每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_ra",
+    "meaning": "切入法磨削深度进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "z",
+    "meaning": "同时磨削工件数量",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "表6.2-8（续）：在圆台磨床上用磨轮端面磨平面",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-9",
+  "name": "珩磨机动时间",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{2 L n_{\\mathrm{d}}}{1000 v}",
+  "formula_plain": "T_j = (2 * L * n_d) / (1000 * v)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "珩磨头的行程",
+    "unit": "mm"
+   },
+   {
+    "symbol": "n_d",
+    "meaning": "除去余量所需的行程数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "v",
+    "meaning": "珩磨头往复运动的速度",
+    "unit": "m/min"
+   }
+  ],
+  "conditions": "表6.2-8（续）：珩磨",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-10",
+  "name": "珩磨头行程",
+  "formula_latex": "L = l + 2b - l_1",
+  "formula_plain": "L = l + 2*b - l_1",
+  "symbols": [
+   {
+    "symbol": "L",
+    "meaning": "珩磨头的行程",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "孔的长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "b",
+    "meaning": "每面超出量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "磨条的长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-8（续）：珩磨",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p239-11",
+  "name": "珩磨每面超出量",
+  "formula_latex": "b = 15 \\sim 25",
+  "formula_plain": "b = 15~25",
+  "symbols": [
+   {
+    "symbol": "b",
+    "meaning": "每面超出量",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表6.2-8（续）：珩磨",
+  "book_page": 239,
+  "pdf_page": 247,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H18"
+ },
+ {
+  "formula_id": "HF-p241-1",
+  "name": "用模数盘铣刀铣圆柱齿轮机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{\\left(\\frac{B}{\\cos\\beta} + l_1 + l_2\\right) z_i}{f_{\\mathrm{M}}}",
+  "formula_plain": "T_j = ((B/cosβ + l_1 + l_2) * z_i) / f_M",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "B",
+    "meaning": "齿轮宽度（同时加工多个齿轮时为所有齿轮宽度之和，算出的 T_j 应被齿轮数除）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "β",
+    "meaning": "螺旋角（β=0 为铣直齿齿轮）",
+    "unit": "°"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度（见 HF-p241-2）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度（见 HF-p241-2）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_i",
+    "meaning": "原书印作 z_i（疑似齿数 z 与切削次数 i 之积 zi 误排）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_M",
+    "meaning": "每分钟进给量",
+    "unit": "mm/min"
+   }
+  ],
+  "conditions": "β=0 为铣直齿齿轮；同时加工多个齿轮时 B 为所有齿轮宽度之和，算出的 T_j 应被齿轮数除；h≤13 时一次切削；h≥14~26 时分两次切削（第一次切深 13mm，第二次切至全深，分两次算 l_1 取平均值代入）；h≥27~36 时分三次切削（l_1 与 T_j 计算同上）。注：分子原书印作 z_i，需人工核对是否应为 zi。",
+  "book_page": 241,
+  "pdf_page": 249,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p241-2",
+  "name": "用模数盘铣刀铣圆柱齿轮切入/切出长度（表6.2-13）",
+  "formula_latex": "l_1 = \\sqrt{h(D - h)} + (2 \\sim 3), \\quad l_2 = 2 \\sim 4",
+  "formula_plain": "l_1 = sqrt(h*(D - h)) + (2~3); l_2 = 2~4",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "h",
+    "meaning": "全齿高（分多次切削时为各次切深）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "D",
+    "meaning": "刀具直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "适用于用模数盘铣刀铣圆柱齿轮；h≥14~26 分两次、h≥27~36 分三次切削时，分次计算 l_1 取平均值代入 T_j。",
+  "book_page": 241,
+  "pdf_page": 249,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p241-3",
+  "name": "用模数盘铣刀铣蜗轮机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{(h + l_1)z}{f_{\\mathrm{M}}}, \\quad h = 2.2m, \\quad l_1 = 0.55m",
+  "formula_plain": "T_j = ((h + l_1) * z) / f_M; h = 2.2*m; l_1 = 0.55*m",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "h",
+    "meaning": "全齿高",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z",
+    "meaning": "齿轮（蜗轮）的齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "m",
+    "meaning": "齿轮模数",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_M",
+    "meaning": "每分钟进给量",
+    "unit": "mm/min"
+   }
+  ],
+  "conditions": "原文未注明附加条件（适用于用模数盘铣刀铣蜗轮）。",
+  "book_page": 241,
+  "pdf_page": 249,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p241-4",
+  "name": "用滚刀滚圆柱齿轮机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{\\left(\\frac{B}{\\cos\\beta} + l_1 + l_2\\right) z}{q n f_{\\mathrm{a}}}",
+  "formula_plain": "T_j = ((B/cosβ + l_1 + l_2) * z) / (q * n * f_a)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "B",
+    "meaning": "齿轮宽度（意义同模数盘铣刀铣圆柱齿轮）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "β",
+    "meaning": "螺旋角（意义同上）",
+    "unit": "°"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度（见 HF-p241-5）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度（见 HF-p241-5）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z",
+    "meaning": "齿轮的齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "q",
+    "meaning": "滚刀头数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "n",
+    "meaning": "滚刀每分钟转数",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "工件每转轴向进给量（注：原图误标作 f_q）",
+    "unit": "mm/r"
+   }
+  ],
+  "conditions": "β、B 意义同上；h≤13 时可一次切削；h>13~36 时分两次切削，第一次 h=1.4m，第二次 h=0.85m，分别计算 l_1，将其平均值代入 T_j 公式。注：原书 l_1+l_2 加号上方有一印刷墨点，非数学符号。",
+  "book_page": 241,
+  "pdf_page": 249,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p241-5",
+  "name": "用滚刀滚圆柱齿轮切入/切出长度（表6.2-13）",
+  "formula_latex": "l_1 = \\sqrt{h(D - h)} + (2 \\sim 3), \\quad l_2 = 2 \\sim 5",
+  "formula_plain": "l_1 = sqrt(h*(D - h)) + (2~3); l_2 = 2~5",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "h",
+    "meaning": "全齿高（分两次切削时第一次取 1.4m，第二次取 0.85m）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "D",
+    "meaning": "刀具直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "适用于用滚刀滚圆柱齿轮；h>13~36 时分两次计算 l_1 取平均值代入 T_j 公式。",
+  "book_page": 241,
+  "pdf_page": 249,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p242-1",
+  "name": "用滚刀径向进给法滚蜗轮机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{(h + l_1 + l_2) z}{q n f_{\\mathrm{r}}} = \\frac{3mz}{q n f_{\\mathrm{r}}}, \\quad h = 2.2m, \\quad l_1 = 0.55m, \\quad l_2 = 0.25m",
+  "formula_plain": "T_j = ((h + l_1 + l_2) * z) / (q * n * f_r) = (3 * m * z) / (q * n * f_r); h = 2.2*m; l_1 = 0.55*m; l_2 = 0.25*m",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "h",
+    "meaning": "全齿高",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "m",
+    "meaning": "齿轮模数",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z",
+    "meaning": "蜗轮齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "q",
+    "meaning": "滚刀头数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "n",
+    "meaning": "滚刀每分钟转数",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_r",
+    "meaning": "工件每转的径向进给量",
+    "unit": "mm/r"
+   }
+  ],
+  "conditions": "适用于用滚刀径向进给法滚蜗轮。",
+  "book_page": 242,
+  "pdf_page": 250,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p242-2",
+  "name": "用滚刀切线进给法滚蜗轮机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{Lz}{qnf_\\tau}, \\quad L = 2.94m\\sqrt{z}",
+  "formula_plain": "T_j = (L * z) / (q * n * f_τ); L = 2.94 * m * sqrt(z)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "滚刀在切线方向的行程量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "m",
+    "meaning": "齿轮模数",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z",
+    "meaning": "蜗轮齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "q",
+    "meaning": "滚刀头数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "n",
+    "meaning": "滚刀每分钟转数",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_τ",
+    "meaning": "工件每转的滚刀切线进给量（注：原图误标作 f_r）",
+    "unit": "mm/r"
+   }
+  ],
+  "conditions": "适用于用滚刀切线进给法滚蜗轮。",
+  "book_page": 242,
+  "pdf_page": 250,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p242-3",
+  "name": "用圆盘插齿刀插圆柱齿轮机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{h}{f_{\\mathrm{r}} n_{\\mathrm{d}}} + \\frac{\\pi d i}{f_\\tau n_{\\mathrm{d}}}",
+  "formula_plain": "T_j = h / (f_r * n_d) + (π * d * i) / (f_τ * n_d)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "h",
+    "meaning": "全齿高",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_r",
+    "meaning": "插齿刀每双行程的径向进给量",
+    "unit": "mm/双行程"
+   },
+   {
+    "symbol": "f_τ",
+    "meaning": "每双行程的圆周进给量",
+    "unit": "mm/双行程"
+   },
+   {
+    "symbol": "n_d",
+    "meaning": "插齿刀的每分钟双行程数",
+    "unit": "双行程/min"
+   },
+   {
+    "symbol": "d",
+    "meaning": "工件分度圆直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "i",
+    "meaning": "原文未在本表注释中定义（常规含义为走刀/切削次数）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "适用于用圆盘插齿刀插圆柱齿轮；n_d 与 L 见 HF-p242-4。",
+  "book_page": 242,
+  "pdf_page": 250,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p242-4",
+  "name": "用圆盘插齿刀插圆柱齿轮双行程数与行程（表6.2-13）",
+  "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{2L}, \\quad L = B + l_4 + l_5",
+  "formula_plain": "n_d = 1000*v / (2*L); L = B + l_4 + l_5",
+  "symbols": [
+   {
+    "symbol": "n_d",
+    "meaning": "插齿刀的每分钟双行程数",
+    "unit": "双行程/min"
+   },
+   {
+    "symbol": "v",
+    "meaning": "插削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "L",
+    "meaning": "插齿刀的行程",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "齿轮宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_4 + l_5",
+    "meaning": "切入与切出超出长度之和，模数大时取大值",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "插直齿时 l_4 + l_5 = 5~6；插斜齿时 β=15° 取 l_4 + l_5 = 5~10，β=30° 取 l_4 + l_5 = 6~12；模数大时取大值。",
+  "book_page": 242,
+  "pdf_page": 250,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p242-5",
+  "name": "在刨齿机上刨锥齿轮机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = t_0 z i = \\frac{n_z z i}{n_{\\mathrm{d}}}",
+  "formula_plain": "T_j = t_0 * z * i = (n_z * z * i) / n_d",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "t_0",
+    "meaning": "每齿的刨削时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "n_z",
+    "meaning": "加工一个齿的双行程数",
+    "unit": "双行程"
+   },
+   {
+    "symbol": "z",
+    "meaning": "齿轮的齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "i",
+    "meaning": "原文未在本表注释中定义（常规含义为切削/走刀次数）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n_d",
+    "meaning": "刨刀每分钟的双行程数",
+    "unit": "双行程/min"
+   }
+  ],
+  "conditions": "适用于在刨齿机上刨锥齿轮；n_d 与 L 见 HF-p242-6。",
+  "book_page": 242,
+  "pdf_page": 250,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p242-6",
+  "name": "在刨齿机上刨锥齿轮双行程数与行程长度（表6.2-13）",
+  "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{2L}, \\quad L = B + l_4 + l_5",
+  "formula_plain": "n_d = 1000*v / (2*L); L = B + l_4 + l_5",
+  "symbols": [
+   {
+    "symbol": "n_d",
+    "meaning": "刨刀每分钟的双行程数",
+    "unit": "双行程/min"
+   },
+   {
+    "symbol": "v",
+    "meaning": "刨削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刨刀的行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "B",
+    "meaning": "齿长",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_4 + l_5",
+    "meaning": "双面超出长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "l_4 + l_5 取值见表6.2-13_附表：m≤5 为 10；m>5~10 为 15；m>10~15 为 20；m>15~25 为 25。",
+  "book_page": 242,
+  "pdf_page": 250,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p243-1",
+  "name": "用盘形剃齿刀剃齿机动时间（表6.2-13）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{(B + l_1 + l_2) z}{f_{\\mathrm{a}} n_{\\mathrm{c}} z_{\\mathrm{c}}} \\frac{z_{\\mathrm{b}}}{f_{\\mathrm{r}}}, \\quad l_1 + l_2 = 10",
+  "formula_plain": "T_j = ((B + l_1 + l_2) * z) / (f_a * n_c * z_c) * (z_b / f_r); l_1 + l_2 = 10",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "B",
+    "meaning": "齿轮宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1 + l_2",
+    "meaning": "切入与切出长度之和（取 10）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z",
+    "meaning": "工件齿轮齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "工件每转工作台的纵向进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n_c",
+    "meaning": "剃齿刀每分钟转数（原书备注 n_c 后多一英文句点）",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "z_c",
+    "meaning": "剃齿刀的齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面剃齿余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_r",
+    "meaning": "径向进给量（原书照录单位）",
+    "unit": "mm/双行程"
+   }
+  ],
+  "conditions": "适用于用盘形剃齿刀剃齿，l_1 + l_2 = 10。",
+  "book_page": 243,
+  "pdf_page": 251,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p243-2",
+  "name": "在车床上车螺纹机动时间（表6.2-14）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}iq = \\frac{l + l_1 + l_2}{fn}iq",
+  "formula_plain": "T_j = (L / (f * n)) * i * q = ((l + l_1 + l_2) / (f * n)) * i * q",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "总行程长度（L = l + l_1 + l_2）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "螺纹长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度（通切螺纹 (2~3)P，不通切螺纹 (1~2)P）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度（2~5）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "P",
+    "meaning": "工件螺纹螺距",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转进给量，等于螺距 P",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "加工时工件每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "使用工具的次数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "q",
+    "meaning": "螺纹的线数",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "通切螺纹 l_1 = (2~3)P；不通切螺纹 l_1 = (1~2)P；l_2 = 2~5。",
+  "book_page": 243,
+  "pdf_page": 251,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p243-3",
+  "name": "用板牙攻螺纹机动时间（表6.2-14）",
+  "formula_latex": "T_{\\mathrm{j}} = \\left(\\frac{l + l_1 + l_2}{fn} + \\frac{l + l_1 + l_2}{fn_0}\\right)i",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / (f * n) + (l + l_1 + l_2) / (f * n_0)) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "螺纹长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度，(1~3)P",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度，(0.5~2)P",
+    "unit": "mm"
+   },
+   {
+    "symbol": "P",
+    "meaning": "工件螺纹螺距",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转进给量，等于螺距 P",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "加工时工件每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "n_0",
+    "meaning": "工件回程的每分钟转数",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "使用工具的次数",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "l_1 = (1~3)P；l_2 = (0.5~2)P。",
+  "book_page": 243,
+  "pdf_page": 251,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p244-1",
+  "name": "用丝锥攻螺纹机动时间（表6.2-14）",
+  "formula_latex": "T_{\\mathrm{j}} = \\left(\\frac{l + l_1 + l_2}{fn} + \\frac{l + l_1 + l_2}{fn_0}\\right)i",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / (f * n) + (l + l_1 + l_2) / (f * n_0)) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "螺纹长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度，(1~3)P",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度，(2~3)P（攻盲孔时 l_2 = 0）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "P",
+    "meaning": "工件螺纹螺距",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "每转进给量，等于螺距 P",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工件或丝锥的每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "n_0",
+    "meaning": "丝锥或工件回程的每分钟转数",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "使用丝锥的数量",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "l_1 = (1~3)P；l_2 = (2~3)P；攻盲孔时 l_2 = 0。",
+  "book_page": 244,
+  "pdf_page": 252,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p244-2",
+  "name": "用自动张开的绞板切削螺纹机动时间（表6.2-14）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{fn}",
+  "formula_plain": "T_j = (l + l_1 + l_2) / (f * n)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "螺纹长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度，(1~3)P",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度，(0.5~2)P",
+    "unit": "mm"
+   },
+   {
+    "symbol": "P",
+    "meaning": "工件螺纹螺距",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转进给量，等于螺距 P",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "加工时工件每分钟转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "l_1 = (1~3)P；l_2 = (0.5~2)P。",
+  "book_page": 244,
+  "pdf_page": 252,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p244-3",
+  "name": "用盘铣刀铣螺纹机动时间（表6.2-14）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{f} \\frac{\\pi d}{f_{\\mathrm{c}} \\cos\\beta} iq",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / f) * ((π * d) / (f_c * cosβ)) * i * q",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l",
+    "meaning": "螺纹长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度，(1~3)P",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度，(0.5~2)P（用定位器时 l_2 = 0）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "P",
+    "meaning": "工件螺纹螺距",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转进给量，等于螺距 P",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "d",
+    "meaning": "螺纹大径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_c",
+    "meaning": "螺纹铣刀沿螺纹展开线的进给量（见 HF-p244-4）",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "β",
+    "meaning": "螺纹的螺旋角",
+    "unit": "°"
+   },
+   {
+    "symbol": "i",
+    "meaning": "使用工具的次数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "q",
+    "meaning": "螺纹的线数",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "l_1 = (1~3)P；l_2 = (0.5~2)P；用定位器时 l_2 = 0。",
+  "book_page": 244,
+  "pdf_page": 252,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p244-4",
+  "name": "螺纹铣刀沿螺纹展开线进给量（表6.2-14）",
+  "formula_latex": "f_{\\mathrm{c}} = f_z z n_{\\mathrm{c}}",
+  "formula_plain": "f_c = f_z * z * n_c",
+  "symbols": [
+   {
+    "symbol": "f_c",
+    "meaning": "螺纹铣刀沿螺纹展开线的进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "f_z",
+    "meaning": "螺纹铣刀每齿进给量",
+    "unit": "mm/z"
+   },
+   {
+    "symbol": "z",
+    "meaning": "螺纹铣刀齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "n_c",
+    "meaning": "螺纹铣刀每分钟转数",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "适用于用盘铣刀铣螺纹。",
+  "book_page": 244,
+  "pdf_page": 252,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p244-5",
+  "name": "用旋风切削头切削螺纹和用单线砂轮磨螺纹机动时间（表6.2-14）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i = \\frac{l + l_1 + l_2}{fn}i",
+  "formula_plain": "T_j = (L / (f * n)) * i = ((l + l_1 + l_2) / (f * n)) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "L",
+    "meaning": "总行程长度（L = l + l_1 + l_2）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "螺纹长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度，(2~3)P",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度，(1~2)P（用定位器磨削时 l_2 = 0）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "P",
+    "meaning": "工件螺纹螺距",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "工件每转进给量，等于螺距 P",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "工件每分钟转速（旋风切削时见 HF-p244-6）",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "行程/走刀次数（单线砂轮磨螺纹时见 HF-p244-7）",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "l_1 = (2~3)P；l_2 = (1~2)P；用定位器磨削时 l_2 = 0。",
+  "book_page": 244,
+  "pdf_page": 252,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p244-6",
+  "name": "旋风切削螺纹工件每分钟转速（表6.2-14）",
+  "formula_latex": "n = \\frac{f_0 n_{\\mathrm{c}} z_{\\mathrm{c}}}{\\pi d}",
+  "formula_plain": "n = (f_0 * n_c * z_c) / (π * d)",
+  "symbols": [
+   {
+    "symbol": "n",
+    "meaning": "工件每分钟转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "f_0",
+    "meaning": "旋风切削头或工件在刀具每转时的进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n_c",
+    "meaning": "刀具每分钟转数",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "z_c",
+    "meaning": "旋风切削头的切刀数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "d",
+    "meaning": "螺纹大径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "适用于用旋风切削头切削螺纹（见表6.2-14）。",
+  "book_page": 244,
+  "pdf_page": 252,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p244-7",
+  "name": "用单线砂轮磨螺纹行程次数（表6.2-14）",
+  "formula_latex": "i = \\frac{z_{\\mathrm{b}}}{a_{\\mathrm{p}}} + i_1",
+  "formula_plain": "i = z_b / a_p + i_1",
+  "symbols": [
+   {
+    "symbol": "i",
+    "meaning": "磨削行程次数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "螺纹中径的单面磨削余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "横向进给量（切深）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "i_1",
+    "meaning": "停止横向进给后的行程次数",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "用单线砂轮磨螺纹时：粗磨时 i_1 = 0，精磨时 i_1 = 1~2。",
+  "book_page": 244,
+  "pdf_page": 252,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p245-1",
+  "name": "拉削机动时间（l_P 已知，表6.2-15）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{l_{\\mathrm{P}} + l + l_1}{1000v} i",
+  "formula_plain": "T_j = ((l_P + l + l_1) / (1000 * v)) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "l_P",
+    "meaning": "拉刀工作部分长度（下标为大写正体 P）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "工件拉削表面长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "附加长度/超出长度（5~10）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "v",
+    "meaning": "拉削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "i",
+    "meaning": "原文未在本表备注中定义（常规含义为拉削行程/使用刀具次数）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "适用于 l_P 已知时；l_1 = 5~10；l_P 确定见 HF-p245-2。",
+  "book_page": 245,
+  "pdf_page": 253,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p245-2",
+  "name": "拉刀工作部分长度、齿数与齿距（表6.2-15）",
+  "formula_latex": "l_1 = 5 \\sim 10; \\quad l_{\\mathrm{P}} = (z_1 + z_2)P, \\quad z_1 = \\frac{z_{\\mathrm{b}}}{f_z}; \\quad z_2 = \\frac{l}{P} + 2; \\quad P = A\\sqrt{l}, \\quad A = 1.5 \\sim 2.5",
+  "formula_plain": "l_1 = 5~10; l_P = (z_1 + z_2) * P; z_1 = z_b / f_z; z_2 = l / P + 2; P = A * sqrt(l); A = 1.5~2.5",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "附加/超出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_P",
+    "meaning": "拉刀工作部分长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_1",
+    "meaning": "切削刀齿的齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "z_2",
+    "meaning": "校准刀齿的齿数",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_z",
+    "meaning": "拉刀每齿进给量",
+    "unit": "mm/z"
+   },
+   {
+    "symbol": "l",
+    "meaning": "工件拉削表面长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "P",
+    "meaning": "拉刀的齿距",
+    "unit": "mm"
+   },
+   {
+    "symbol": "A",
+    "meaning": "系数（1.5~2.5）",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "用于表6.2-15 中拉刀工作部分长度 l_P 及其齿数/齿距估算，A = 1.5~2.5。",
+  "book_page": 245,
+  "pdf_page": 253,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p245-3",
+  "name": "拉削机动时间（l_P 未知，表6.2-15）",
+  "formula_latex": "T_{\\mathrm{j}} = \\frac{z_{\\mathrm{b}} l \\eta k}{1000 v f_z z}, \\quad z = \\frac{l}{P}",
+  "formula_plain": "T_j = (z_b * l * η * k) / (1000 * v * f_z * z); z = l / P",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "机动时间",
+    "unit": "min"
+   },
+   {
+    "symbol": "z_b",
+    "meaning": "单面加工余量",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "工件拉削表面长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "η",
+    "meaning": "考虑校准部分长度的系数（1.17~1.25；无校准部分时 η=1）",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "k",
+    "meaning": "考虑机床返回行程的系数（1.14~1.5）",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "v",
+    "meaning": "拉削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_z",
+    "meaning": "拉刀每齿进给量",
+    "unit": "mm/z"
+   },
+   {
+    "symbol": "z",
+    "meaning": "拉刀同时工作的齿数（z = l/P）",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "P",
+    "meaning": "拉刀的齿距",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "当 l_P 未知时适用；η=1.17~1.25（无校准部分时 η=1）；k=1.14~1.5；z=l/P。",
+  "book_page": 245,
+  "pdf_page": 253,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H19"
+ },
+ {
+  "formula_id": "HF-p252-1",
+  "name": "磨床单件定额清除工作台切屑时间换算",
+  "formula_latex": "t_{\\text{单件清屑}} = \\frac{t_{\\text{清屑}}}{n} = \\frac{0.18}{n}",
+  "formula_plain": "t_单件清屑 = t_清屑 / n = 0.18 / n",
+  "symbols": [
+   {
+    "symbol": "t_单件清屑",
+    "meaning": "计入单件定额的清除工作台切屑时间（min）"
+   },
+   {
+    "symbol": "t_清屑",
+    "meaning": "清除工作台切屑时间，表6.3-15（续）给值 0.18 min"
+   },
+   {
+    "symbol": "n",
+    "meaning": "同时磨削件数（原文未注单位）"
+   }
+  ],
+  "conditions": "磨床计算单件定额时（摘自表6.3-15（续）注3：“计算单件定额时，清除工作台切屑时间除以同时磨削件数。”）",
+  "book_page": 252,
+  "pdf_page": 260,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H21"
+ },
+ {
+  "formula_id": "HF-p255-1",
+  "name": "多刀半自动车床和仿形车床工件调头或松开转动一定角度时间",
+  "formula_latex": "t_{\\text{调头/转角}} = 0.60 \\times (t_{\\text{装夹}} + t_{\\text{松卸}})",
+  "formula_plain": "t_调头/转角 = 0.60 * (t_装夹 + t_松卸)",
+  "symbols": [
+   {
+    "symbol": "t_调头/转角",
+    "meaning": "工件调头或松开转动一定角度的时间（min）"
+   },
+   {
+    "symbol": "t_装夹",
+    "meaning": "一次装夹工件时间（min，见表6.3-24）"
+   },
+   {
+    "symbol": "t_松卸",
+    "meaning": "一次松卸工件时间（min，见表6.3-25）"
+   }
+  ],
+  "conditions": "多刀半自动车床和仿形车床加工时（摘自表6.3-24 注3：“工件调头或松开转动一定角度的时间，按一次装夹、一次松卸时间之和的 60% 计算。”）",
+  "book_page": 255,
+  "pdf_page": 263,
+  "modules": [
+   "M6"
+  ],
+  "batch_id": "H21"
+ },
+ {
+  "formula_id": "HF-p260-1",
+  "name": "生产纲领计算公式",
+  "formula_latex": "N = Qn(1 + \\alpha\\% + \\beta\\%)",
+  "formula_plain": "N = Qn(1 + α% + β%)",
+  "symbols": [
+   {
+    "symbol": "N",
+    "meaning": "零件年产量/生产纲领（例中算得 2220）",
+    "unit": "件/年"
+   },
+   {
+    "symbol": "Q",
+    "meaning": "产品年产量（例中为 2000）",
+    "unit": "台/年"
+   },
+   {
+    "symbol": "n",
+    "meaning": "每台产品中该零件的数量（例中为 1）",
+    "unit": "件/台"
+   },
+   {
+    "symbol": "α%",
+    "meaning": "备品率（例中为 10%）",
+    "unit": "%"
+   },
+   {
+    "symbol": "β%",
+    "meaning": "机械加工废品率（例中为 1%）",
+    "unit": "%"
+   }
+  ],
+  "conditions": "轻型机械齿轮零件算例：N = 2000 × 1(1 + 10% + 1%) 件/年 = 2220 件/年；按表 1.1-2 判定为中批生产。公式符号说明依据例题上下文整理，原文未单列符号表。",
+  "book_page": 260,
+  "pdf_page": 268,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H23"
+ },
+ {
+  "formula_id": "HF-p263-1",
+  "name": "锻件形状复杂系数",
+  "formula_latex": "S = \\frac{m_{\\text{锻件}}}{m_{\\text{外廓包容体}}}",
+  "formula_plain": "S = m_锻件 / m_外廓包容体",
+  "symbols": [
+   {
+    "symbol": "S",
+    "meaning": "锻件形状复杂系数（例中算得 0.358，按表 2.2-11 定为 S₂）",
+    "unit": "无量纲"
+   },
+   {
+    "symbol": "m_锻件",
+    "meaning": "锻件质量（例中按毛坯草图估算为 2.2kg）",
+    "unit": "kg"
+   },
+   {
+    "symbol": "m_外廓包容体",
+    "meaning": "锻件外廓包容体质量（例中为 6.138kg）",
+    "unit": "kg"
+   }
+  ],
+  "conditions": "钢质模锻件算例：S = 2.2kg / 6.138kg = 0.358，按表 2.2-11 确定为 S₂（一般级别）。",
+  "book_page": 263,
+  "pdf_page": 271,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H23"
+ },
+ {
+  "formula_id": "HF-p263-2",
+  "name": "圆柱体外廓包容体质量估算算式",
+  "formula_latex": "m_{\\text{外廓包容体}} = \\pi\\left(\\frac{12.1}{2}\\right)^2 \\times 6.8 \\times 7.85\\,\\text{kg} = 6.138\\,\\text{kg}",
+  "formula_plain": "m_外廓包容体 = π(12.1/2)^2 × 6.8 × 7.85kg = 6.138kg",
+  "symbols": [
+   {
+    "symbol": "m_外廓包容体",
+    "meaning": "外廓包容体质量（算得 6.138kg）",
+    "unit": "kg"
+   },
+   {
+    "symbol": "12.1",
+    "meaning": "假设圆柱体外径 φ121mm 换算为 cm 后的数值",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "6.8",
+    "meaning": "假设圆柱体长度 68mm 换算为 cm 后的数值",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "7.85",
+    "meaning": "钢材密度（7.85 g/cm³；原式乘积后直接写 kg）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "假设锻件为直径 φ121mm、长 68mm 的圆柱体；原文算式隐含将长度单位换算为 cm、密度取 7.85 g/cm³ 并将质量结果由 g 换算为 kg（6138.28g ≈ 6.138kg）。",
+  "book_page": 263,
+  "pdf_page": 271,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H23"
+ },
+ {
+  "formula_id": "HF-p266-1",
+  "name": "粗镗孔 φ65 +0.19/0 mm 测量方法极限误差",
+  "formula_latex": "\\Delta_{\\lim} = KT = 0.1 \\times 0.19\\text{mm} = 0.019\\text{mm}",
+  "formula_plain": "Δ_lim = K*T = 0.1 × 0.19mm = 0.019mm",
+  "symbols": [
+   {
+    "symbol": "Δ_lim",
+    "meaning": "计量器具测量方法的极限误差",
+    "unit": "mm"
+   },
+   {
+    "symbol": "K",
+    "meaning": "精度系数（按表5.1-5，IT11 取 10%）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T",
+    "meaning": "加工孔尺寸公差（0.19mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "粗镗孔 φ65 +0.19/0 mm，公差等级 IT11，按表5.1-5 取 K=10%",
+  "book_page": 266,
+  "pdf_page": 274,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p266-2",
+  "name": "半精镗孔 φ67 +0.09/0 mm 测量方法极限误差",
+  "formula_latex": "\\Delta_{\\lim} = KT = 0.2 \\times 0.09\\text{mm} = 0.018\\text{mm}",
+  "formula_plain": "Δ_lim = K*T = 0.2 × 0.09mm = 0.018mm",
+  "symbols": [
+   {
+    "symbol": "Δ_lim",
+    "meaning": "计量器具测量方法的极限误差",
+    "unit": "mm"
+   },
+   {
+    "symbol": "K",
+    "meaning": "精度系数（IT9 取 20%）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T",
+    "meaning": "加工孔尺寸公差（0.09mm，原文正文值）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "半精镗孔 φ67 +0.09/0 mm，公差等级约为 IT9，K=20%；等号右侧 0.018mm 跨页至书 p.267 / PDF p.275",
+  "book_page": 266,
+  "pdf_page": 274,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p268-1",
+  "name": "工序 II 总长尺寸 L₁₂ 计算",
+  "formula_latex": "L_{12} = L_{13} + z_{13} = (64 + 0.7)\\text{mm} = 64.7\\text{mm}",
+  "formula_plain": "L_12 = L_13 + z_13 = (64 + 0.7)mm = 64.7mm",
+  "symbols": [
+   {
+    "symbol": "L_12",
+    "meaning": "工序 II 轴向总长工序尺寸",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_13",
+    "meaning": "工序 III 轴向总长工序尺寸（64mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_13",
+    "meaning": "工序 III 表面 1 的工序加工余量（0.7mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "端面尺寸无基准转换，仅与加工余量有关（见图7.6-1、表7.6-4）",
+  "book_page": 268,
+  "pdf_page": 276,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p268-2",
+  "name": "工序 I 总长尺寸 L₁₁ 计算",
+  "formula_latex": "L_{11} = L_{12} + z_{32} = (64.7 + 1.7)\\text{mm} = 66.4\\text{mm}",
+  "formula_plain": "L_11 = L_12 + z_32 = (64.7 + 1.7)mm = 66.4mm",
+  "symbols": [
+   {
+    "symbol": "L_11",
+    "meaning": "工序 I 轴向总长工序尺寸",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_12",
+    "meaning": "工序 II 轴向总长工序尺寸（64.7mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_32",
+    "meaning": "工序 II 表面 3 的工序加工余量（1.7mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "端面尺寸无基准转换，仅与加工余量有关（见图7.6-1、表7.6-4）",
+  "book_page": 268,
+  "pdf_page": 276,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p268-3",
+  "name": "工序 I 轴向尺寸 L₂₁ 计算",
+  "formula_latex": "L_{21} = L_{23} + z_{13} - z_{23} = (20 + 0.7 - 0.7)\\text{mm} = 20\\text{mm}",
+  "formula_plain": "L_21 = L_23 + z_13 - z_23 = (20 + 0.7 - 0.7)mm = 20mm",
+  "symbols": [
+   {
+    "symbol": "L_21",
+    "meaning": "工序 I 右端面至轮缘右端面工序尺寸",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_23",
+    "meaning": "工序 III 右端面至轮缘右端面工序尺寸（20mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_13",
+    "meaning": "工序 III 表面 1 的工序加工余量（0.7mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z_23",
+    "meaning": "工序 III 表面 2 的工序加工余量（0.7mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "端面尺寸无基准转换，仅与加工余量有关（见图7.6-1、表7.6-4）",
+  "book_page": 268,
+  "pdf_page": 276,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p268-4",
+  "name": "含尺寸 L₃ 的工艺尺寸链基本尺寸方程",
+  "formula_latex": "L_7 = L_{13} - L_{23} - L_3",
+  "formula_plain": "L_7 = L_13 - L_23 - L_3",
+  "symbols": [
+   {
+    "symbol": "L_7",
+    "meaning": "零件图样要求保证的尺寸（封闭环，12 0/-0.43 mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_13",
+    "meaning": "工序 III 总长尺寸（增环，64mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_23",
+    "meaning": "工序 III 轴向尺寸（减环，20mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_3",
+    "meaning": "工序 II 轴向工序尺寸（减环）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "图7.6-2 工艺尺寸链，L₇ 为未注公差尺寸（IT14，公差 0.43mm）",
+  "book_page": 268,
+  "pdf_page": 276,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p268-5",
+  "name": "工序尺寸 L₃ 基本尺寸求解",
+  "formula_latex": "L_3 = L_{13} - L_{23} - L_7 = (64 - 20 - 12)\\text{mm} = 32\\text{mm}",
+  "formula_plain": "L_3 = L_13 - L_23 - L_7 = (64 - 20 - 12)mm = 32mm",
+  "symbols": [
+   {
+    "symbol": "L_3",
+    "meaning": "工序 II 轴向工序尺寸基本尺寸",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_13",
+    "meaning": "工序 III 总长尺寸（64mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_23",
+    "meaning": "工序 III 轴向尺寸（20mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L_7",
+    "meaning": "零件图样保证尺寸（12mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "由图7.6-2 工艺尺寸链反求工序尺寸 L₃ 基本尺寸",
+  "book_page": 268,
+  "pdf_page": 276,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p268-6",
+  "name": "含尺寸 L₃ 的工艺尺寸链公差关系式",
+  "formula_latex": "T_7 = T_{13} + T_{23} + T_3",
+  "formula_plain": "T_7 = T_13 + T_23 + T_3",
+  "symbols": [
+   {
+    "symbol": "T_7",
+    "meaning": "封闭环 L₇ 的公差（0.43mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_13",
+    "meaning": "组成环 L₁₃ 的公差",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_23",
+    "meaning": "组成环 L₂₃ 的公差",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_3",
+    "meaning": "组成环 L₃ 的公差",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "极值法工艺尺寸链公差分配（见图7.6-2）",
+  "book_page": 268,
+  "pdf_page": 276,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p269-1",
+  "name": "含尺寸 L₃ 的工艺尺寸链公差校验",
+  "formula_latex": "T_{13} + T_{23} + T_3 = (0.1 + 0.08 + 0.25)\\text{mm} = 0.43\\text{mm} = T_7",
+  "formula_plain": "T_13 + T_23 + T_3 = (0.1 + 0.08 + 0.25)mm = 0.43mm = T_7",
+  "symbols": [
+   {
+    "symbol": "T_13",
+    "meaning": "缩小后按经济精度确定的 L₁₃ 公差（0.1mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_23",
+    "meaning": "按经济精度确定的 L₂₃ 公差（0.08mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_3",
+    "meaning": "按经济精度确定的 L₃ 公差（0.25mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_7",
+    "meaning": "封闭环 L₇ 公差（0.43mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "原定 T₁₃=0.5mm 超过 T₇=0.43mm，按加工方法经济精度重新确定公差后校验",
+  "book_page": 269,
+  "pdf_page": 277,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p269-2",
+  "name": "工序尺寸 L₃ 中间偏差计算",
+  "formula_latex": "\\Delta_3 = \\Delta_{13} - \\Delta_{23} - \\Delta_7 = [(-0.05) - (0.04) - (-0.215)]\\text{mm} = +0.125\\text{mm}",
+  "formula_plain": "Δ_3 = Δ_13 - Δ_23 - Δ_7 = [(-0.05) - (0.04) - (-0.215)]mm = +0.125mm",
+  "symbols": [
+   {
+    "symbol": "Δ_3",
+    "meaning": "调整尺寸 L₃ 的中间偏差",
+    "unit": "mm"
+   },
+   {
+    "symbol": "Δ_13",
+    "meaning": "L₁₃=64 0/-0.1 mm 的中间偏差（-0.05mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "Δ_23",
+    "meaning": "L₂₃=20 +0.08/0 mm 的中间偏差（+0.04mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "Δ_7",
+    "meaning": "L₇=12 0/-0.43 mm 的中间偏差（-0.215mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "留 L₃ 作为调整尺寸，L₁₃ 按外表面入体、L₂₃ 按内表面入体",
+  "book_page": 269,
+  "pdf_page": 277,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p269-3",
+  "name": "工序尺寸 L₃ 上偏差计算",
+  "formula_latex": "\\mathrm{ES}L_3 = \\Delta_3 + \\frac{T_3}{2} = \\left(0.125 + \\frac{0.25}{2}\\right)\\text{mm} = +0.25\\text{mm}",
+  "formula_plain": "ESL_3 = Δ_3 + T_3/2 = (0.125 + 0.25/2)mm = +0.25mm",
+  "symbols": [
+   {
+    "symbol": "ESL_3",
+    "meaning": "工序尺寸 L₃ 的上极限偏差",
+    "unit": "mm"
+   },
+   {
+    "symbol": "Δ_3",
+    "meaning": "L₃ 的中间偏差（+0.125mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_3",
+    "meaning": "L₃ 的公差（0.25mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "由中间偏差和公差求极限偏差，最终得 L₃ = 32 +0.25/0 mm",
+  "book_page": 269,
+  "pdf_page": 277,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p269-4",
+  "name": "工序尺寸 L₃ 下偏差计算",
+  "formula_latex": "\\mathrm{EI}L_3 = \\Delta_3 - \\frac{T_3}{2} = \\left(0.125 - \\frac{0.25}{2}\\right)\\text{mm} = 0\\text{mm}",
+  "formula_plain": "EIL_3 = Δ_3 - T_3/2 = (0.125 - 0.25/2)mm = 0mm",
+  "symbols": [
+   {
+    "symbol": "EIL_3",
+    "meaning": "工序尺寸 L₃ 的下极限偏差",
+    "unit": "mm"
+   },
+   {
+    "symbol": "Δ_3",
+    "meaning": "L₃ 的中间偏差（+0.125mm）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "T_3",
+    "meaning": "L₃ 的公差（0.25mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "由中间偏差和公差求极限偏差，最终得 L₃ = 32 +0.25/0 mm",
+  "book_page": 269,
+  "pdf_page": 277,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p270-1",
+  "name": "粗车外圆 φ118.5 切削深度",
+  "formula_latex": "a_{\\mathrm{p}} = \\frac{121 - 118.5}{2}\\text{mm} = 1.25\\text{mm}",
+  "formula_plain": "a_p = (121 - 118.5) / 2 mm = 1.25mm",
+  "symbols": [
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度（背吃刀量）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "工序 I 粗车外圆 φ118.5 0/-0.54 mm，毛坯外径 φ121 +1.7/-0.8 mm，考虑模锻斜度及公差最大单边余量 2.8mm，一次走刀切完",
+  "book_page": 270,
+  "pdf_page": 278,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p270-2",
+  "name": "粗车外圆 φ118.5 实际进给力校验计算",
+  "formula_latex": "F_{\\mathrm{f}} = 760 \\times 1.17\\text{N} = 889.2\\text{N}",
+  "formula_plain": "F_f = 760 × 1.17N = 889.2N",
+  "symbols": [
+   {
+    "symbol": "F_f",
+    "meaning": "实际进给力（小于 C620-1 允许进给力 F_max=3530N）",
+    "unit": "N"
+   }
+  ],
+  "conditions": "45 钢锻件 R_m=570~670MPa，a_p≤2mm，f≤0.75mm/r，κ_r=45°，v=65m/min（预计），基准 F_f=760N（表1.21*）；原书印修正系数 k_{γ_o F_f}=0.1、k_{λ_s F_f}=1.0、k_{κ_r F_f}=1.17（表1.29-2*），计算式按 1.17 相乘（疑似将 k_{γ_o F_f}=1.0 误印为 0.1）",
+  "book_page": 270,
+  "pdf_page": 278,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p270-3",
+  "name": "粗车外圆 φ118.5 修正后切削速度",
+  "formula_latex": "v = 109 \\times 0.8 \\times 0.65 \\times 0.81 \\times 1.15\\text{m/min} = 52.8\\text{m/min}",
+  "formula_plain": "v = 109 × 0.8 × 0.65 × 0.81 × 1.15m/min = 52.8m/min",
+  "symbols": [
+   {
+    "symbol": "v",
+    "meaning": "修正后切削速度",
+    "unit": "m/min"
+   }
+  ],
+  "conditions": "原书表1.10*（文中写 YT15 硬质合金车刀，与本节开头 YT5 不一致）加工 R_m=600~700MPa 钢料、a_p≤3mm、f≤0.75mm/r 查得 v=109m/min；表1.28* 修正系数 k_sv=0.8、k_tv=0.65、k_rv=0.81、k_Tv=1.15、k_Mv=k_κv=1.0",
+  "book_page": 270,
+  "pdf_page": 278,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p270-4",
+  "name": "粗车外圆 φ118.5 主轴转速计算",
+  "formula_latex": "n = \\frac{1000v}{\\pi d} = \\frac{1000 \\times 52.5}{\\pi \\times 121}\\text{r/min} = 138.9\\text{r/min}",
+  "formula_plain": "n = 1000*v/(π*d) = (1000 × 52.5)/(π × 121) r/min = 138.9r/min",
+  "symbols": [
+   {
+    "symbol": "n",
+    "meaning": "计算主轴转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "v",
+    "meaning": "切削速度（上行计算值为 52.8m/min，原书分式分子误印为 52.5）",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "d",
+    "meaning": "工件待加工表面直径（121mm）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "原书分式分子印作 52.5、结果印作 138.9r/min（按 v=52.8 计算得 138.90r/min），已原样保留并记入核对清单",
+  "book_page": 270,
+  "pdf_page": 278,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p270-5",
+  "name": "粗车外圆 φ118.5 选定主轴转速单位换算",
+  "formula_latex": "n = 120\\text{r/min} = 2.0\\text{r/s}",
+  "formula_plain": "n = 120r/min = 2.0r/s",
+  "symbols": [
+   {
+    "symbol": "n",
+    "meaning": "按 C620-1 机床转速（表4.2-8）选定的主轴转速",
+    "unit": "r/min、r/s"
+   }
+  ],
+  "conditions": "按 C620-1 机床转速表（表4.2-8）选择，对应实际切削速度 v=45.6m/min",
+  "book_page": 270,
+  "pdf_page": 278,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H24"
+ },
+ {
+  "formula_id": "HF-p271-1",
+  "name": "粗镗孔切削深度计算（φ65^{+0.19}_0 mm 示例）",
+  "formula_latex": "a_{\\text{p}} = \\frac{65 - 62}{2}\\,\\text{mm} = 1.5\\,\\text{mm}",
+  "formula_plain": "a_p = (65 - 62) / 2 mm = 1.5 mm",
+  "symbols": [
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "工序Ⅰ（7.7.1）粗镗孔 φ65^{+0.19}_0 mm，YT5硬质合金直径20mm圆形镗刀，粗镗前孔径62mm",
+  "book_page": 271,
+  "pdf_page": 279,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p271-2",
+  "name": "粗镗孔切削速度计算公式（引自表1.27*）",
+  "formula_latex": "v = \\frac{C_v}{T^m a_{\\text{p}}^{x_v} f^{y_v}} k_v",
+  "formula_plain": "v = (C_v / (T^m * a_p^x_v * f^y_v)) * k_v",
+  "symbols": [
+   {
+    "symbol": "v",
+    "meaning": "切削速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "C_v",
+    "meaning": "切削速度系数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T",
+    "meaning": "刀具耐用度",
+    "unit": "min"
+   },
+   {
+    "symbol": "m",
+    "meaning": "耐用度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "x_v",
+    "meaning": "切削深度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f",
+    "meaning": "进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "y_v",
+    "meaning": "进给量指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "k_v",
+    "meaning": "切削速度修正系数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "引用《切削用量简明手册》表1.27*；本例代入 C_v=291, m=0.2, x_v=0.15, y_v=0.2, T=60min, a_p=1.5mm, f=0.2mm/r, k_v=0.9×0.8×0.65=0.468，得 v=78m/min",
+  "book_page": 271,
+  "pdf_page": 279,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p271-3",
+  "name": "主轴转速换算公式",
+  "formula_latex": "n = \\frac{1000 v}{\\pi D}",
+  "formula_plain": "n = 1000 * v / (pi * D)",
+  "symbols": [
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "v",
+    "meaning": "切削速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "D",
+    "meaning": "加工孔径（或工件直径）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "本例代入 v=78m/min, D=65mm，得 n=382r/min，按C620-1机床选 n=370r/min",
+  "book_page": 271,
+  "pdf_page": 279,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p271-4",
+  "name": "粗车外圆基本时间公式（引自表6.2-1）",
+  "formula_latex": "T_{\\text{j1}} = \\frac{L}{fn} i = \\frac{l + l_1 + l_2 + l_3}{fn} i",
+  "formula_plain": "T_j1 = (L / (f * n)) * i = ((l + l_1 + l_2 + l_3) / (f * n)) * i",
+  "symbols": [
+   {
+    "symbol": "T_j1",
+    "meaning": "粗车外圆φ91.5mm基本时间",
+    "unit": "s"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具总行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l",
+    "meaning": "加工表面长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_3",
+    "meaning": "附加长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/s"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "引用表6.2-1；本例 l=20mm, l_1=2mm, l_2=0, l_3=0, f=0.65mm/r, n=2.0r/s, i=1，得 T_j1=17s（保留SI单位r/s、s）",
+  "book_page": 271,
+  "pdf_page": 279,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p271-5",
+  "name": "车外圆切入长度计算公式",
+  "formula_latex": "l_1 = \\frac{a_{\\text{p}}}{\\tan \\kappa_{\\text{r}}} + (2 \\sim 3)",
+  "formula_plain": "l_1 = a_p / tan(kappa_r) + (2 ~ 3)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "κ_r",
+    "meaning": "车刀主偏角",
+    "unit": "°"
+   }
+  ],
+  "conditions": "本例 κ_r=90°，取 l_1=2mm",
+  "book_page": 271,
+  "pdf_page": 279,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p272-1",
+  "name": "粗车外圆φ118.5^0_{-0.54}mm基本时间公式",
+  "formula_latex": "T_{\\text{j2}} = \\frac{l + l_1 + l_2 + l_3}{fn} i",
+  "formula_plain": "T_j2 = ((l + l_1 + l_2 + l_3) / (f * n)) * i",
+  "symbols": [
+   {
+    "symbol": "T_j2",
+    "meaning": "粗车外圆φ118.5mm基本时间",
+    "unit": "s"
+   },
+   {
+    "symbol": "l",
+    "meaning": "加工表面长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_3",
+    "meaning": "附加长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/s"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "本例 l=14.4mm, l_1=0, l_2=4mm, l_3=0, f=0.65mm/r, n=2.0r/s, i=1，得 T_j2=15s（计算值14.15s，原书取15s）",
+  "book_page": 272,
+  "pdf_page": 280,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p272-2",
+  "name": "粗车端面基本时间公式",
+  "formula_latex": "T_{\\text{j3}} = \\frac{L}{fn} i,\\quad L = \\frac{d - d_1}{2} + l_1 + l_2 + l_3",
+  "formula_plain": "T_j3 = (L / (f * n)) * i, L = (d - d_1) / 2 + l_1 + l_2 + l_3",
+  "symbols": [
+   {
+    "symbol": "T_j3",
+    "meaning": "粗车端面基本时间",
+    "unit": "s"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具总行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "端面外径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_1",
+    "meaning": "端面内径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_3",
+    "meaning": "附加长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/s"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "本例 d=94mm, d_1=62mm, l_1=2mm, l_2=4mm, l_3=0, f=0.52mm/r, n=2.0r/s, i=1，得 T_j3=22s（计算值21.15s，原书取22s）",
+  "book_page": 272,
+  "pdf_page": 280,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p272-3",
+  "name": "粗车台阶面基本时间公式（原文分子印作小写l）",
+  "formula_latex": "T_{\\text{j4}} = \\frac{l}{fn} i,\\quad L = \\frac{d - d_1}{2} + l_1 + l_2 + l_3",
+  "formula_plain": "T_j4 = (l / (f * n)) * i, L = (d - d_1) / 2 + l_1 + l_2 + l_3",
+  "symbols": [
+   {
+    "symbol": "T_j4",
+    "meaning": "粗车台阶面基本时间",
+    "unit": "s"
+   },
+   {
+    "symbol": "l",
+    "meaning": "原文印作小写l（疑为总行程长度L之排印误）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "L",
+    "meaning": "刀具总行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "台阶面外径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d_1",
+    "meaning": "台阶面内径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_3",
+    "meaning": "附加长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f",
+    "meaning": "进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/s"
+   },
+   {
+    "symbol": "i",
+    "meaning": "走刀次数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "本例 d=121mm, d_1=91.5mm, l_1=0, l_2=4mm, l_3=0, f=0.52mm/r, n=2.0r/s, i=1，得 T_j4=(14.75+4)/(0.52×2) s=18s；原文分子印作小写l",
+  "book_page": 272,
+  "pdf_page": 280,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p272-4",
+  "name": "工序Ⅰ基本时间汇总公式",
+  "formula_latex": "T_{\\text{j}} = \\sum_{i=1}^{5} T_{\\text{j}i} = (17 + 15 + 22 + 18 + 35)\\,\\text{s} = 107\\,\\text{s}",
+  "formula_plain": "T_j = sum(i=1..5, T_ji) = (17 + 15 + 22 + 18 + 35) s = 107 s",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "工序Ⅰ总基本时间",
+    "unit": "s"
+   },
+   {
+    "symbol": "T_ji",
+    "meaning": "第i工步基本时间",
+    "unit": "s"
+   }
+  ],
+  "conditions": "工序Ⅰ（7.7.1）5个工步基本时间之和；第5工步粗镗原文印作主偏角x_r=45°（疑为κ_r），n=6.17r/s，T_j5=35s",
+  "book_page": 272,
+  "pdf_page": 280,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p273-1",
+  "name": "半精车外圆φ117^0_{-0.22}mm切削深度计算示例",
+  "formula_latex": "a_{\\text{p}} = \\frac{118.5 - 117}{2}\\,\\text{mm} = 0.75\\,\\text{mm}",
+  "formula_plain": "a_p = (118.5 - 117) / 2 mm = 0.75 mm",
+  "symbols": [
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "工序Ⅲ（7.7.3）半精车外圆 φ117^0_{-0.22}mm，YT15硬质合金可转位车刀，粗车后直径118.5mm",
+  "book_page": 273,
+  "pdf_page": 281,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p273-2",
+  "name": "半精车外圆修正后切削速度计算示例",
+  "formula_latex": "v = 156 \\times 0.81 \\times 1.15\\,\\text{m/min} = 145.3\\,\\text{m/min}",
+  "formula_plain": "v = 156 * 0.81 * 1.15 m/min = 145.3 m/min",
+  "symbols": [
+   {
+    "symbol": "v",
+    "meaning": "修正后切削速度",
+    "unit": "m/min"
+   }
+  ],
+  "conditions": "按表1.10*（YT15车R_m=630~700MPa钢料、a_p≤1.4mm、f≤0.38mm/r、T=30min）得基础v=156m/min，表1.28*修正系数k_{κ_r v}=0.81、k_{Tv}=1.15，其余为1",
+  "book_page": 273,
+  "pdf_page": 281,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p273-3",
+  "name": "半精车外圆主轴转速计算示例",
+  "formula_latex": "n = \\frac{1000 \\times 145.3}{\\pi \\times 118.5} = 390\\,\\text{r/min}",
+  "formula_plain": "n = 1000 * 145.3 / (pi * 118.5) = 390 r/min",
+  "symbols": [
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "按C620-1转速表（表4.2-8）选 n=380r/min=6.33r/s；原文写实际v=2.33m/s=141.6m/min（两者换算略有差异）",
+  "book_page": 273,
+  "pdf_page": 281,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p273-4",
+  "name": "半精镗孔φ67^{+0.074}_0 mm切削深度计算示例",
+  "formula_latex": "a_{\\text{p}} = \\frac{67 - 65}{2}\\,\\text{mm} = 1\\,\\text{mm}",
+  "formula_plain": "a_p = (67 - 65) / 2 mm = 1 mm",
+  "symbols": [
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "工序Ⅲ（7.7.3）半精镗孔 φ67^{+0.074}_0 mm，YT15硬质合金、κ_r=45°、直径20mm圆形镗刀，T=60min",
+  "book_page": 273,
+  "pdf_page": 281,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p273-5",
+  "name": "半精镗孔切削速度计算示例",
+  "formula_latex": "v = \\frac{291}{60^{0.2} \\times 1^{0.15} \\times 0.1^{0.2}} \\times 0.9\\,\\text{m/min} = 183\\,\\text{m/min}",
+  "formula_plain": "v = 291 / (60^0.2 * 1^0.15 * 0.1^0.2) * 0.9 m/min = 183 m/min",
+  "symbols": [
+   {
+    "symbol": "v",
+    "meaning": "切削速度",
+    "unit": "m/min"
+   }
+  ],
+  "conditions": "T=60min, a_p=1mm, f=0.1mm/r，修正系数0.9",
+  "book_page": 273,
+  "pdf_page": 281,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p273-6",
+  "name": "半精镗孔主轴转速计算示例",
+  "formula_latex": "n = \\frac{1000 \\times 183}{\\pi \\times 67}\\,\\text{r/min} = 869.4\\,\\text{r/min}",
+  "formula_plain": "n = 1000 * 183 / (pi * 67) r/min = 869.4 r/min",
+  "symbols": [
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "接下页选C620-1转速 n=760r/min=12.7r/s，实际 v=2.67m/s",
+  "book_page": 273,
+  "pdf_page": 281,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p274-1",
+  "name": "精镗孔φ68^{+0.009}_{-0.021}mm切削深度计算示例",
+  "formula_latex": "a_{\\text{p}} = \\frac{68 - 67}{2}\\,\\text{mm} = 0.5\\,\\text{mm}",
+  "formula_plain": "a_p = (68 - 67) / 2 mm = 0.5 mm",
+  "symbols": [
+   {
+    "symbol": "a_p",
+    "meaning": "切削深度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "工序Ⅳ（7.7.4）精镗孔 φ68^{+0.009}_{-0.021}mm，YT30硬质合金、κ_r=45°、直径20mm圆形镗刀，T=60min",
+  "book_page": 274,
+  "pdf_page": 282,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p274-2",
+  "name": "精镗孔切削速度计算示例（原文混排单位误）",
+  "formula_latex": "v = \\frac{291}{60^{0.2} \\times 0.5^{0.15} \\times 0.04^{0.2}} \\times 0.9 \\times 1.4\\,\\text{m/s} = 5.52\\,\\text{m/min}",
+  "formula_plain": "v = 291 / (60^0.2 * 0.5^0.15 * 0.04^0.2) * 0.9 * 1.4 m/s = 5.52 m/min",
+  "symbols": [
+   {
+    "symbol": "v",
+    "meaning": "切削速度",
+    "unit": "m/min（左侧误印为m/s）"
+   }
+  ],
+  "conditions": "原样照录：左侧印m/s、右侧印=5.52m/min，存在单位与数值排印误；按原式算得约341.48m/min（5.69m/s）",
+  "book_page": 274,
+  "pdf_page": 282,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p274-3",
+  "name": "精镗孔主轴转速计算示例（原文分子误印）",
+  "formula_latex": "n = \\frac{1000 \\times 5.52}{\\pi \\times 68}\\,\\text{r/min} = 1598.6\\,\\text{r/min}",
+  "formula_plain": "n = 1000 * 5.52 / (pi * 68) r/min = 1598.6 r/min",
+  "symbols": [
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   }
+  ],
+  "conditions": "原样照录：分子印作1000×5.52，但按1000×341.5/(π×68)≈1598.6r/min；根据C616A转速表（表4.2-8）选n=1400r/min=23.3r/s，实际v=4.98m/s",
+  "book_page": 274,
+  "pdf_page": 282,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p274-4",
+  "name": "精镗φ68mm孔基本时间计算示例",
+  "formula_latex": "T_{\\text{j}} = \\frac{33 + 3.5 + 4}{0.04 \\times 23.3}\\,\\text{s} = 44\\,\\text{s}",
+  "formula_plain": "T_j = (33 + 3.5 + 4) / (0.04 * 23.3) s = 44 s",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "精镗φ68mm孔基本时间",
+    "unit": "s"
+   }
+  ],
+  "conditions": "f=0.04mm/r, n=23.3r/s（计算值43.45s，原书取44s）",
+  "book_page": 274,
+  "pdf_page": 282,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p275-1",
+  "name": "齿轮滚刀切削速度计算公式（引自表4.10*）",
+  "formula_latex": "v = \\frac{C_v}{T^{m_v} f_{\\text{a}}^{y_v} m^{x_v}} k_v",
+  "formula_plain": "v = (C_v / (T^m_v * f_a^y_v * m^x_v)) * k_v",
+  "symbols": [
+   {
+    "symbol": "v",
+    "meaning": "齿轮滚刀切削速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "C_v",
+    "meaning": "切削速度系数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T",
+    "meaning": "滚刀耐用度",
+    "unit": "min"
+   },
+   {
+    "symbol": "m_v",
+    "meaning": "耐用度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "工件每转滚刀轴向进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "y_v",
+    "meaning": "进给量指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "m",
+    "meaning": "齿轮模数",
+    "unit": "mm"
+   },
+   {
+    "symbol": "x_v",
+    "meaning": "模数指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "k_v",
+    "meaning": "切削速度修正系数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "引用《切削用量简明手册》第四部分表4.10*；高速钢单头滚刀，m=2.25mm，φ63mm，C_v=364, T=240min, f_a=0.83mm/r, m_v=0.5, y_v=0.85, x_v=-0.5, k_v=0.8×0.8=0.64，得 v=26.4m/min",
+  "book_page": 275,
+  "pdf_page": 283,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p275-2",
+  "name": "滚齿切削功率计算公式（引自表4.15*）",
+  "formula_latex": "P_{\\text{c}} = \\frac{C_{P_{\\text{c}}} f^{y_{P_{\\text{c}}}} m^{x_{P_{\\text{c}}}} d^{u_{P_{\\text{c}}}} z^{q_{P_{\\text{c}}}} v}{10^3} k_{P_{\\text{c}}}",
+  "formula_plain": "P_c = (C_Pc * f^y_Pc * m^x_Pc * d^u_Pc * z^q_Pc * v / 10^3) * k_Pc",
+  "symbols": [
+   {
+    "symbol": "P_c",
+    "meaning": "切削功率",
+    "unit": "kW"
+   },
+   {
+    "symbol": "C_Pc",
+    "meaning": "功率系数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f",
+    "meaning": "轴向进给量",
+    "unit": "mm/r"
+   },
+   {
+    "symbol": "y_Pc",
+    "meaning": "进给量指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "m",
+    "meaning": "模数",
+    "unit": "mm"
+   },
+   {
+    "symbol": "x_Pc",
+    "meaning": "模数指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d",
+    "meaning": "滚刀直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "u_Pc",
+    "meaning": "滚刀直径指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z",
+    "meaning": "工件齿数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "q_Pc",
+    "meaning": "齿数指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "v",
+    "meaning": "切削速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "k_Pc",
+    "meaning": "功率修正系数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "引用表4.15*；Y3150滚齿机，C_Pc=124, y_Pc=0.9, x_Pc=1.7, u_Pc=-1.0, q_Pc=0, f=0.83mm/r, m=2.25mm, d=63mm, z=50, v=26.7m/min, k_Pc=1.2，得 P_c=0.21kW < P_E=3kW",
+  "book_page": 275,
+  "pdf_page": 283,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p275-3",
+  "name": "滚刀滚圆柱齿轮基本时间公式（引自表6.2-13）",
+  "formula_latex": "T_{\\text{j}} = \\frac{\\left(\\frac{B}{\\cos\\beta} + l_1 + l_2\\right) z}{q n f_{\\text{a}}}",
+  "formula_plain": "T_j = ((B / cos(beta) + l_1 + l_2) * z) / (q * n * f_a)",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "滚齿基本时间",
+    "unit": "s"
+   },
+   {
+    "symbol": "B",
+    "meaning": "齿宽",
+    "unit": "mm"
+   },
+   {
+    "symbol": "β",
+    "meaning": "螺旋角",
+    "unit": "°"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "z",
+    "meaning": "工件齿数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "q",
+    "meaning": "滚刀头数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "滚刀主轴转速",
+    "unit": "r/s"
+   },
+   {
+    "symbol": "f_a",
+    "meaning": "工件每转滚刀轴向进给量",
+    "unit": "mm/r"
+   }
+  ],
+  "conditions": "引用表6.2-13；B=12mm, β=0°, z=50, q=1, l_1=19mm, l_2=3mm, f_a=0.83mm/r；原文代入 n=1.72r/s 得 T_j=1191s（注意与前文选定n=2.25r/s不一致）",
+  "book_page": 275,
+  "pdf_page": 283,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p275-4",
+  "name": "滚齿切入长度公式",
+  "formula_latex": "l_1 = \\sqrt{h(d - h)} + (2 \\sim 3)\\,\\text{mm}",
+  "formula_plain": "l_1 = sqrt(h * (d - h)) + (2 ~ 3) mm",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "滚齿切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "h",
+    "meaning": "全齿高（本例取5.06）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "滚刀直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "本例代入 h=5.06mm, d=63mm，取+2mm，得 l_1=19mm",
+  "book_page": 275,
+  "pdf_page": 283,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p276-1",
+  "name": "铣削切削速度计算公式（引自表3.27*）",
+  "formula_latex": "v = \\frac{C_v d^{q_v}}{T^m a_{\\text{p}}^{x_v} f_z^{y_v} a_{\\text{e}}^{u_v} z^{P_v}} k_v",
+  "formula_plain": "v = (C_v * d^q_v / (T^m * a_p^x_v * f_z^y_v * a_e^u_v * z^P_v)) * k_v",
+  "symbols": [
+   {
+    "symbol": "v",
+    "meaning": "铣削切削速度",
+    "unit": "m/min"
+   },
+   {
+    "symbol": "C_v",
+    "meaning": "切削速度系数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "q_v",
+    "meaning": "铣刀直径指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "T",
+    "meaning": "铣刀耐用度",
+    "unit": "min"
+   },
+   {
+    "symbol": "m",
+    "meaning": "耐用度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "铣削深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "x_v",
+    "meaning": "铣削深度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_z",
+    "meaning": "每齿进给量",
+    "unit": "mm/z"
+   },
+   {
+    "symbol": "y_v",
+    "meaning": "每齿进给量指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_e",
+    "meaning": "铣削宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "u_v",
+    "meaning": "铣削宽度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z",
+    "meaning": "铣刀齿数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "P_v",
+    "meaning": "铣刀齿数指数（原文印作大写P）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "k_v",
+    "meaning": "切削速度修正系数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "引用《切削用量简明手册》表3.27*；工序Ⅵ粗铣槽，高速钢错齿三面刃铣刀，C_v=48, q_v=0.25, x_v=0.1, y_v=0.2, u_v=0.3, P_v=0.1, m=0.2, T=120min, a_p=13mm, f_z=0.07mm/z, a_e=13mm, z=20, d=125mm, k_v=1.0，得 v=27.86m/min",
+  "book_page": 276,
+  "pdf_page": 284,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p276-2",
+  "name": "工作台每分钟进给量计算示例",
+  "formula_latex": "f_{\\text{Mz}} = 0.07 \\times 20 \\times 60\\,\\text{mm/min} = 84\\,\\text{mm/min}",
+  "formula_plain": "f_Mz = 0.07 * 20 * 60 mm/min = 84 mm/min",
+  "symbols": [
+   {
+    "symbol": "f_Mz",
+    "meaning": "工作台每分钟进给量",
+    "unit": "mm/min"
+   }
+  ],
+  "conditions": "f_z=0.07mm/z, z=20, n=60r/min；按X62进给量表（表4.2-40）选 f_Mz=75mm/min",
+  "book_page": 276,
+  "pdf_page": 284,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p276-3",
+  "name": "实际每齿进给量反算示例",
+  "formula_latex": "f_z = \\frac{75}{20 \\times 60}\\,\\text{mm/z} = 0.063\\,\\text{mm/z}",
+  "formula_plain": "f_z = 75 / (20 * 60) mm/z = 0.063 mm/z",
+  "symbols": [
+   {
+    "symbol": "f_z",
+    "meaning": "实际每齿进给量",
+    "unit": "mm/z"
+   }
+  ],
+  "conditions": "按已选 X62 进给量 f_Mz=75mm/min、z=20、n=60r/min 反算",
+  "book_page": 276,
+  "pdf_page": 284,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p276-4",
+  "name": "铣削功率计算公式（引自表3.28*）",
+  "formula_latex": "P_{\\text{c}} = \\frac{F_{\\text{c}} v}{1000}",
+  "formula_plain": "P_c = F_c * v / 1000",
+  "symbols": [
+   {
+    "symbol": "P_c",
+    "meaning": "铣削功率",
+    "unit": "kW"
+   },
+   {
+    "symbol": "F_c",
+    "meaning": "铣削力",
+    "unit": "N"
+   },
+   {
+    "symbol": "v",
+    "meaning": "实际切削速度",
+    "unit": "m/s"
+   }
+  ],
+  "conditions": "引用表3.28*；本例代入 F_c=2076.8N, v=0.39m/s，得 P_c=0.81kW < 7.5kW",
+  "book_page": 276,
+  "pdf_page": 284,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p276-5",
+  "name": "铣削力计算公式（引自表3.28*，原文分母排印误）",
+  "formula_latex": "F_{\\text{c}} = \\frac{C_F a_{\\text{p}}^{x_F} f_z^{y_F} a_{\\text{e}}^{u_F} z}{d^{q_F} n W_F} k_{F_{\\text{c}}}",
+  "formula_plain": "F_c = (C_F * a_p^x_F * f_z^y_F * a_e^u_F * z / (d^q_F * n * W_F)) * k_Fc",
+  "symbols": [
+   {
+    "symbol": "F_c",
+    "meaning": "铣削力",
+    "unit": "N"
+   },
+   {
+    "symbol": "C_F",
+    "meaning": "铣削力系数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_p",
+    "meaning": "铣削深度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "x_F",
+    "meaning": "铣削深度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "f_z",
+    "meaning": "每齿进给量",
+    "unit": "mm/z"
+   },
+   {
+    "symbol": "y_F",
+    "meaning": "每齿进给量指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "a_e",
+    "meaning": "铣削宽度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "u_F",
+    "meaning": "铣削宽度指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "z",
+    "meaning": "铣刀齿数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   },
+   {
+    "symbol": "q_F",
+    "meaning": "铣刀直径指数",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "n",
+    "meaning": "主轴转速",
+    "unit": "r/min"
+   },
+   {
+    "symbol": "W_F",
+    "meaning": "转速指数（原文落至基线误印为乘项）",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "k_Fc",
+    "meaning": "铣削力修正系数",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "引用表3.28*；原文分母印作d^{q_F} n W_F，代入式分母印作125^{0.86}×60°（疑为n^{W_F}与60^0之排印误）；C_F=650, x_F=1.0, y_F=0.72, u_F=0.86, W_F=0, q_F=0.86, a_p=13mm, f_z=0.063mm/z, a_e=13mm, z=20, d=125mm, n=60r/min, k_Fc=0.63，得 F_c=2076.8N",
+  "book_page": 276,
+  "pdf_page": 284,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p277-1",
+  "name": "三面刃铣刀铣槽基本时间公式（引自表6.2-7）",
+  "formula_latex": "T_{\\text{j}} = \\frac{l + l_1 + l_2}{f_{\\text{Mz}}} i",
+  "formula_plain": "T_j = ((l + l_1 + l_2) / f_Mz) * i",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "铣槽基本时间",
+    "unit": "min（可换算为s）"
+   },
+   {
+    "symbol": "l",
+    "meaning": "铣削行程长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l_2",
+    "meaning": "切出长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "f_Mz",
+    "meaning": "工作台每分钟进给量",
+    "unit": "mm/min"
+   },
+   {
+    "symbol": "i",
+    "meaning": "槽数（走刀次数）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "引用表6.2-7；工序Ⅵ粗铣槽，l=7.5mm, l_1=40mm, l_2=4mm, f_Mz=75mm/min, i=4，得 T_j=2.75min=165s",
+  "book_page": 277,
+  "pdf_page": 285,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p277-2",
+  "name": "铣槽切入长度公式",
+  "formula_latex": "l_1 = \\sqrt{a_{\\text{e}}(d - a_{\\text{e}})} + (1 \\sim 3)",
+  "formula_plain": "l_1 = sqrt(a_e * (d - a_e)) + (1 ~ 3)",
+  "symbols": [
+   {
+    "symbol": "l_1",
+    "meaning": "切入长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "a_e",
+    "meaning": "铣削宽度（原文此处按切深代入）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "d",
+    "meaning": "铣刀直径",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "本例 a_e=13mm, d=125mm，得 l_1=40mm",
+  "book_page": 277,
+  "pdf_page": 285,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p277-3",
+  "name": "半精铣槽每齿进给量换算示例",
+  "formula_latex": "f_z = \\frac{0.6}{20}\\,\\text{mm/z} = 0.03\\,\\text{mm/z}",
+  "formula_plain": "f_z = 0.6 / 20 mm/z = 0.03 mm/z",
+  "symbols": [
+   {
+    "symbol": "f_z",
+    "meaning": "每齿进给量",
+    "unit": "mm/z"
+   }
+  ],
+  "conditions": "工序Ⅶ（7.7.7）半精铣槽，Ra3.2μm，表3.3*查得 f_r=0.5~1.2mm/r，取 f_r=0.6mm/r，铣刀齿数 z=20",
+  "book_page": 277,
+  "pdf_page": 285,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p277-4",
+  "name": "半精铣槽基本时间计算示例",
+  "formula_latex": "T_{\\text{j}} = \\left(\\frac{7.5 + 43 + 4}{95} \\times 4\\right)\\text{min} = 2.3\\,\\text{min} = 138\\,\\text{s}",
+  "formula_plain": "T_j = ((7.5 + 43 + 4) / 95 * 4) min = 2.3 min = 138 s",
+  "symbols": [
+   {
+    "symbol": "T_j",
+    "meaning": "半精铣槽基本时间",
+    "unit": "s（并列min）"
+   }
+  ],
+  "conditions": "工序Ⅶ（7.7.7）半精铣槽，d=125mm, L=16mm, D=32mm, z=20, f_Mz=95mm/min, i=4",
+  "book_page": 277,
+  "pdf_page": 285,
+  "modules": [
+   "M7"
+  ],
+  "batch_id": "H25"
+ },
+ {
+  "formula_id": "HF-p2-1",
+  "name": "零件的生产纲领",
+  "formula_latex": "N = Qn(1 + \\alpha + \\beta)",
+  "formula_plain": "N = Qn(1 + α + β)",
+  "symbols": [
+   {
+    "symbol": "N",
+    "meaning": "零件的生产纲领",
+    "unit": "件/年"
+   },
+   {
+    "symbol": "Q",
+    "meaning": "机器产品的年产量",
+    "unit": "台/年"
+   },
+   {
+    "symbol": "n",
+    "meaning": "每台产品中该零件的数量",
+    "unit": "件/台"
+   },
+   {
+    "symbol": "α",
+    "meaning": "备品百分率",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "β",
+    "meaning": "废品百分率",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "原文未注明",
+  "book_page": 2,
+  "pdf_page": 10,
+  "modules": [
+   "M1"
+  ],
+  "batch_id": "H28"
+ },
+ {
+  "formula_id": "HF-p8-1",
+  "name": "钻孔刀具干涉判定条件（改进前）",
+  "formula_latex": "S < \\frac{D}{2}",
+  "formula_plain": "S < D/2",
+  "symbols": [
+   {
+    "symbol": "S",
+    "meaning": "钻头轴线至工件邻近侧壁的距离",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D",
+    "meaning": "钻头夹持部（夹头）外径",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "书 p.8 / PDF p.16 续表序号 17“改进前”图例所示钻削工况，满足此式时标准钻头夹头将与工件侧壁发生干涉，需改用接长钻头",
+  "book_page": 8,
+  "pdf_page": 16,
+  "modules": [
+   "M1"
+  ],
+  "batch_id": "H29"
+ },
+ {
+  "formula_id": "HF-p8-2",
+  "name": "避免接长钻头的空间条件（改进后）",
+  "formula_latex": "S > \\frac{D}{2}",
+  "formula_plain": "S > D/2",
+  "symbols": [
+   {
+    "symbol": "S",
+    "meaning": "钻头轴线至工件邻近侧壁的距离",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "D",
+    "meaning": "钻头夹持部（夹头）外径",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "书 p.8 / PDF p.16 续表序号 17“改进后”图例所示钻削工况，满足此式时夹头不干涉，可采用标准钻头易于加工切削部位",
+  "book_page": 8,
+  "pdf_page": 16,
+  "modules": [
+   "M1"
+  ],
+  "batch_id": "H29"
+ },
+ {
+  "formula_id": "HF-p81-1",
+  "name": "可转位车刀刀尖高度与刀杆高度关系式",
+  "formula_latex": "h_1 = h",
+  "formula_plain": "h1 = h",
+  "symbols": [
+   {
+    "symbol": "h_1",
+    "meaning": "刀尖高度（公差 js14）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "h",
+    "meaning": "刀杆高度（公差 h13）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "适用于表3.1-3(1) 可转位车刀（GB/T 5343.2—2007），h = 8、10、12、16、20、25、32、40、50 mm",
+  "book_page": 81,
+  "pdf_page": 89,
+  "modules": [
+   "M3"
+  ],
+  "batch_id": "H33"
+ },
+ {
+  "formula_id": "HF-p81-2",
+  "name": "可转位车刀方形柄部宽度关系式",
+  "formula_latex": "b = h",
+  "formula_plain": "b = h",
+  "symbols": [
+   {
+    "symbol": "b",
+    "meaning": "刀杆宽度（公差 h13）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "h",
+    "meaning": "刀杆高度（公差 h13）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "适用于表3.1-3(1) 可转位车刀方形刀杆柄部（GB/T 5343.2—2007），h = 8、10、12、16、20、25、32、40、50 mm",
+  "book_page": 81,
+  "pdf_page": 89,
+  "modules": [
+   "M3"
+  ],
+  "batch_id": "H33"
+ },
+ {
+  "formula_id": "HF-p81-3",
+  "name": "可转位车刀矩形柄部宽度关系式",
+  "formula_latex": "b = 0.8h",
+  "formula_plain": "b = 0.8h",
+  "symbols": [
+   {
+    "symbol": "b",
+    "meaning": "刀杆宽度（公差 h13，取标准系列圆整值）",
+    "unit": "mm"
+   },
+   {
+    "symbol": "h",
+    "meaning": "刀杆高度（公差 h13）",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "适用于表3.1-3(1) 可转位车刀矩形刀杆柄部（GB/T 5343.2—2007），h = 10、12、16、20、25、32、40、50 mm（h=8 时该项空白；表列 b 值按优先数系列圆整，如 h=12 取 b=10、h=16 取 b=12）",
+  "book_page": 81,
+  "pdf_page": 89,
+  "modules": [
+   "M3"
+  ],
+  "batch_id": "H33"
+ },
+ {
+  "formula_id": "HF-p82-1",
+  "name": "D型圆形刀片刀杆头部最小长度（脚注1）",
+  "formula_latex": "l_{2\\min} = 1.5d",
+  "formula_plain": "l2min = 1.5d",
+  "symbols": [
+   {
+    "symbol": "l2min",
+    "meaning": "刀杆头部最小长度",
+    "unit": "原文未注单位"
+   },
+   {
+    "symbol": "d",
+    "meaning": "圆形刀片直径（表中标作 d (代号)）",
+    "unit": "原文未注单位"
+   }
+  ],
+  "conditions": "适用于书 p.82“4. 优先采用的推荐刀杆（续）”中代号 D 的圆形刀片刀杆（D-2 简图脚注 1)）；原文未注明尺寸单位（机械图样常规为 mm）。",
+  "book_page": 82,
+  "pdf_page": 90,
+  "modules": [
+   "M3"
+  ],
+  "batch_id": "H34"
+ },
+ {
+  "formula_id": "HF-p138-1",
+  "name": "无空刀槽粗柄带颈丝锥螺纹部分长度尺寸",
+  "formula_latex": "l + (l_1 - l) / 2",
+  "formula_plain": "l + (l1 - l)/2",
+  "symbols": [
+   {
+    "symbol": "l",
+    "meaning": "表3.1-49中带空刀槽时的螺纹部分长度",
+    "unit": "mm"
+   },
+   {
+    "symbol": "l1",
+    "meaning": "表3.1-49中丝锥前端至颈部末端（柄部起点）的长度",
+    "unit": "mm"
+   }
+  ],
+  "conditions": "表3.1-49注：允许无空刀槽，无空刀槽时适用",
+  "book_page": 138,
+  "pdf_page": 146,
+  "modules": [
+   "M3"
+  ],
+  "batch_id": "H45"
+ },
+ {
+  "formula_id": "HF-p148-1",
+  "name": "碗形直齿插齿刀原始截面分度圆齿厚",
+  "formula_latex": "s = \\frac{m\\pi}{2}",
+  "formula_plain": "分度圆齿厚 = mπ/2",
+  "symbols": [
+   {
+    "symbol": "m",
+    "meaning": "模数",
+    "unit": "mm"
+   },
+   {
+    "symbol": "π",
+    "meaning": "圆周率",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "表3.1-56 注2：碗形直齿插齿刀原始截面中，公称分度圆直径 50mm、75mm 时齿顶高系数为 1.25；公称分度圆直径 125mm 时齿顶高系数为 1.3；公称分度圆直径 100mm 时，m≤4 齿顶高系数为 1.25，m>4 齿顶高系数为 1.3。注：原文未给出齿厚符号，此处以 s 示意。",
+  "book_page": 148,
+  "pdf_page": 156,
+  "modules": [
+   "M3"
+  ],
+  "batch_id": "H47"
+ },
+ {
+  "formula_id": "HF-p148-2",
+  "name": "锥柄直齿插齿刀原始截面分度圆齿厚",
+  "formula_latex": "s = \\frac{m\\pi}{2}",
+  "formula_plain": "分度圆齿厚 = mπ/2",
+  "symbols": [
+   {
+    "symbol": "m",
+    "meaning": "模数",
+    "unit": "mm"
+   },
+   {
+    "symbol": "π",
+    "meaning": "圆周率",
+    "unit": "无量纲"
+   }
+  ],
+  "conditions": "表3.1-57 注：锥柄直齿插齿刀原始截面中，齿顶高系数等于 1.25。注：原文未给出齿厚符号，此处以 s 示意。",
+  "book_page": 148,
+  "pdf_page": 156,
+  "modules": [
+   "M3"
+  ],
+  "batch_id": "H47"
+ }
+]

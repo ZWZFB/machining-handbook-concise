@@ -1,0 +1,66 @@
+[
+  {
+    "formula_id": "HF-p208-1",
+    "name": "计量器具不确定度允许值",
+    "formula_latex": "U_1 = 0.9A",
+    "formula_plain": "U1 = 0.9A",
+    "symbols": [
+      {
+        "symbol": "U_1",
+        "meaning": "计量器具不确定度允许值（单位：mm）"
+      },
+      {
+        "symbol": "A",
+        "meaning": "安全裕度（单位：mm）"
+      }
+    ],
+    "conditions": "见表 5.1-1 表头，适用于工件公差 0.009~3.200 mm；表 5.1-1 表列值与 0.9A 理论值存在小数修约或尾零省略差异。",
+    "book_page": 208,
+    "pdf_page": 216,
+    "modules": ["M5"]
+  },
+  {
+    "formula_id": "HF-p208-2",
+    "name": "按计量器具不确定度选择条件",
+    "formula_latex": "U \\le U_1",
+    "formula_plain": "U <= U1",
+    "symbols": [
+      {
+        "symbol": "U",
+        "meaning": "所选计量器具的不确定度数值（单位：mm）"
+      },
+      {
+        "symbol": "U_1",
+        "meaning": "计量器具不确定度允许值（单位：mm）"
+      }
+    ],
+    "conditions": "按 §5.1.1 条目 2：根据被测工件公差查表 5.1-1 得 U1，再由表 5.1-2、表 5.1-3、表 5.1-4 选取（原文印作“选择符号 U≤U1 条件的计量器具”）。",
+    "book_page": 208,
+    "pdf_page": 216,
+    "modules": ["M5"]
+  },
+  {
+    "formula_id": "HF-p210-1",
+    "name": "计量器具测量方法的极限误差",
+    "formula_latex": "\\Delta_{\\lim} = KT",
+    "formula_plain": "Δlim = KT",
+    "symbols": [
+      {
+        "symbol": "\\Delta_{\\lim}",
+        "meaning": "计量器具测量方法的极限误差（原文公式处未注单位；表 5.1-6 中测量极限误差表列单位为 μm）"
+      },
+      {
+        "symbol": "K",
+        "meaning": "精度系数（单位：%，按表 5.1-5 由工件公差等级 IT 确定）"
+      },
+      {
+        "symbol": "T",
+        "meaning": "被测工件公差（原文公式处未注单位，查表 5.1-6 时需换算为与 μm 一致）"
+      }
+    ],
+    "conditions": "按 §5.1.2 条目 1–3：先根据工件公差等级 IT（IT5~IT16）查表 5.1-5 确定 K(%)，计算 Δlim 后查表 5.1-6（被测尺寸 1~500 mm）选取合适的计量器具。",
+    "book_page": 210,
+    "pdf_page": 218,
+    "modules": ["M5"]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "formula_id": "HF-p8-1",
+    "name": "钻孔刀具干涉判定条件（改进前）",
+    "formula_latex": "S < \\frac{D}{2}",
+    "formula_plain": "S < D/2",
+    "symbols": [
+      {"symbol": "S", "meaning": "钻头轴线至工件邻近侧壁的距离", "unit": "原文未注单位"},
+      {"symbol": "D", "meaning": "钻头夹持部（夹头）外径", "unit": "原文未注单位"}
+    ],
+    "conditions": "书 p.8 / PDF p.16 续表序号 17“改进前”图例所示钻削工况，满足此式时标准钻头夹头将与工件侧壁发生干涉，需改用接长钻头",
+    "book_page": 8,
+    "pdf_page": 16,
+    "modules": ["M1"]
+  },
+  {
+    "formula_id": "HF-p8-2",
+    "name": "避免接长钻头的空间条件（改进后）",
+    "formula_latex": "S > \\frac{D}{2}",
+    "formula_plain": "S > D/2",
+    "symbols": [
+      {"symbol": "S", "meaning": "钻头轴线至工件邻近侧壁的距离", "unit": "原文未注单位"},
+      {"symbol": "D", "meaning": "钻头夹持部（夹头）外径", "unit": "原文未注单位"}
+    ],
+    "conditions": "书 p.8 / PDF p.16 续表序号 17“改进后”图例所示钻削工况，满足此式时夹头不干涉，可采用标准钻头易于加工切削部位",
+    "book_page": 8,
+    "pdf_page": 16,
+    "modules": ["M1"]
+  }
+]

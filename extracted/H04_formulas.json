@@ -1,0 +1,102 @@
+[
+  {
+    "formula_id": "HF-p49-1",
+    "name": "模锻件厚度公差上、下偏差分配比例",
+    "formula_latex": "ES = +\\frac{3}{4}T,\\quad EI = -\\frac{1}{4}T \\quad (\\text{或按 } +\\frac{2}{3}T,\\ -\\frac{1}{3}T)",
+    "formula_plain": "ES = +(3/4)*T, EI = -(1/4)*T（若有需要也可按 +(2/3)*T, -(1/3)*T）",
+    "symbols": [
+      {"symbol": "ES", "meaning": "上偏差，mm"},
+      {"symbol": "EI", "meaning": "下偏差，mm"},
+      {"symbol": "T", "meaning": "公差值，mm"}
+    ],
+    "conditions": "表2.2-17 钢质模锻件厚度公差（普通级，GB/T 12362—2003）上、下偏差分配；默认 +3/4、-1/4，若有需要也可按 +2/3、-1/3 比例分配",
+    "book_page": 49,
+    "pdf_page": 57,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p50-1",
+    "name": "模锻件加工面直线度和平面度公差上限",
+    "formula_latex": "t_{\\text{直线度/平面度}} \\le \\frac{2}{3} Z",
+    "formula_plain": "t_直线度/平面度 <= (2/3) * Z",
+    "symbols": [
+      {"symbol": "t_直线度/平面度", "meaning": "锻件加工面的直线度和平面度公差（由表2.2-19确定），mm"},
+      {"symbol": "Z", "meaning": "该表面机械加工余量，mm"}
+    ],
+    "conditions": "锻件加工面；由表2.2-19确定后不得超过该表面机械加工余量的2/3",
+    "book_page": 50,
+    "pdf_page": 58,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p50-2",
+    "name": "内模锻斜度确定规则",
+    "formula_latex": "\\beta = \\alpha + (2^\\circ \\text{ 或 } 3^\\circ)",
+    "formula_plain": "beta = alpha + (2° 或 3°)",
+    "symbols": [
+      {"symbol": "β", "meaning": "内模锻斜度（冷缩时趋向贴紧模壁部分），(°)"},
+      {"symbol": "α", "meaning": "外模锻斜度（冷缩时离开模壁部分，由表2.2-23确定），(°)"}
+    ],
+    "conditions": "模锻锤、热模锻压力机、螺旋压力机；α=15° 除外",
+    "book_page": 50,
+    "pdf_page": 58,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p50-3",
+    "name": "有顶料机构时的外模锻斜度",
+    "formula_latex": "\\alpha_{\\text{顶料}} = \\alpha - (2^\\circ \\text{ 或 } 3^\\circ),\\quad \\alpha_{\\text{顶料}} \\ge 3^\\circ",
+    "formula_plain": "alpha_顶料 = alpha - (2° 或 3°)，且不宜小于 3°",
+    "symbols": [
+      {"symbol": "α_顶料", "meaning": "模锻设备具有顶料机构时的外模锻斜度，(°)"},
+      {"symbol": "α", "meaning": "按表2.2-23查得的外模锻斜度，(°)"}
+    ],
+    "conditions": "模锻设备具有顶料机构时，但不宜小于 3°",
+    "book_page": 50,
+    "pdf_page": 58,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p52-1",
+    "name": "加工面表面缺陷深度允许值（实际尺寸等于基本尺寸）",
+    "formula_latex": "h_{\\text{缺陷}} \\le \\frac{Z_{\\text{基本}}}{2}",
+    "formula_plain": "h_缺陷 <= 基本加工余量 / 2",
+    "symbols": [
+      {"symbol": "h_缺陷", "meaning": "加工面允许表面缺陷深度（凹陷、麻点、碰伤、折叠、裂纹实际深度），mm"},
+      {"symbol": "Z_基本", "meaning": "基本加工余量，mm"}
+    ],
+    "conditions": "表2.2-21；锻件实际尺寸等于基本尺寸",
+    "book_page": 52,
+    "pdf_page": 60,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p52-2",
+    "name": "加工面表面缺陷深度允许值（实际尺寸大于或小于基本尺寸）",
+    "formula_latex": "h_{\\text{缺陷}} \\le \\frac{Z_{\\text{基本}}}{2} \\pm \\Delta_{\\text{单边实际偏差}}",
+    "formula_plain": "h_缺陷 <= 基本加工余量/2 +（-）单边实际偏差值",
+    "symbols": [
+      {"symbol": "h_缺陷", "meaning": "加工面允许表面缺陷深度，mm"},
+      {"symbol": "Z_基本", "meaning": "基本加工余量，mm"},
+      {"symbol": "Δ_单边实际偏差", "meaning": "单边实际偏差值（实际尺寸大于基本尺寸取+，小于基本尺寸取-），mm"}
+    ],
+    "conditions": "表2.2-21；锻件实际尺寸大于（或小于）基本尺寸",
+    "book_page": 52,
+    "pdf_page": 60,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p52-3",
+    "name": "非加工面表面缺陷深度允许值",
+    "formula_latex": "h_{\\text{缺陷,非加工}} \\le \\frac{T_{\\text{最大厚度}}}{3}",
+    "formula_plain": "h_缺陷_非加工 <= 最大厚度公差的 1/3",
+    "symbols": [
+      {"symbol": "h_缺陷_非加工", "meaning": "非加工面允许表面缺陷深度，mm"},
+      {"symbol": "T_最大厚度", "meaning": "锻件最大厚度公差，mm"}
+    ],
+    "conditions": "表2.2-21；锻件非加工表面",
+    "book_page": 52,
+    "pdf_page": 60,
+    "modules": ["M2"]
+  }
+]

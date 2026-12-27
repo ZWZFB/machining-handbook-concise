@@ -1,0 +1,710 @@
+[
+  {
+    "formula_id": "HF-p32-1",
+    "name": "加工总余量与工序余量的关系",
+    "formula_latex": "z_{\\mathrm{b0}} = \\sum_{i=1}^{n} z_{\\mathrm{bi}}",
+    "formula_plain": "z_b0 = Σ(i=1 to n) z_bi",
+    "symbols": [
+      {"symbol": "z_b0", "meaning": "加工总余量（毛坯余量）", "unit": "原文未注单位"},
+      {"symbol": "z_bi", "meaning": "第 i 工序余量", "unit": "原文未注单位"},
+      {"symbol": "n", "meaning": "工序或工步数目", "unit": "无量纲"}
+    ],
+    "conditions": "原文未注明",
+    "book_page": 32,
+    "pdf_page": 40,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p32-2",
+    "name": "外圆表面双面（直径）加工余量",
+    "formula_latex": "2z_{\\mathrm{b}} = d_{\\mathrm{a}} - d_{\\mathrm{b}}",
+    "formula_plain": "2z_b = d_a - d_b",
+    "symbols": [
+      {"symbol": "2z_b", "meaning": "双面（直径）余量", "unit": "原文未注单位"},
+      {"symbol": "d_a", "meaning": "上工序直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "d_b", "meaning": "本工序直径尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "回转表面外圆加工（图2.1-1a）",
+    "book_page": 32,
+    "pdf_page": 40,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p32-3",
+    "name": "内孔表面双面（直径）加工余量",
+    "formula_latex": "2z_{\\mathrm{b}} = D_{\\mathrm{b}} - D_{\\mathrm{a}}",
+    "formula_plain": "2z_b = D_b - D_a",
+    "symbols": [
+      {"symbol": "2z_b", "meaning": "双面（直径）余量", "unit": "原文未注单位"},
+      {"symbol": "D_a", "meaning": "上工序直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "D_b", "meaning": "本工序直径尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "回转表面内孔加工（图2.1-1b）",
+    "book_page": 32,
+    "pdf_page": 40,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p32-4",
+    "name": "外表面平面加工单面余量",
+    "formula_latex": "z_{\\mathrm{b}} = a - b",
+    "formula_plain": "z_b = a - b",
+    "symbols": [
+      {"symbol": "z_b", "meaning": "单面余量", "unit": "原文未注单位"},
+      {"symbol": "a", "meaning": "上工序的工序尺寸", "unit": "原文未注单位"},
+      {"symbol": "b", "meaning": "下工序的工序尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "平面外表面单面加工（图2.1-2a），以一个表面为基准加工另一个表面",
+    "book_page": 32,
+    "pdf_page": 40,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p32-5",
+    "name": "外表面平面加工双面余量",
+    "formula_latex": "2z_{\\mathrm{b}} = a - b",
+    "formula_plain": "2z_b = a - b",
+    "symbols": [
+      {"symbol": "2z_b", "meaning": "双面余量", "unit": "原文未注单位"},
+      {"symbol": "a", "meaning": "上工序的工序尺寸", "unit": "原文未注单位"},
+      {"symbol": "b", "meaning": "下工序的工序尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "平面外表面双面加工（图2.1-2c），以加工表面的对称平面为基准同时加工两表面",
+    "book_page": 32,
+    "pdf_page": 40,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p32-6",
+    "name": "内表面平面加工单面余量",
+    "formula_latex": "z_{\\mathrm{b}} = b - a",
+    "formula_plain": "z_b = b - a",
+    "symbols": [
+      {"symbol": "z_b", "meaning": "单面余量", "unit": "原文未注单位"},
+      {"symbol": "a", "meaning": "上工序的工序尺寸", "unit": "原文未注单位"},
+      {"symbol": "b", "meaning": "下工序的工序尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "平面内表面单面加工（图2.1-2b），以一个表面为基准加工另一个表面",
+    "book_page": 32,
+    "pdf_page": 40,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p32-7",
+    "name": "内表面平面加工双面余量",
+    "formula_latex": "2z_{\\mathrm{b}} = b - a",
+    "formula_plain": "2z_b = b - a",
+    "symbols": [
+      {"symbol": "2z_b", "meaning": "双面余量", "unit": "原文未注单位"},
+      {"symbol": "a", "meaning": "上工序的工序尺寸", "unit": "原文未注单位"},
+      {"symbol": "b", "meaning": "下工序的工序尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "平面内表面双面加工（图2.1-2d），以加工表面的对称平面为基准同时加工两表面",
+    "book_page": 32,
+    "pdf_page": 40,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-1",
+    "name": "极值计算法—外表面最大单面余量",
+    "formula_latex": "z_{\\mathrm{bmax}} = a_{\\max} - b_{\\min} = z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+    "formula_plain": "z_bmax = a_max - b_min = z_bj + T_b",
+    "symbols": [
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，外表面加工，工序尺寸公差按“入体原则”（原文印作“偏偏差入体”）标注（图2.1-3）",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-2",
+    "name": "极值计算法—外表面最小单面余量",
+    "formula_latex": "z_{\\mathrm{bmin}} = a_{\\min} - b_{\\max} = z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+    "formula_plain": "z_bmin = a_min - b_max = z_bj - T_a",
+    "symbols": [
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，外表面加工，工序尺寸公差按“入体原则”标注（图2.1-3）",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-3",
+    "name": "极值计算法—外表面单面余量公差",
+    "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = a_{\\max} - a_{\\min} + b_{\\max} - b_{\\min} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+    "formula_plain": "Tz_b = z_bmax - z_bmin = a_max - a_min + b_max - b_min = T_a + T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "本工序单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，外表面加工",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-4",
+    "name": "极值计算法—外圆最大双面余量",
+    "formula_latex": "2z_{\\mathrm{bmax}} = d_{\\mathrm{amax}} - d_{\\mathrm{bmin}} = 2z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+    "formula_plain": "2z_bmax = d_amax - d_bmin = 2z_bj + T_b",
+    "symbols": [
+      {"symbol": "2z_bmax", "meaning": "本工序最大双面余量", "unit": "原文未注单位"},
+      {"symbol": "d_amax", "meaning": "上工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "d_bmin", "meaning": "本工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "2z_bj", "meaning": "基本双面工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，外圆加工，工序尺寸公差按“入体原则”标注",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-5",
+    "name": "极值计算法—外圆最小双面余量",
+    "formula_latex": "2z_{\\mathrm{bmin}} = d_{\\mathrm{amin}} - d_{\\mathrm{bmax}} = 2z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+    "formula_plain": "2z_bmin = d_amin - d_bmax = 2z_bj - T_a",
+    "symbols": [
+      {"symbol": "2z_bmin", "meaning": "本工序最小双面余量", "unit": "原文未注单位"},
+      {"symbol": "d_amin", "meaning": "上工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "d_bmax", "meaning": "本工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "2z_bj", "meaning": "基本双面工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，外圆加工，工序尺寸公差按“入体原则”标注",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-6",
+    "name": "极值计算法—外圆双面余量公差",
+    "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+    "formula_plain": "2Tz_b = T_a + T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "本工序单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，外圆加工",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-7",
+    "name": "极值计算法—内表面最大单面余量",
+    "formula_latex": "z_{\\mathrm{bmax}} = b_{\\max} - a_{\\min} = z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+    "formula_plain": "z_bmax = b_max - a_min = z_bj + T_b",
+    "symbols": [
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，内表面加工，工序尺寸公差按“入体原则”标注",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-8",
+    "name": "极值计算法—内表面最小单面余量",
+    "formula_latex": "z_{\\mathrm{bmin}} = b_{\\min} - a_{\\max} = z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+    "formula_plain": "z_bmin = b_min - a_max = z_bj - T_a",
+    "symbols": [
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，内表面加工，工序尺寸公差按“入体原则”标注",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-9",
+    "name": "极值计算法—内表面单面余量公差",
+    "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = b_{\\max} - b_{\\min} + a_{\\max} - a_{\\min} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+    "formula_plain": "Tz_b = z_bmax - z_bmin = b_max - b_min + a_max - a_min = T_a + T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "本工序单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，内表面加工",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-10",
+    "name": "极值计算法—内圆最大双面余量",
+    "formula_latex": "2z_{\\mathrm{bmax}} = D_{\\mathrm{bmax}} - D_{\\mathrm{amin}} = 2z_{\\mathrm{bj}} + T_{\\mathrm{b}}",
+    "formula_plain": "2z_bmax = D_bmax - D_amin = 2z_bj + T_b",
+    "symbols": [
+      {"symbol": "2z_bmax", "meaning": "本工序最大双面余量", "unit": "原文未注单位"},
+      {"symbol": "D_bmax", "meaning": "本工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "D_amin", "meaning": "上工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "2z_bj", "meaning": "基本双面工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，内圆加工，工序尺寸公差按“入体原则”标注",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-11",
+    "name": "极值计算法—内圆最小双面余量",
+    "formula_latex": "2z_{\\mathrm{bmin}} = D_{\\mathrm{bmin}} - D_{\\mathrm{amax}} = 2z_{\\mathrm{bj}} - T_{\\mathrm{a}}",
+    "formula_plain": "2z_bmin = D_bmin - D_amax = 2z_bj - T_a",
+    "symbols": [
+      {"symbol": "2z_bmin", "meaning": "本工序最小双面余量", "unit": "原文未注单位"},
+      {"symbol": "D_bmin", "meaning": "本工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "D_amax", "meaning": "上工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "2z_bj", "meaning": "基本双面工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，内圆加工，工序尺寸公差按“入体原则”标注",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p33-12",
+    "name": "极值计算法—内圆双面余量公差",
+    "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} + T_{\\mathrm{b}}",
+    "formula_plain": "2Tz_b = T_a + T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "本工序单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法，内圆加工",
+    "book_page": 33,
+    "pdf_page": 41,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-1",
+    "name": "误差复映计算法—外表面最大单面余量",
+    "formula_latex": "z_{\\mathrm{bmax}} = a_{\\max} - b_{\\max}",
+    "formula_plain": "z_bmax = a_max - b_max",
+    "symbols": [
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法（调整法加工较适宜），外表面加工（图2.1-4）",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-2",
+    "name": "误差复映计算法—外表面最小单面余量",
+    "formula_latex": "z_{\\mathrm{bmin}} = a_{\\min} - b_{\\min}",
+    "formula_plain": "z_bmin = a_min - b_min",
+    "symbols": [
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，外表面加工（图2.1-4）",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-3",
+    "name": "误差复映计算法—内表面最大单面余量",
+    "formula_latex": "z_{\\mathrm{bmax}} = b_{\\min} - a_{\\min}",
+    "formula_plain": "z_bmax = b_min - a_min",
+    "symbols": [
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内表面加工（图2.1-5）",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-4",
+    "name": "误差复映计算法—内表面最小单面余量",
+    "formula_latex": "z_{\\mathrm{bmin}} = b_{\\max} - a_{\\max}",
+    "formula_plain": "z_bmin = b_max - a_max",
+    "symbols": [
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内表面加工（图2.1-5）",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-5",
+    "name": "误差复映计算法—外圆最大双面余量",
+    "formula_latex": "2z_{\\mathrm{bmax}} = d_{\\mathrm{amax}} - d_{\\mathrm{bmax}}",
+    "formula_plain": "2z_bmax = d_amax - d_bmax",
+    "symbols": [
+      {"symbol": "2z_bmax", "meaning": "本工序最大双面余量", "unit": "原文未注单位"},
+      {"symbol": "d_amax", "meaning": "上工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "d_bmax", "meaning": "本工序最大极限直径尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，外圆加工",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-6",
+    "name": "误差复映计算法—外圆最小双面余量",
+    "formula_latex": "2z_{\\mathrm{bmin}} = d_{\\mathrm{amin}} - d_{\\mathrm{bmin}}",
+    "formula_plain": "2z_bmin = d_amin - d_bmin",
+    "symbols": [
+      {"symbol": "2z_bmin", "meaning": "本工序最小双面余量", "unit": "原文未注单位"},
+      {"symbol": "d_amin", "meaning": "上工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "d_bmin", "meaning": "本工序最小极限直径尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，外圆加工",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-7",
+    "name": "误差复映计算法—内孔最大双面余量",
+    "formula_latex": "2z_{\\mathrm{bmax}} = D_{\\mathrm{bmin}} - D_{\\mathrm{amin}}",
+    "formula_plain": "2z_bmax = D_bmin - D_amin",
+    "symbols": [
+      {"symbol": "2z_bmax", "meaning": "本工序最大双面余量", "unit": "原文未注单位"},
+      {"symbol": "D_bmin", "meaning": "本工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "D_amin", "meaning": "上工序最小极限直径尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内孔加工（图2.1-5）",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-8",
+    "name": "误差复映计算法—内孔最小双面余量",
+    "formula_latex": "2z_{\\mathrm{bmin}} = D_{\\mathrm{bmax}} - D_{\\mathrm{amax}}",
+    "formula_plain": "2z_bmin = D_bmax - D_amax",
+    "symbols": [
+      {"symbol": "2z_bmin", "meaning": "本工序最小双面余量", "unit": "原文未注单位"},
+      {"symbol": "D_bmax", "meaning": "本工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "D_amax", "meaning": "上工序最大极限直径尺寸", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内孔加工（图2.1-5）",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-9",
+    "name": "误差复映计算法—外表面基本余量",
+    "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmax}} = a_{\\max} - b_{\\max} = (a_{\\min} + T_{\\mathrm{a}}) - (b_{\\min} + T_{\\mathrm{b}}) = z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "z_bj = z_bmax = a_max - b_max = (a_min + T_a) - (b_min + T_b) = z_bmin + T_a - T_b",
+    "symbols": [
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，外表面加工，工序尺寸偏差按“入体原则”标注",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p34-10",
+    "name": "误差复映计算法—外表面单面余量公差",
+    "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "Tz_b = z_bmax - z_bmin = T_a - T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "本工序单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，外表面加工",
+    "book_page": 34,
+    "pdf_page": 42,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-1",
+    "name": "误差复映计算法—内表面基本余量",
+    "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmax}} = b_{\\min} - a_{\\min} = (b_{\\max} - T_{\\mathrm{b}}) - (a_{\\max} - T_{\\mathrm{a}}) = z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "z_bj = z_bmax = b_min - a_min = (b_max - T_b) - (a_max - T_a) = z_bmin + T_a - T_b",
+    "symbols": [
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "b_min", "meaning": "本工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "b_max", "meaning": "本工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_min", "meaning": "上工序最小极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "a_max", "meaning": "上工序最大极限尺寸", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内表面加工，工序尺寸偏差按“入体原则”标注",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-2",
+    "name": "误差复映计算法—内表面单面余量公差",
+    "formula_latex": "Tz_{\\mathrm{b}} = z_{\\mathrm{bmax}} - z_{\\mathrm{bmin}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "Tz_b = z_bmax - z_bmin = T_a - T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "本工序单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "z_bmax", "meaning": "本工序最大单面余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "本工序最小单面余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内表面加工",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-3",
+    "name": "误差复映计算法—外圆基本余量",
+    "formula_latex": "2z_{\\mathrm{bj}} = 2z_{\\mathrm{bmax}} = d_{\\mathrm{amax}} - d_{\\mathrm{bmax}} = 2z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "2z_bj = 2z_bmax = d_amax - d_bmax = 2z_bmin + T_a - T_b",
+    "symbols": [
+      {"symbol": "2z_bj", "meaning": "基本双面余量", "unit": "原文未注单位"},
+      {"symbol": "2z_bmax", "meaning": "本工序最大双面余量", "unit": "原文未注单位"},
+      {"symbol": "2z_bmin", "meaning": "本工序最小双面余量", "unit": "原文未注单位"},
+      {"symbol": "d_amax", "meaning": "上工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "d_bmax", "meaning": "本工序最大极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，外圆加工",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-4",
+    "name": "误差复映计算法—外圆双面余量公差",
+    "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "2Tz_b = T_a - T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，外圆加工",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-5",
+    "name": "误差复映计算法—内孔基本余量",
+    "formula_latex": "2z_{\\mathrm{bj}} = 2z_{\\mathrm{bmax}} = D_{\\mathrm{bmin}} - D_{\\mathrm{amin}} = 2z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "2z_bj = 2z_bmax = D_bmin - D_amin = 2z_bmin + T_a - T_b",
+    "symbols": [
+      {"symbol": "2z_bj", "meaning": "基本双面余量", "unit": "原文未注单位"},
+      {"symbol": "2z_bmax", "meaning": "本工序最大双面余量", "unit": "原文未注单位"},
+      {"symbol": "2z_bmin", "meaning": "本工序最小双面余量", "unit": "原文未注单位"},
+      {"symbol": "D_bmin", "meaning": "本工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "D_amin", "meaning": "上工序最小极限直径尺寸", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内孔加工",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-6",
+    "name": "误差复映计算法—内孔双面余量公差",
+    "formula_latex": "2Tz_{\\mathrm{b}} = T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "2Tz_b = T_a - T_b",
+    "symbols": [
+      {"symbol": "Tz_b", "meaning": "单面余量公差", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序直径公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序直径公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法，内孔加工",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-7",
+    "name": "极值计算法基本余量（内文汇总式）",
+    "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmin}} + T_{\\mathrm{a}}",
+    "formula_plain": "z_bj = z_bmin + T_a",
+    "symbols": [
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "最小工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "极值计算法（对应图2.1-7）",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-8",
+    "name": "误差复映计算法基本余量（内文汇总式）",
+    "formula_latex": "z_{\\mathrm{bj}} = z_{\\mathrm{bmin}} + T_{\\mathrm{a}} - T_{\\mathrm{b}}",
+    "formula_plain": "z_bj = z_bmin + T_a - T_b",
+    "symbols": [
+      {"symbol": "z_bj", "meaning": "基本工序余量", "unit": "原文未注单位"},
+      {"symbol": "z_bmin", "meaning": "最小工序余量", "unit": "原文未注单位"},
+      {"symbol": "T_a", "meaning": "上工序尺寸公差", "unit": "原文未注单位"},
+      {"symbol": "T_b", "meaning": "本工序尺寸公差", "unit": "原文未注单位"}
+    ],
+    "conditions": "误差复映计算法（对应图2.1-7）",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-9",
+    "name": "分析计算法—平面加工最小单面余量",
+    "formula_latex": "z_{\\mathrm{bmin}} = Rz_{\\mathrm{a}} + H_{\\mathrm{a}} + \\sqrt{\\rho_{\\mathrm{a}}^2 + \\varepsilon_{\\mathrm{b}}^2}",
+    "formula_plain": "z_bmin = Rz_a + H_a + sqrt(ρ_a^2 + ε_b^2)",
+    "symbols": [
+      {"symbol": "z_bmin", "meaning": "最小单面加工余量", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "Rz_a", "meaning": "上工序表面粗糙度数值", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "H_a", "meaning": "上工序表面缺陷层深度", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "ρ_a", "meaning": "上工序表面形状和位置误差", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "ε_b", "meaning": "本工序工件装夹（定位和夹紧）误差", "unit": "原文未注单位（需量纲一致）"}
+    ],
+    "conditions": "平面加工；特殊情况（见书p.36）：试切法加工平面时不考虑ε_b；研磨、超精加工时不考虑H_a、ρ_a、ε_b，抛光时仅考虑Rz_a；未计入热处理变形与扩张量",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p35-10",
+    "name": "分析计算法—回转表面加工最小双面余量",
+    "formula_latex": "2z_{\\mathrm{bmin}} = 2(Rz_{\\mathrm{a}} + H_{\\mathrm{a}}) + 2\\sqrt{\\rho_{\\mathrm{a}}^2 + \\varepsilon_{\\mathrm{b}}^2}",
+    "formula_plain": "2z_bmin = 2(Rz_a + H_a) + 2*sqrt(ρ_a^2 + ε_b^2)",
+    "symbols": [
+      {"symbol": "2z_bmin", "meaning": "最小双面加工余量", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "Rz_a", "meaning": "上工序表面粗糙度数值", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "H_a", "meaning": "上工序表面缺陷层深度", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "ρ_a", "meaning": "上工序表面形状和位置误差", "unit": "原文未注单位（需量纲一致）"},
+      {"symbol": "ε_b", "meaning": "本工序工件装夹（定位和夹紧）误差", "unit": "原文未注单位（需量纲一致）"}
+    ],
+    "conditions": "回转表面加工；特殊情况（见书p.36）：加工孔所用定位基准是用该孔定位加工时不考虑ρ_a；用拉刀及浮动铰刀、浮动镗刀加工孔时不考虑ρ_a和ε_b；研磨、超精加工时不考虑H_a、ρ_a、ε_b，抛光时仅考虑Rz_a；未计入热处理变形与扩张量",
+    "book_page": 35,
+    "pdf_page": 43,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p36-1",
+    "name": "半精加工工序尺寸",
+    "formula_latex": "B_2 = B_3 + z_{\\mathrm{bj3}}",
+    "formula_plain": "B_2 = B_3 + z_bj3",
+    "symbols": [
+      {"symbol": "B_2", "meaning": "半精加工工序尺寸（公差为 T_2）", "unit": "原文未注单位"},
+      {"symbol": "B_3", "meaning": "终加工（精加工）工序尺寸（公差为 T_3，由零件图规定）", "unit": "原文未注单位"},
+      {"symbol": "z_bj3", "meaning": "精加工基本余量", "unit": "原文未注单位"}
+    ],
+    "conditions": "按粗—半精—终（精）三道工序由最终尺寸向前推算（图2.1-7）",
+    "book_page": 36,
+    "pdf_page": 44,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p36-2",
+    "name": "粗加工工序尺寸（原书误印为“精加工的工序尺寸”）",
+    "formula_latex": "B_1 = B_2 + z_{\\mathrm{bj2}} = B_3 + z_{\\mathrm{bj3}} + z_{\\mathrm{bj2}}",
+    "formula_plain": "B_1 = B_2 + z_bj2 = B_3 + z_bj3 + z_bj2",
+    "symbols": [
+      {"symbol": "B_1", "meaning": "粗加工工序尺寸（公差为 T_1）", "unit": "原文未注单位"},
+      {"symbol": "B_2", "meaning": "半精加工工序尺寸（公差为 T_2）", "unit": "原文未注单位"},
+      {"symbol": "B_3", "meaning": "终加工（精加工）工序尺寸", "unit": "原文未注单位"},
+      {"symbol": "z_bj2", "meaning": "半精加工基本余量", "unit": "原文未注单位"},
+      {"symbol": "z_bj3", "meaning": "精加工基本余量", "unit": "原文未注单位"}
+    ],
+    "conditions": "原书误印为“精加工的工序尺寸 B1 = ...，尺寸公差为 T1”，依前文及图2.1-7实为粗加工工序尺寸；按由最终尺寸向前推算",
+    "book_page": 36,
+    "pdf_page": 44,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p36-3",
+    "name": "毛坯尺寸",
+    "formula_latex": "B_0 = B_1 + z_{\\mathrm{bj1}} = B_3 + z_{\\mathrm{bj3}} + z_{\\mathrm{bj2}} + z_{\\mathrm{bj1}}",
+    "formula_plain": "B_0 = B_1 + z_bj1 = B_3 + z_bj3 + z_bj2 + z_bj1",
+    "symbols": [
+      {"symbol": "B_0", "meaning": "毛坯尺寸（公差为 T_0）", "unit": "原文未注单位"},
+      {"symbol": "B_1", "meaning": "粗加工工序尺寸", "unit": "原文未注单位"},
+      {"symbol": "B_3", "meaning": "终加工（精加工）工序尺寸", "unit": "原文未注单位"},
+      {"symbol": "z_bj1", "meaning": "粗加工基本余量", "unit": "原文未注单位"},
+      {"symbol": "z_bj2", "meaning": "半精加工基本余量", "unit": "原文未注单位"},
+      {"symbol": "z_bj3", "meaning": "精加工基本余量", "unit": "原文未注单位"}
+    ],
+    "conditions": "按粗—半精—终（精）三道工序由最终尺寸向前推算（图2.1-7）",
+    "book_page": 36,
+    "pdf_page": 44,
+    "modules": ["M2"]
+  },
+  {
+    "formula_id": "HF-p36-4",
+    "name": "三工序加工总余量",
+    "formula_latex": "z_{\\mathrm{b0}} = z_{\\mathrm{bj1}} + z_{\\mathrm{bj2}} + z_{\\mathrm{bj3}}",
+    "formula_plain": "z_b0 = z_bj1 + z_bj2 + z_bj3",
+    "symbols": [
+      {"symbol": "z_b0", "meaning": "加工总余量", "unit": "原文未注单位"},
+      {"symbol": "z_bj1", "meaning": "粗加工基本余量", "unit": "原文未注单位"},
+      {"symbol": "z_bj2", "meaning": "半精加工基本余量", "unit": "原文未注单位"},
+      {"symbol": "z_bj3", "meaning": "精加工基本余量", "unit": "原文未注单位"}
+    ],
+    "conditions": "粗加工、半精加工、精加工三工序情况（图2.1-7）",
+    "book_page": 36,
+    "pdf_page": 44,
+    "modules": ["M2"]
+  }
+]

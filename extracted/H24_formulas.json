@@ -1,0 +1,485 @@
+[
+  {
+    "formula_id": "HF-p266-1",
+    "name": "粗镗孔 φ65 +0.19/0 mm 测量方法极限误差",
+    "formula_latex": "\\Delta_{\\lim} = KT = 0.1 \\times 0.19\\text{mm} = 0.019\\text{mm}",
+    "formula_plain": "Δ_lim = K*T = 0.1 × 0.19mm = 0.019mm",
+    "symbols": [
+      {
+        "symbol": "Δ_lim",
+        "meaning": "计量器具测量方法的极限误差",
+        "unit": "mm"
+      },
+      {
+        "symbol": "K",
+        "meaning": "精度系数（按表5.1-5，IT11 取 10%）",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "T",
+        "meaning": "加工孔尺寸公差（0.19mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "粗镗孔 φ65 +0.19/0 mm，公差等级 IT11，按表5.1-5 取 K=10%",
+    "book_page": 266,
+    "pdf_page": 274,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p266-2",
+    "name": "半精镗孔 φ67 +0.09/0 mm 测量方法极限误差",
+    "formula_latex": "\\Delta_{\\lim} = KT = 0.2 \\times 0.09\\text{mm} = 0.018\\text{mm}",
+    "formula_plain": "Δ_lim = K*T = 0.2 × 0.09mm = 0.018mm",
+    "symbols": [
+      {
+        "symbol": "Δ_lim",
+        "meaning": "计量器具测量方法的极限误差",
+        "unit": "mm"
+      },
+      {
+        "symbol": "K",
+        "meaning": "精度系数（IT9 取 20%）",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "T",
+        "meaning": "加工孔尺寸公差（0.09mm，原文正文值）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "半精镗孔 φ67 +0.09/0 mm，公差等级约为 IT9，K=20%；等号右侧 0.018mm 跨页至书 p.267 / PDF p.275",
+    "book_page": 266,
+    "pdf_page": 274,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p268-1",
+    "name": "工序 II 总长尺寸 L₁₂ 计算",
+    "formula_latex": "L_{12} = L_{13} + z_{13} = (64 + 0.7)\\text{mm} = 64.7\\text{mm}",
+    "formula_plain": "L_12 = L_13 + z_13 = (64 + 0.7)mm = 64.7mm",
+    "symbols": [
+      {
+        "symbol": "L_12",
+        "meaning": "工序 II 轴向总长工序尺寸",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_13",
+        "meaning": "工序 III 轴向总长工序尺寸（64mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "z_13",
+        "meaning": "工序 III 表面 1 的工序加工余量（0.7mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "端面尺寸无基准转换，仅与加工余量有关（见图7.6-1、表7.6-4）",
+    "book_page": 268,
+    "pdf_page": 276,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p268-2",
+    "name": "工序 I 总长尺寸 L₁₁ 计算",
+    "formula_latex": "L_{11} = L_{12} + z_{32} = (64.7 + 1.7)\\text{mm} = 66.4\\text{mm}",
+    "formula_plain": "L_11 = L_12 + z_32 = (64.7 + 1.7)mm = 66.4mm",
+    "symbols": [
+      {
+        "symbol": "L_11",
+        "meaning": "工序 I 轴向总长工序尺寸",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_12",
+        "meaning": "工序 II 轴向总长工序尺寸（64.7mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "z_32",
+        "meaning": "工序 II 表面 3 的工序加工余量（1.7mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "端面尺寸无基准转换，仅与加工余量有关（见图7.6-1、表7.6-4）",
+    "book_page": 268,
+    "pdf_page": 276,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p268-3",
+    "name": "工序 I 轴向尺寸 L₂₁ 计算",
+    "formula_latex": "L_{21} = L_{23} + z_{13} - z_{23} = (20 + 0.7 - 0.7)\\text{mm} = 20\\text{mm}",
+    "formula_plain": "L_21 = L_23 + z_13 - z_23 = (20 + 0.7 - 0.7)mm = 20mm",
+    "symbols": [
+      {
+        "symbol": "L_21",
+        "meaning": "工序 I 右端面至轮缘右端面工序尺寸",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_23",
+        "meaning": "工序 III 右端面至轮缘右端面工序尺寸（20mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "z_13",
+        "meaning": "工序 III 表面 1 的工序加工余量（0.7mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "z_23",
+        "meaning": "工序 III 表面 2 的工序加工余量（0.7mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "端面尺寸无基准转换，仅与加工余量有关（见图7.6-1、表7.6-4）",
+    "book_page": 268,
+    "pdf_page": 276,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p268-4",
+    "name": "含尺寸 L₃ 的工艺尺寸链基本尺寸方程",
+    "formula_latex": "L_7 = L_{13} - L_{23} - L_3",
+    "formula_plain": "L_7 = L_13 - L_23 - L_3",
+    "symbols": [
+      {
+        "symbol": "L_7",
+        "meaning": "零件图样要求保证的尺寸（封闭环，12 0/-0.43 mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_13",
+        "meaning": "工序 III 总长尺寸（增环，64mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_23",
+        "meaning": "工序 III 轴向尺寸（减环，20mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_3",
+        "meaning": "工序 II 轴向工序尺寸（减环）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "图7.6-2 工艺尺寸链，L₇ 为未注公差尺寸（IT14，公差 0.43mm）",
+    "book_page": 268,
+    "pdf_page": 276,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p268-5",
+    "name": "工序尺寸 L₃ 基本尺寸求解",
+    "formula_latex": "L_3 = L_{13} - L_{23} - L_7 = (64 - 20 - 12)\\text{mm} = 32\\text{mm}",
+    "formula_plain": "L_3 = L_13 - L_23 - L_7 = (64 - 20 - 12)mm = 32mm",
+    "symbols": [
+      {
+        "symbol": "L_3",
+        "meaning": "工序 II 轴向工序尺寸基本尺寸",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_13",
+        "meaning": "工序 III 总长尺寸（64mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_23",
+        "meaning": "工序 III 轴向尺寸（20mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_7",
+        "meaning": "零件图样保证尺寸（12mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "由图7.6-2 工艺尺寸链反求工序尺寸 L₃ 基本尺寸",
+    "book_page": 268,
+    "pdf_page": 276,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p268-6",
+    "name": "含尺寸 L₃ 的工艺尺寸链公差关系式",
+    "formula_latex": "T_7 = T_{13} + T_{23} + T_3",
+    "formula_plain": "T_7 = T_13 + T_23 + T_3",
+    "symbols": [
+      {
+        "symbol": "T_7",
+        "meaning": "封闭环 L₇ 的公差（0.43mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_13",
+        "meaning": "组成环 L₁₃ 的公差",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_23",
+        "meaning": "组成环 L₂₃ 的公差",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_3",
+        "meaning": "组成环 L₃ 的公差",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "极值法工艺尺寸链公差分配（见图7.6-2）",
+    "book_page": 268,
+    "pdf_page": 276,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p269-1",
+    "name": "含尺寸 L₃ 的工艺尺寸链公差校验",
+    "formula_latex": "T_{13} + T_{23} + T_3 = (0.1 + 0.08 + 0.25)\\text{mm} = 0.43\\text{mm} = T_7",
+    "formula_plain": "T_13 + T_23 + T_3 = (0.1 + 0.08 + 0.25)mm = 0.43mm = T_7",
+    "symbols": [
+      {
+        "symbol": "T_13",
+        "meaning": "缩小后按经济精度确定的 L₁₃ 公差（0.1mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_23",
+        "meaning": "按经济精度确定的 L₂₃ 公差（0.08mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_3",
+        "meaning": "按经济精度确定的 L₃ 公差（0.25mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_7",
+        "meaning": "封闭环 L₇ 公差（0.43mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "原定 T₁₃=0.5mm 超过 T₇=0.43mm，按加工方法经济精度重新确定公差后校验",
+    "book_page": 269,
+    "pdf_page": 277,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p269-2",
+    "name": "工序尺寸 L₃ 中间偏差计算",
+    "formula_latex": "\\Delta_3 = \\Delta_{13} - \\Delta_{23} - \\Delta_7 = [(-0.05) - (0.04) - (-0.215)]\\text{mm} = +0.125\\text{mm}",
+    "formula_plain": "Δ_3 = Δ_13 - Δ_23 - Δ_7 = [(-0.05) - (0.04) - (-0.215)]mm = +0.125mm",
+    "symbols": [
+      {
+        "symbol": "Δ_3",
+        "meaning": "调整尺寸 L₃ 的中间偏差",
+        "unit": "mm"
+      },
+      {
+        "symbol": "Δ_13",
+        "meaning": "L₁₃=64 0/-0.1 mm 的中间偏差（-0.05mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "Δ_23",
+        "meaning": "L₂₃=20 +0.08/0 mm 的中间偏差（+0.04mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "Δ_7",
+        "meaning": "L₇=12 0/-0.43 mm 的中间偏差（-0.215mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "留 L₃ 作为调整尺寸，L₁₃ 按外表面入体、L₂₃ 按内表面入体",
+    "book_page": 269,
+    "pdf_page": 277,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p269-3",
+    "name": "工序尺寸 L₃ 上偏差计算",
+    "formula_latex": "\\mathrm{ES}L_3 = \\Delta_3 + \\frac{T_3}{2} = \\left(0.125 + \\frac{0.25}{2}\\right)\\text{mm} = +0.25\\text{mm}",
+    "formula_plain": "ESL_3 = Δ_3 + T_3/2 = (0.125 + 0.25/2)mm = +0.25mm",
+    "symbols": [
+      {
+        "symbol": "ESL_3",
+        "meaning": "工序尺寸 L₃ 的上极限偏差",
+        "unit": "mm"
+      },
+      {
+        "symbol": "Δ_3",
+        "meaning": "L₃ 的中间偏差（+0.125mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_3",
+        "meaning": "L₃ 的公差（0.25mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "由中间偏差和公差求极限偏差，最终得 L₃ = 32 +0.25/0 mm",
+    "book_page": 269,
+    "pdf_page": 277,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p269-4",
+    "name": "工序尺寸 L₃ 下偏差计算",
+    "formula_latex": "\\mathrm{EI}L_3 = \\Delta_3 - \\frac{T_3}{2} = \\left(0.125 - \\frac{0.25}{2}\\right)\\text{mm} = 0\\text{mm}",
+    "formula_plain": "EIL_3 = Δ_3 - T_3/2 = (0.125 - 0.25/2)mm = 0mm",
+    "symbols": [
+      {
+        "symbol": "EIL_3",
+        "meaning": "工序尺寸 L₃ 的下极限偏差",
+        "unit": "mm"
+      },
+      {
+        "symbol": "Δ_3",
+        "meaning": "L₃ 的中间偏差（+0.125mm）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "T_3",
+        "meaning": "L₃ 的公差（0.25mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "由中间偏差和公差求极限偏差，最终得 L₃ = 32 +0.25/0 mm",
+    "book_page": 269,
+    "pdf_page": 277,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p270-1",
+    "name": "粗车外圆 φ118.5 切削深度",
+    "formula_latex": "a_{\\mathrm{p}} = \\frac{121 - 118.5}{2}\\text{mm} = 1.25\\text{mm}",
+    "formula_plain": "a_p = (121 - 118.5) / 2 mm = 1.25mm",
+    "symbols": [
+      {
+        "symbol": "a_p",
+        "meaning": "切削深度（背吃刀量）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "工序 I 粗车外圆 φ118.5 0/-0.54 mm，毛坯外径 φ121 +1.7/-0.8 mm，考虑模锻斜度及公差最大单边余量 2.8mm，一次走刀切完",
+    "book_page": 270,
+    "pdf_page": 278,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p270-2",
+    "name": "粗车外圆 φ118.5 实际进给力校验计算",
+    "formula_latex": "F_{\\mathrm{f}} = 760 \\times 1.17\\text{N} = 889.2\\text{N}",
+    "formula_plain": "F_f = 760 × 1.17N = 889.2N",
+    "symbols": [
+      {
+        "symbol": "F_f",
+        "meaning": "实际进给力（小于 C620-1 允许进给力 F_max=3530N）",
+        "unit": "N"
+      }
+    ],
+    "conditions": "45 钢锻件 R_m=570~670MPa，a_p≤2mm，f≤0.75mm/r，κ_r=45°，v=65m/min（预计），基准 F_f=760N（表1.21*）；原书印修正系数 k_{γ_o F_f}=0.1、k_{λ_s F_f}=1.0、k_{κ_r F_f}=1.17（表1.29-2*），计算式按 1.17 相乘（疑似将 k_{γ_o F_f}=1.0 误印为 0.1）",
+    "book_page": 270,
+    "pdf_page": 278,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p270-3",
+    "name": "粗车外圆 φ118.5 修正后切削速度",
+    "formula_latex": "v = 109 \\times 0.8 \\times 0.65 \\times 0.81 \\times 1.15\\text{m/min} = 52.8\\text{m/min}",
+    "formula_plain": "v = 109 × 0.8 × 0.65 × 0.81 × 1.15m/min = 52.8m/min",
+    "symbols": [
+      {
+        "symbol": "v",
+        "meaning": "修正后切削速度",
+        "unit": "m/min"
+      }
+    ],
+    "conditions": "原书表1.10*（文中写 YT15 硬质合金车刀，与本节开头 YT5 不一致）加工 R_m=600~700MPa 钢料、a_p≤3mm、f≤0.75mm/r 查得 v=109m/min；表1.28* 修正系数 k_sv=0.8、k_tv=0.65、k_rv=0.81、k_Tv=1.15、k_Mv=k_κv=1.0",
+    "book_page": 270,
+    "pdf_page": 278,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p270-4",
+    "name": "粗车外圆 φ118.5 主轴转速计算",
+    "formula_latex": "n = \\frac{1000v}{\\pi d} = \\frac{1000 \\times 52.5}{\\pi \\times 121}\\text{r/min} = 138.9\\text{r/min}",
+    "formula_plain": "n = 1000*v/(π*d) = (1000 × 52.5)/(π × 121) r/min = 138.9r/min",
+    "symbols": [
+      {
+        "symbol": "n",
+        "meaning": "计算主轴转速",
+        "unit": "r/min"
+      },
+      {
+        "symbol": "v",
+        "meaning": "切削速度（上行计算值为 52.8m/min，原书分式分子误印为 52.5）",
+        "unit": "m/min"
+      },
+      {
+        "symbol": "d",
+        "meaning": "工件待加工表面直径（121mm）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "原书分式分子印作 52.5、结果印作 138.9r/min（按 v=52.8 计算得 138.90r/min），已原样保留并记入核对清单",
+    "book_page": 270,
+    "pdf_page": 278,
+    "modules": [
+      "M7"
+    ]
+  },
+  {
+    "formula_id": "HF-p270-5",
+    "name": "粗车外圆 φ118.5 选定主轴转速单位换算",
+    "formula_latex": "n = 120\\text{r/min} = 2.0\\text{r/s}",
+    "formula_plain": "n = 120r/min = 2.0r/s",
+    "symbols": [
+      {
+        "symbol": "n",
+        "meaning": "按 C620-1 机床转速（表4.2-8）选定的主轴转速",
+        "unit": "r/min、r/s"
+      }
+    ],
+    "conditions": "按 C620-1 机床转速表（表4.2-8）选择，对应实际切削速度 v=45.6m/min",
+    "book_page": 270,
+    "pdf_page": 278,
+    "modules": [
+      "M7"
+    ]
+  }
+]

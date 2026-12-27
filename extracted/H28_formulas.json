@@ -1,0 +1,19 @@
+[
+  {
+    "formula_id": "HF-p2-1",
+    "name": "零件的生产纲领",
+    "formula_latex": "N = Qn(1 + \\alpha + \\beta)",
+    "formula_plain": "N = Qn(1 + α + β)",
+    "symbols": [
+      {"symbol": "N", "meaning": "零件的生产纲领", "unit": "件/年"},
+      {"symbol": "Q", "meaning": "机器产品的年产量", "unit": "台/年"},
+      {"symbol": "n", "meaning": "每台产品中该零件的数量", "unit": "件/台"},
+      {"symbol": "α", "meaning": "备品百分率", "unit": "原文未注单位"},
+      {"symbol": "β", "meaning": "废品百分率", "unit": "原文未注单位"}
+    ],
+    "conditions": "原文未注明",
+    "book_page": 2,
+    "pdf_page": 10,
+    "modules": ["M1"]
+  }
+]

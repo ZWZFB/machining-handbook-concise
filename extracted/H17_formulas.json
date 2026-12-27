@@ -1,0 +1,1096 @@
+[
+  {
+    "formula_id": "HF-p230-1",
+    "name": "成批生产单件时间定额",
+    "formula_latex": "T_{\\mathrm{d}} = (T_{\\mathrm{j}} + T_{\\mathrm{f}})(1 + K\\%) + T_{\\mathrm{z}}/N",
+    "formula_plain": "T_d = (T_j + T_f)(1 + K%) + T_z/N",
+    "symbols": [
+      {
+        "symbol": "T_d",
+        "meaning": "单件时间定额（min）",
+        "unit": "min"
+      },
+      {
+        "symbol": "T_j",
+        "meaning": "基本时间（又称机动时间）",
+        "unit": "min"
+      },
+      {
+        "symbol": "T_f",
+        "meaning": "辅助时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "K%",
+        "meaning": "布置工作地时间 T_fw 与休息与生理需要时间 T_x 之和占作业时间（T_j + T_f）的百分比",
+        "unit": "%"
+      },
+      {
+        "symbol": "T_z",
+        "meaning": "准备与终结时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "N",
+        "meaning": "工件批量",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "成批生产时；大量生产时准备终结时间分摊项 T_z/N 可忽略不计",
+    "book_page": 230,
+    "pdf_page": 238,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p231-1",
+    "name": "车外圆和镗孔机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i = \\frac{l + l_1 + l_2 + l_3}{fn}i",
+    "formula_plain": "T_j = (L/(f*n))*i = ((l+l_1+l_2+l_3)/(f*n))*i",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具或工作台行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l",
+        "meaning": "切削加工长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度（加工到台阶时 l_2=0）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_3",
+        "meaning": "单件小批生产时的试切附加长度（见表6.2-2）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "工件每转刀具进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "机床主轴转速",
+        "unit": "r/min"
+      },
+      {
+        "symbol": "i",
+        "meaning": "进给次数",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-1 行①：车外圆和镗孔；加工到台阶时 l_2=0；l_3 见表6.2-2",
+    "book_page": 231,
+    "pdf_page": 239,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p231-2",
+    "name": "车外圆和镗孔刀具切入长度",
+    "formula_latex": "l_1 = \\frac{a_{\\mathrm{p}}}{\\tan \\kappa_{\\mathrm{r}}} + (2 \\sim 3)",
+    "formula_plain": "l_1 = a_p/tan(κ_r) + (2~3)",
+    "symbols": [
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "a_p",
+        "meaning": "切削深度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "κ_r",
+        "meaning": "主偏角",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-1 行①：车外圆和镗孔；主偏角 κ_r=90° 时 l_1=2~3",
+    "book_page": 231,
+    "pdf_page": 239,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p231-3",
+    "name": "车外圆和镗孔刀具切出长度",
+    "formula_latex": "l_2 = 3 \\sim 5",
+    "formula_plain": "l_2 = 3~5",
+    "symbols": [
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-1 行①：车外圆和镗孔；当加工到台阶时 l_2=0",
+    "book_page": 231,
+    "pdf_page": 239,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p231-4",
+    "name": "车端面、切断或车圆环端面、切槽机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i",
+    "formula_plain": "T_j = (L/(f*n))*i",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具或工作台行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "工件每转刀具进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "机床主轴转速",
+        "unit": "r/min"
+      },
+      {
+        "symbol": "i",
+        "meaning": "进给次数",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-1 行②：车端面、切断或车圆环端面、切槽",
+    "book_page": 231,
+    "pdf_page": 239,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p231-5",
+    "name": "车端面、切断或车圆环端面、切槽行程长度",
+    "formula_latex": "L = \\frac{d - d_1}{2} + l_1 + l_2 + l_3",
+    "formula_plain": "L = (d-d_1)/2 + l_1 + l_2 + l_3",
+    "symbols": [
+      {
+        "symbol": "L",
+        "meaning": "刀具或工作台行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "d",
+        "meaning": "工件或刀具直径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "d_1",
+        "meaning": "车圆环的内径或车槽后的底径（车实体端面和切断时 d_1=0）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度（同表6.2-1 行①）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度（同表6.2-1 行①）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_3",
+        "meaning": "单件小批生产时的试切附加长度（同表6.2-1 行①，见表6.2-2）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-1 行②：车槽时 l_2=l_3=0，切断时 l_3=0；车实体端面和切断时 d_1=0",
+    "book_page": 231,
+    "pdf_page": 239,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-1",
+    "name": "成形车削机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}",
+    "formula_plain": "T_j = L/(f*n)",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "工件每转刀具进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "机床主轴转速",
+        "unit": "r/min"
+      }
+    ],
+    "conditions": "表6.2-1（续）行③：成形车削",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-2",
+    "name": "成形车削行程长度",
+    "formula_latex": "L = \\frac{d - d_1}{2} + l_1",
+    "formula_plain": "L = (d-d_1)/2 + l_1",
+    "symbols": [
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "d",
+        "meaning": "工件直径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "d_1",
+        "meaning": "车削后的最小直径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度（同表6.2-1 行①）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-1（续）行③：成形车削",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-3",
+    "name": "多刀车削（每个台阶一把刀）机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}",
+    "formula_plain": "T_j = L/(f*n)",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "工件每转刀具进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "机床主轴转速",
+        "unit": "r/min"
+      }
+    ],
+    "conditions": "表6.2-1（续）行④：多刀车削，每个台阶一把刀",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-4",
+    "name": "多刀车削（每个台阶一把刀）行程长度",
+    "formula_latex": "L = l_{\\max} + l_1 + l_2",
+    "formula_plain": "L = l_max + l_1 + l_2",
+    "symbols": [
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_max",
+        "meaning": "最长台阶的切削加工长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-1（续）行④：多刀车削，每个台阶一把刀",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-5",
+    "name": "多刀车削（每个台阶一把刀）切入长度",
+    "formula_latex": "l_1 = a_{\\mathrm{p}}\\left(\\frac{1}{\\tan \\kappa_{\\mathrm{r}}} + \\frac{1}{\\tan \\theta}\\right) + (3 \\sim 5)",
+    "formula_plain": "l_1 = a_p*(1/tan(κ_r) + 1/tan(θ)) + (3~5)",
+    "symbols": [
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "a_p",
+        "meaning": "切削深度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "κ_r",
+        "meaning": "主偏角",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "θ",
+        "meaning": "斜向切入角（图示 θ < κ'_r）",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-1（续）行④：多刀车削（图中标示 θ < κ'_r）",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-6",
+    "name": "多刀车削（每个台阶一把刀）切出长度",
+    "formula_latex": "l_2 = 1 \\sim 3",
+    "formula_plain": "l_2 = 1~3",
+    "symbols": [
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-1（续）行④：多刀车削",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-7",
+    "name": "多刀车削（最长台阶用 m 把刀）机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}",
+    "formula_plain": "T_j = L/(f*n)",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "工件每转刀具进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "机床主轴转速",
+        "unit": "r/min"
+      }
+    ],
+    "conditions": "表6.2-1（续）行④：多刀车削，最长台阶用 m 把刀",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-8",
+    "name": "多刀车削（最长台阶用 m 把刀）行程长度",
+    "formula_latex": "L = l + l_1 + l_2 = \\frac{l_{\\max}}{m} + l_1 + l_2",
+    "formula_plain": "L = l + l_1 + l_2 = l_max/m + l_1 + l_2",
+    "symbols": [
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l",
+        "meaning": "单刀切削加工长度（l_max/m）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_max",
+        "meaning": "最长台阶的切削加工长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "m",
+        "meaning": "加工最长台阶的刀具数目",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度（同上，即 HF-p232-5）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度（同上，即 HF-p232-6）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-1（续）行④：当 l_max/m 大于其余各台阶的加工长度时",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p232-9",
+    "name": "刨削和插削每分钟的双行程次数",
+    "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{L(1 + k)}",
+    "formula_plain": "n_d = 1000*v / (L*(1+k))",
+    "symbols": [
+      {
+        "symbol": "n_d",
+        "meaning": "每分钟的双行程次数",
+        "unit": "双行程/min"
+      },
+      {
+        "symbol": "v",
+        "meaning": "切削速度（6.2.2处未单列单位，表6.2-3行2备注3注为机床平均速度 m/min）",
+        "unit": "m/min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具或工作台行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "k",
+        "meaning": "考虑刨削或插削空回行程快于工作行程的系数（龙门刨床 0.4~0.75；牛头刨床 0.7~0.9；插床 0.65~0.93）",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "6.2.2 刨削和插削加工；龙门刨床 k=0.4~0.75，牛头刨床 k=0.7~0.9，插床 k=0.65~0.93",
+    "book_page": 232,
+    "pdf_page": 240,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p233-1",
+    "name": "刨平面或插平面机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{B + l_1 + l_2 + l_3}{f_{\\mathrm{d}} n_{\\mathrm{d}}}i",
+    "formula_plain": "T_j = ((B+l_1+l_2+l_3)/(f_d*n_d))*i",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "B",
+        "meaning": "刨削或插削的宽度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度（计算和确定同车削）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度（计算和确定同车削）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_3",
+        "meaning": "试切附加长度（计算和确定同车削，见表6.2-2）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f_d",
+        "meaning": "每双行程刀具进给量",
+        "unit": "mm/双行程"
+      },
+      {
+        "symbol": "n_d",
+        "meaning": "每分钟的双行程次数",
+        "unit": "双行程/min"
+      },
+      {
+        "symbol": "i",
+        "meaning": "进给次数",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-3：刨平面或插平面；l_1、l_2、l_3 同车削；l_4、l_5 见表6.2-4",
+    "book_page": 233,
+    "pdf_page": 241,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p233-2",
+    "name": "刨削和插削每分钟双行程次数（表6.2-3）",
+    "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{L(1 + k)}",
+    "formula_plain": "n_d = 1000*v / (L*(1+k))",
+    "symbols": [
+      {
+        "symbol": "n_d",
+        "meaning": "每分钟的双行程次数",
+        "unit": "双行程/min"
+      },
+      {
+        "symbol": "v",
+        "meaning": "机床平均速度（见表6.2-3 刨槽或插槽备注 3）",
+        "unit": "m/min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具或工作台行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "k",
+        "meaning": "考虑空回行程快于工作行程的系数（同 6.2.2）",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-3：刨平面或插平面、刨槽或插槽",
+    "book_page": 233,
+    "pdf_page": 241,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p233-3",
+    "name": "刨削和插削行程长度",
+    "formula_latex": "L = l + l_4 + l_5",
+    "formula_plain": "L = l + l_4 + l_5",
+    "symbols": [
+      {
+        "symbol": "L",
+        "meaning": "刀具或工作台行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l",
+        "meaning": "切削加工长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_4",
+        "meaning": "工作行程开始时刀具对工件的超出长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_5",
+        "meaning": "工作行程结束时刀具对工件的超出长度",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-3：刨平面或插平面、刨槽或插槽；l_4+l_5 值见表6.2-4",
+    "book_page": 233,
+    "pdf_page": 241,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p233-4",
+    "name": "刨槽或插槽机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{H}{f_{\\mathrm{d}} n_{\\mathrm{d}}}",
+    "formula_plain": "T_j = H / (f_d*n_d)",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "H",
+        "meaning": "切刀行程量（手动进给时 H=h，机动进给时 H=h+1）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "h",
+        "meaning": "被加工槽的深度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f_d",
+        "meaning": "每双行程刀具进给量",
+        "unit": "mm/双行程"
+      },
+      {
+        "symbol": "n_d",
+        "meaning": "每分钟的双行程次数",
+        "unit": "双行程/min"
+      }
+    ],
+    "conditions": "表6.2-3：刨槽或插槽；手动进给时 H=h，机动进给时 H=h+1；l_4、l_5 值见表6.2-4",
+    "book_page": 233,
+    "pdf_page": 241,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p233-5",
+    "name": "钻孔和钻中心孔机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn} = \\frac{l + l_1 + l_2}{fn}",
+    "formula_plain": "T_j = L/(f*n) = (l+l_1+l_2)/(f*n)",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l",
+        "meaning": "切削加工长度（孔深）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度（钻中心孔和钻盲孔时 l_2=0）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "每转进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "主轴转速",
+        "unit": "r/min"
+      }
+    ],
+    "conditions": "表6.2-5 行1：钻孔和钻中心孔；钻中心孔和钻盲孔时 l_2=0",
+    "book_page": 233,
+    "pdf_page": 241,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p233-6",
+    "name": "钻孔和钻中心孔刀具切入长度",
+    "formula_latex": "l_1 = \\frac{D}{2}\\cot \\kappa_{\\mathrm{r}} + (1 \\sim 2)",
+    "formula_plain": "l_1 = (D/2)*cot(κ_r) + (1~2)",
+    "symbols": [
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "D",
+        "meaning": "孔径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "κ_r",
+        "meaning": "主偏角",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-5 行1：钻孔和钻中心孔",
+    "book_page": 233,
+    "pdf_page": 241,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p233-7",
+    "name": "钻孔和钻中心孔刀具切出长度",
+    "formula_latex": "l_2 = 1 \\sim 4",
+    "formula_plain": "l_2 = 1~4",
+    "symbols": [
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-5 行1：钻通孔；钻中心孔和钻盲孔时 l_2=0",
+    "book_page": 233,
+    "pdf_page": 241,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-1",
+    "name": "扩钻、扩孔和铰圆柱孔机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn} = \\frac{l + l_1 + l_2}{fn}",
+    "formula_plain": "T_j = L/(f*n) = (l+l_1+l_2)/(f*n)",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l",
+        "meaning": "加工长度（孔深）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "刀具切出长度（扩钻盲孔、扩盲孔和铰盲孔时 l_2=0；扩钻、扩孔时 l_2=2~4；铰圆柱孔时见表6.2-6）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "每转进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "主轴转速",
+        "unit": "r/min"
+      }
+    ],
+    "conditions": "表6.2-5（续）行2：扩钻、扩孔和铰圆柱孔；盲孔 l_2=0；扩钻/扩孔通孔 l_2=2~4；铰圆柱孔 l_2 见表6.2-6",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-2",
+    "name": "扩钻、扩孔和铰圆柱孔刀具切入长度",
+    "formula_latex": "l_1 = \\frac{D - d_1}{2}\\cot \\kappa_{\\mathrm{r}} + (1 \\sim 2)",
+    "formula_plain": "l_1 = ((D-d_1)/2)*cot(κ_r) + (1~2)",
+    "symbols": [
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "D",
+        "meaning": "扩、铰后的孔径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "d_1",
+        "meaning": "扩、铰前的孔径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "κ_r",
+        "meaning": "主偏角",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-5（续）行2：扩钻、扩孔和铰圆柱孔",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-3",
+    "name": "锪倒角、锪埋头孔和锪凸台机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn} = \\frac{l + l_1}{fn}",
+    "formula_plain": "T_j = L/(f*n) = (l+l_1)/(f*n)",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l",
+        "meaning": "加工深度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "每转进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "主轴转速",
+        "unit": "r/min"
+      }
+    ],
+    "conditions": "表6.2-5（续）行3：锪倒角、锪埋头孔和锪凸台",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-4",
+    "name": "锪倒角、锪埋头孔和锪凸台刀具切入长度",
+    "formula_latex": "l_1 = 1 \\sim 2",
+    "formula_plain": "l_1 = 1~2",
+    "symbols": [
+      {
+        "symbol": "l_1",
+        "meaning": "刀具切入长度",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-5（续）行3：锪倒角、锪埋头孔和锪凸台",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-5",
+    "name": "扩和铰圆锥孔机动时间",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i = \\frac{L_{\\mathrm{p}} + l_2}{fn}i",
+    "formula_plain": "T_j = (L/(f*n))*i = ((L_p+l_2)/(f*n))*i",
+    "symbols": [
+      {
+        "symbol": "T_j",
+        "meaning": "机动时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "L",
+        "meaning": "刀具行程长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "L_p",
+        "meaning": "行程计算长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "原书主公式写作 l_2（但下方辅助式误印作 l_1=1~2，需人工核对）",
+        "unit": "mm"
+      },
+      {
+        "symbol": "f",
+        "meaning": "每转进给量",
+        "unit": "mm/r"
+      },
+      {
+        "symbol": "n",
+        "meaning": "主轴转速",
+        "unit": "r/min"
+      },
+      {
+        "symbol": "i",
+        "meaning": "进给次数",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-5（续）行4：扩和铰圆锥孔",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-6",
+    "name": "扩和铰圆锥孔切入/超出长度（原文印作 l1）",
+    "formula_latex": "l_1 = 1 \\sim 2",
+    "formula_plain": "l_1 = 1~2",
+    "symbols": [
+      {
+        "symbol": "l_1",
+        "meaning": "原文印作 l_1（疑与 HF-p234-5 中的 l_2 印刷不一致，保留原样）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-5（续）行4：扩和铰圆锥孔（原书如此印刷）",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-7",
+    "name": "扩和铰圆锥孔行程计算长度",
+    "formula_latex": "L_{\\mathrm{p}} = \\frac{D - d}{2\\tan \\kappa_{\\mathrm{r}}}",
+    "formula_plain": "L_p = (D-d)/(2*tan(κ_r))",
+    "symbols": [
+      {
+        "symbol": "L_p",
+        "meaning": "行程计算长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "D",
+        "meaning": "圆锥孔大端直径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "d",
+        "meaning": "圆锥孔小端/预制孔直径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "κ_r",
+        "meaning": "主偏角（κ_r = α/2）",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-5（续）行4：扩和铰圆锥孔",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-8",
+    "name": "扩和铰圆锥孔主偏角",
+    "formula_latex": "\\kappa_{\\mathrm{r}} = \\frac{\\alpha}{2}",
+    "formula_plain": "κ_r = α/2",
+    "symbols": [
+      {
+        "symbol": "κ_r",
+        "meaning": "主偏角",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "α",
+        "meaning": "圆锥角",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "表6.2-5（续）行4：扩和铰圆锥孔",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  },
+  {
+    "formula_id": "HF-p234-9",
+    "name": "铰圆柱孔背吃刀量（表6.2-6表头定义）",
+    "formula_latex": "a_{\\mathrm{p}} = \\frac{D - d}{2}",
+    "formula_plain": "a_p = (D-d)/2",
+    "symbols": [
+      {
+        "symbol": "a_p",
+        "meaning": "切削深度/单边铰削余量",
+        "unit": "mm"
+      },
+      {
+        "symbol": "D",
+        "meaning": "铰后孔径",
+        "unit": "mm"
+      },
+      {
+        "symbol": "d",
+        "meaning": "铰前孔径（注意表6.2-5行2记作 d_1）",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表6.2-6：铰圆柱孔的超出长度 l_2 查表参数",
+    "book_page": 234,
+    "pdf_page": 242,
+    "modules": [
+      "M6"
+    ]
+  }
+]

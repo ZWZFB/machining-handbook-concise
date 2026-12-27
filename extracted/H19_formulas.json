@@ -1,0 +1,460 @@
+[
+  {
+    "formula_id": "HF-p241-1",
+    "name": "用模数盘铣刀铣圆柱齿轮机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{\\left(\\frac{B}{\\cos\\beta} + l_1 + l_2\\right) z_i}{f_{\\mathrm{M}}}",
+    "formula_plain": "T_j = ((B/cosβ + l_1 + l_2) * z_i) / f_M",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "B", "meaning": "齿轮宽度（同时加工多个齿轮时为所有齿轮宽度之和，算出的 T_j 应被齿轮数除）", "unit": "mm"},
+      {"symbol": "β", "meaning": "螺旋角（β=0 为铣直齿齿轮）", "unit": "°"},
+      {"symbol": "l_1", "meaning": "切入长度（见 HF-p241-2）", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度（见 HF-p241-2）", "unit": "mm"},
+      {"symbol": "z_i", "meaning": "原书印作 z_i（疑似齿数 z 与切削次数 i 之积 zi 误排）", "unit": "原文未注单位"},
+      {"symbol": "f_M", "meaning": "每分钟进给量", "unit": "mm/min"}
+    ],
+    "conditions": "β=0 为铣直齿齿轮；同时加工多个齿轮时 B 为所有齿轮宽度之和，算出的 T_j 应被齿轮数除；h≤13 时一次切削；h≥14~26 时分两次切削（第一次切深 13mm，第二次切至全深，分两次算 l_1 取平均值代入）；h≥27~36 时分三次切削（l_1 与 T_j 计算同上）。注：分子原书印作 z_i，需人工核对是否应为 zi。",
+    "book_page": 241,
+    "pdf_page": 249,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p241-2",
+    "name": "用模数盘铣刀铣圆柱齿轮切入/切出长度（表6.2-13）",
+    "formula_latex": "l_1 = \\sqrt{h(D - h)} + (2 \\sim 3), \\quad l_2 = 2 \\sim 4",
+    "formula_plain": "l_1 = sqrt(h*(D - h)) + (2~3); l_2 = 2~4",
+    "symbols": [
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "h", "meaning": "全齿高（分多次切削时为各次切深）", "unit": "mm"},
+      {"symbol": "D", "meaning": "刀具直径", "unit": "mm"}
+    ],
+    "conditions": "适用于用模数盘铣刀铣圆柱齿轮；h≥14~26 分两次、h≥27~36 分三次切削时，分次计算 l_1 取平均值代入 T_j。",
+    "book_page": 241,
+    "pdf_page": 249,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p241-3",
+    "name": "用模数盘铣刀铣蜗轮机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{(h + l_1)z}{f_{\\mathrm{M}}}, \\quad h = 2.2m, \\quad l_1 = 0.55m",
+    "formula_plain": "T_j = ((h + l_1) * z) / f_M; h = 2.2*m; l_1 = 0.55*m",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "h", "meaning": "全齿高", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "z", "meaning": "齿轮（蜗轮）的齿数", "unit": "无量纲"},
+      {"symbol": "m", "meaning": "齿轮模数", "unit": "mm"},
+      {"symbol": "f_M", "meaning": "每分钟进给量", "unit": "mm/min"}
+    ],
+    "conditions": "原文未注明附加条件（适用于用模数盘铣刀铣蜗轮）。",
+    "book_page": 241,
+    "pdf_page": 249,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p241-4",
+    "name": "用滚刀滚圆柱齿轮机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{\\left(\\frac{B}{\\cos\\beta} + l_1 + l_2\\right) z}{q n f_{\\mathrm{a}}}",
+    "formula_plain": "T_j = ((B/cosβ + l_1 + l_2) * z) / (q * n * f_a)",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "B", "meaning": "齿轮宽度（意义同模数盘铣刀铣圆柱齿轮）", "unit": "mm"},
+      {"symbol": "β", "meaning": "螺旋角（意义同上）", "unit": "°"},
+      {"symbol": "l_1", "meaning": "切入长度（见 HF-p241-5）", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度（见 HF-p241-5）", "unit": "mm"},
+      {"symbol": "z", "meaning": "齿轮的齿数", "unit": "无量纲"},
+      {"symbol": "q", "meaning": "滚刀头数", "unit": "无量纲"},
+      {"symbol": "n", "meaning": "滚刀每分钟转数", "unit": "r/min"},
+      {"symbol": "f_a", "meaning": "工件每转轴向进给量（注：原图误标作 f_q）", "unit": "mm/r"}
+    ],
+    "conditions": "β、B 意义同上；h≤13 时可一次切削；h>13~36 时分两次切削，第一次 h=1.4m，第二次 h=0.85m，分别计算 l_1，将其平均值代入 T_j 公式。注：原书 l_1+l_2 加号上方有一印刷墨点，非数学符号。",
+    "book_page": 241,
+    "pdf_page": 249,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p241-5",
+    "name": "用滚刀滚圆柱齿轮切入/切出长度（表6.2-13）",
+    "formula_latex": "l_1 = \\sqrt{h(D - h)} + (2 \\sim 3), \\quad l_2 = 2 \\sim 5",
+    "formula_plain": "l_1 = sqrt(h*(D - h)) + (2~3); l_2 = 2~5",
+    "symbols": [
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "h", "meaning": "全齿高（分两次切削时第一次取 1.4m，第二次取 0.85m）", "unit": "mm"},
+      {"symbol": "D", "meaning": "刀具直径", "unit": "mm"}
+    ],
+    "conditions": "适用于用滚刀滚圆柱齿轮；h>13~36 时分两次计算 l_1 取平均值代入 T_j 公式。",
+    "book_page": 241,
+    "pdf_page": 249,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p242-1",
+    "name": "用滚刀径向进给法滚蜗轮机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{(h + l_1 + l_2) z}{q n f_{\\mathrm{r}}} = \\frac{3mz}{q n f_{\\mathrm{r}}}, \\quad h = 2.2m, \\quad l_1 = 0.55m, \\quad l_2 = 0.25m",
+    "formula_plain": "T_j = ((h + l_1 + l_2) * z) / (q * n * f_r) = (3 * m * z) / (q * n * f_r); h = 2.2*m; l_1 = 0.55*m; l_2 = 0.25*m",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "h", "meaning": "全齿高", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度", "unit": "mm"},
+      {"symbol": "m", "meaning": "齿轮模数", "unit": "mm"},
+      {"symbol": "z", "meaning": "蜗轮齿数", "unit": "无量纲"},
+      {"symbol": "q", "meaning": "滚刀头数", "unit": "无量纲"},
+      {"symbol": "n", "meaning": "滚刀每分钟转数", "unit": "r/min"},
+      {"symbol": "f_r", "meaning": "工件每转的径向进给量", "unit": "mm/r"}
+    ],
+    "conditions": "适用于用滚刀径向进给法滚蜗轮。",
+    "book_page": 242,
+    "pdf_page": 250,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p242-2",
+    "name": "用滚刀切线进给法滚蜗轮机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{Lz}{qnf_\\tau}, \\quad L = 2.94m\\sqrt{z}",
+    "formula_plain": "T_j = (L * z) / (q * n * f_τ); L = 2.94 * m * sqrt(z)",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "L", "meaning": "滚刀在切线方向的行程量", "unit": "mm"},
+      {"symbol": "m", "meaning": "齿轮模数", "unit": "mm"},
+      {"symbol": "z", "meaning": "蜗轮齿数", "unit": "无量纲"},
+      {"symbol": "q", "meaning": "滚刀头数", "unit": "无量纲"},
+      {"symbol": "n", "meaning": "滚刀每分钟转数", "unit": "r/min"},
+      {"symbol": "f_τ", "meaning": "工件每转的滚刀切线进给量（注：原图误标作 f_r）", "unit": "mm/r"}
+    ],
+    "conditions": "适用于用滚刀切线进给法滚蜗轮。",
+    "book_page": 242,
+    "pdf_page": 250,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p242-3",
+    "name": "用圆盘插齿刀插圆柱齿轮机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{h}{f_{\\mathrm{r}} n_{\\mathrm{d}}} + \\frac{\\pi d i}{f_\\tau n_{\\mathrm{d}}}",
+    "formula_plain": "T_j = h / (f_r * n_d) + (π * d * i) / (f_τ * n_d)",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "h", "meaning": "全齿高", "unit": "mm"},
+      {"symbol": "f_r", "meaning": "插齿刀每双行程的径向进给量", "unit": "mm/双行程"},
+      {"symbol": "f_τ", "meaning": "每双行程的圆周进给量", "unit": "mm/双行程"},
+      {"symbol": "n_d", "meaning": "插齿刀的每分钟双行程数", "unit": "双行程/min"},
+      {"symbol": "d", "meaning": "工件分度圆直径", "unit": "mm"},
+      {"symbol": "i", "meaning": "原文未在本表注释中定义（常规含义为走刀/切削次数）", "unit": "原文未注单位"}
+    ],
+    "conditions": "适用于用圆盘插齿刀插圆柱齿轮；n_d 与 L 见 HF-p242-4。",
+    "book_page": 242,
+    "pdf_page": 250,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p242-4",
+    "name": "用圆盘插齿刀插圆柱齿轮双行程数与行程（表6.2-13）",
+    "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{2L}, \\quad L = B + l_4 + l_5",
+    "formula_plain": "n_d = 1000*v / (2*L); L = B + l_4 + l_5",
+    "symbols": [
+      {"symbol": "n_d", "meaning": "插齿刀的每分钟双行程数", "unit": "双行程/min"},
+      {"symbol": "v", "meaning": "插削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）", "unit": "原文未注单位"},
+      {"symbol": "L", "meaning": "插齿刀的行程", "unit": "mm"},
+      {"symbol": "B", "meaning": "齿轮宽度", "unit": "mm"},
+      {"symbol": "l_4 + l_5", "meaning": "切入与切出超出长度之和，模数大时取大值", "unit": "mm"}
+    ],
+    "conditions": "插直齿时 l_4 + l_5 = 5~6；插斜齿时 β=15° 取 l_4 + l_5 = 5~10，β=30° 取 l_4 + l_5 = 6~12；模数大时取大值。",
+    "book_page": 242,
+    "pdf_page": 250,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p242-5",
+    "name": "在刨齿机上刨锥齿轮机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = t_0 z i = \\frac{n_z z i}{n_{\\mathrm{d}}}",
+    "formula_plain": "T_j = t_0 * z * i = (n_z * z * i) / n_d",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "t_0", "meaning": "每齿的刨削时间", "unit": "min"},
+      {"symbol": "n_z", "meaning": "加工一个齿的双行程数", "unit": "双行程"},
+      {"symbol": "z", "meaning": "齿轮的齿数", "unit": "无量纲"},
+      {"symbol": "i", "meaning": "原文未在本表注释中定义（常规含义为切削/走刀次数）", "unit": "原文未注单位"},
+      {"symbol": "n_d", "meaning": "刨刀每分钟的双行程数", "unit": "双行程/min"}
+    ],
+    "conditions": "适用于在刨齿机上刨锥齿轮；n_d 与 L 见 HF-p242-6。",
+    "book_page": 242,
+    "pdf_page": 250,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p242-6",
+    "name": "在刨齿机上刨锥齿轮双行程数与行程长度（表6.2-13）",
+    "formula_latex": "n_{\\mathrm{d}} = \\frac{1000v}{2L}, \\quad L = B + l_4 + l_5",
+    "formula_plain": "n_d = 1000*v / (2*L); L = B + l_4 + l_5",
+    "symbols": [
+      {"symbol": "n_d", "meaning": "刨刀每分钟的双行程数", "unit": "双行程/min"},
+      {"symbol": "v", "meaning": "刨削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）", "unit": "原文未注单位"},
+      {"symbol": "L", "meaning": "刨刀的行程长度", "unit": "mm"},
+      {"symbol": "B", "meaning": "齿长", "unit": "mm"},
+      {"symbol": "l_4 + l_5", "meaning": "双面超出长度", "unit": "mm"}
+    ],
+    "conditions": "l_4 + l_5 取值见表6.2-13_附表：m≤5 为 10；m>5~10 为 15；m>10~15 为 20；m>15~25 为 25。",
+    "book_page": 242,
+    "pdf_page": 250,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p243-1",
+    "name": "用盘形剃齿刀剃齿机动时间（表6.2-13）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{(B + l_1 + l_2) z}{f_{\\mathrm{a}} n_{\\mathrm{c}} z_{\\mathrm{c}}} \\frac{z_{\\mathrm{b}}}{f_{\\mathrm{r}}}, \\quad l_1 + l_2 = 10",
+    "formula_plain": "T_j = ((B + l_1 + l_2) * z) / (f_a * n_c * z_c) * (z_b / f_r); l_1 + l_2 = 10",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "B", "meaning": "齿轮宽度", "unit": "mm"},
+      {"symbol": "l_1 + l_2", "meaning": "切入与切出长度之和（取 10）", "unit": "mm"},
+      {"symbol": "z", "meaning": "工件齿轮齿数", "unit": "无量纲"},
+      {"symbol": "f_a", "meaning": "工件每转工作台的纵向进给量", "unit": "mm/r"},
+      {"symbol": "n_c", "meaning": "剃齿刀每分钟转数（原书备注 n_c 后多一英文句点）", "unit": "r/min"},
+      {"symbol": "z_c", "meaning": "剃齿刀的齿数", "unit": "无量纲"},
+      {"symbol": "z_b", "meaning": "单面剃齿余量", "unit": "mm"},
+      {"symbol": "f_r", "meaning": "径向进给量（原书照录单位）", "unit": "mm/双行程"}
+    ],
+    "conditions": "适用于用盘形剃齿刀剃齿，l_1 + l_2 = 10。",
+    "book_page": 243,
+    "pdf_page": 251,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p243-2",
+    "name": "在车床上车螺纹机动时间（表6.2-14）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}iq = \\frac{l + l_1 + l_2}{fn}iq",
+    "formula_plain": "T_j = (L / (f * n)) * i * q = ((l + l_1 + l_2) / (f * n)) * i * q",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "L", "meaning": "总行程长度（L = l + l_1 + l_2）", "unit": "mm"},
+      {"symbol": "l", "meaning": "螺纹长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度（通切螺纹 (2~3)P，不通切螺纹 (1~2)P）", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度（2~5）", "unit": "mm"},
+      {"symbol": "P", "meaning": "工件螺纹螺距", "unit": "mm"},
+      {"symbol": "f", "meaning": "工件每转进给量，等于螺距 P", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "加工时工件每分钟转速", "unit": "r/min"},
+      {"symbol": "i", "meaning": "使用工具的次数", "unit": "无量纲"},
+      {"symbol": "q", "meaning": "螺纹的线数", "unit": "无量纲"}
+    ],
+    "conditions": "通切螺纹 l_1 = (2~3)P；不通切螺纹 l_1 = (1~2)P；l_2 = 2~5。",
+    "book_page": 243,
+    "pdf_page": 251,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p243-3",
+    "name": "用板牙攻螺纹机动时间（表6.2-14）",
+    "formula_latex": "T_{\\mathrm{j}} = \\left(\\frac{l + l_1 + l_2}{fn} + \\frac{l + l_1 + l_2}{fn_0}\\right)i",
+    "formula_plain": "T_j = ((l + l_1 + l_2) / (f * n) + (l + l_1 + l_2) / (f * n_0)) * i",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "l", "meaning": "螺纹长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度，(1~3)P", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度，(0.5~2)P", "unit": "mm"},
+      {"symbol": "P", "meaning": "工件螺纹螺距", "unit": "mm"},
+      {"symbol": "f", "meaning": "工件每转进给量，等于螺距 P", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "加工时工件每分钟转速", "unit": "r/min"},
+      {"symbol": "n_0", "meaning": "工件回程的每分钟转数", "unit": "r/min"},
+      {"symbol": "i", "meaning": "使用工具的次数", "unit": "无量纲"}
+    ],
+    "conditions": "l_1 = (1~3)P；l_2 = (0.5~2)P。",
+    "book_page": 243,
+    "pdf_page": 251,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p244-1",
+    "name": "用丝锥攻螺纹机动时间（表6.2-14）",
+    "formula_latex": "T_{\\mathrm{j}} = \\left(\\frac{l + l_1 + l_2}{fn} + \\frac{l + l_1 + l_2}{fn_0}\\right)i",
+    "formula_plain": "T_j = ((l + l_1 + l_2) / (f * n) + (l + l_1 + l_2) / (f * n_0)) * i",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "l", "meaning": "螺纹长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度，(1~3)P", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度，(2~3)P（攻盲孔时 l_2 = 0）", "unit": "mm"},
+      {"symbol": "P", "meaning": "工件螺纹螺距", "unit": "mm"},
+      {"symbol": "f", "meaning": "每转进给量，等于螺距 P", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "工件或丝锥的每分钟转速", "unit": "r/min"},
+      {"symbol": "n_0", "meaning": "丝锥或工件回程的每分钟转数", "unit": "r/min"},
+      {"symbol": "i", "meaning": "使用丝锥的数量", "unit": "无量纲"}
+    ],
+    "conditions": "l_1 = (1~3)P；l_2 = (2~3)P；攻盲孔时 l_2 = 0。",
+    "book_page": 244,
+    "pdf_page": 252,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p244-2",
+    "name": "用自动张开的绞板切削螺纹机动时间（表6.2-14）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{fn}",
+    "formula_plain": "T_j = (l + l_1 + l_2) / (f * n)",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "l", "meaning": "螺纹长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度，(1~3)P", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度，(0.5~2)P", "unit": "mm"},
+      {"symbol": "P", "meaning": "工件螺纹螺距", "unit": "mm"},
+      {"symbol": "f", "meaning": "工件每转进给量，等于螺距 P", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "加工时工件每分钟转速", "unit": "r/min"}
+    ],
+    "conditions": "l_1 = (1~3)P；l_2 = (0.5~2)P。",
+    "book_page": 244,
+    "pdf_page": 252,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p244-3",
+    "name": "用盘铣刀铣螺纹机动时间（表6.2-14）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{l + l_1 + l_2}{f} \\frac{\\pi d}{f_{\\mathrm{c}} \\cos\\beta} iq",
+    "formula_plain": "T_j = ((l + l_1 + l_2) / f) * ((π * d) / (f_c * cosβ)) * i * q",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "l", "meaning": "螺纹长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度，(1~3)P", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度，(0.5~2)P（用定位器时 l_2 = 0）", "unit": "mm"},
+      {"symbol": "P", "meaning": "工件螺纹螺距", "unit": "mm"},
+      {"symbol": "f", "meaning": "工件每转进给量，等于螺距 P", "unit": "mm/r"},
+      {"symbol": "d", "meaning": "螺纹大径", "unit": "mm"},
+      {"symbol": "f_c", "meaning": "螺纹铣刀沿螺纹展开线的进给量（见 HF-p244-4）", "unit": "mm/min"},
+      {"symbol": "β", "meaning": "螺纹的螺旋角", "unit": "°"},
+      {"symbol": "i", "meaning": "使用工具的次数", "unit": "无量纲"},
+      {"symbol": "q", "meaning": "螺纹的线数", "unit": "无量纲"}
+    ],
+    "conditions": "l_1 = (1~3)P；l_2 = (0.5~2)P；用定位器时 l_2 = 0。",
+    "book_page": 244,
+    "pdf_page": 252,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p244-4",
+    "name": "螺纹铣刀沿螺纹展开线进给量（表6.2-14）",
+    "formula_latex": "f_{\\mathrm{c}} = f_z z n_{\\mathrm{c}}",
+    "formula_plain": "f_c = f_z * z * n_c",
+    "symbols": [
+      {"symbol": "f_c", "meaning": "螺纹铣刀沿螺纹展开线的进给量", "unit": "mm/min"},
+      {"symbol": "f_z", "meaning": "螺纹铣刀每齿进给量", "unit": "mm/z"},
+      {"symbol": "z", "meaning": "螺纹铣刀齿数", "unit": "无量纲"},
+      {"symbol": "n_c", "meaning": "螺纹铣刀每分钟转数", "unit": "r/min"}
+    ],
+    "conditions": "适用于用盘铣刀铣螺纹。",
+    "book_page": 244,
+    "pdf_page": 252,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p244-5",
+    "name": "用旋风切削头切削螺纹和用单线砂轮磨螺纹机动时间（表6.2-14）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{L}{fn}i = \\frac{l + l_1 + l_2}{fn}i",
+    "formula_plain": "T_j = (L / (f * n)) * i = ((l + l_1 + l_2) / (f * n)) * i",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "L", "meaning": "总行程长度（L = l + l_1 + l_2）", "unit": "mm"},
+      {"symbol": "l", "meaning": "螺纹长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "切入长度，(2~3)P", "unit": "mm"},
+      {"symbol": "l_2", "meaning": "切出长度，(1~2)P（用定位器磨削时 l_2 = 0）", "unit": "mm"},
+      {"symbol": "P", "meaning": "工件螺纹螺距", "unit": "mm"},
+      {"symbol": "f", "meaning": "工件每转进给量，等于螺距 P", "unit": "mm/r"},
+      {"symbol": "n", "meaning": "工件每分钟转速（旋风切削时见 HF-p244-6）", "unit": "r/min"},
+      {"symbol": "i", "meaning": "行程/走刀次数（单线砂轮磨螺纹时见 HF-p244-7）", "unit": "无量纲"}
+    ],
+    "conditions": "l_1 = (2~3)P；l_2 = (1~2)P；用定位器磨削时 l_2 = 0。",
+    "book_page": 244,
+    "pdf_page": 252,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p244-6",
+    "name": "旋风切削螺纹工件每分钟转速（表6.2-14）",
+    "formula_latex": "n = \\frac{f_0 n_{\\mathrm{c}} z_{\\mathrm{c}}}{\\pi d}",
+    "formula_plain": "n = (f_0 * n_c * z_c) / (π * d)",
+    "symbols": [
+      {"symbol": "n", "meaning": "工件每分钟转速", "unit": "r/min"},
+      {"symbol": "f_0", "meaning": "旋风切削头或工件在刀具每转时的进给量", "unit": "mm/r"},
+      {"symbol": "n_c", "meaning": "刀具每分钟转数", "unit": "r/min"},
+      {"symbol": "z_c", "meaning": "旋风切削头的切刀数", "unit": "无量纲"},
+      {"symbol": "d", "meaning": "螺纹大径", "unit": "mm"}
+    ],
+    "conditions": "适用于用旋风切削头切削螺纹（见表6.2-14）。",
+    "book_page": 244,
+    "pdf_page": 252,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p244-7",
+    "name": "用单线砂轮磨螺纹行程次数（表6.2-14）",
+    "formula_latex": "i = \\frac{z_{\\mathrm{b}}}{a_{\\mathrm{p}}} + i_1",
+    "formula_plain": "i = z_b / a_p + i_1",
+    "symbols": [
+      {"symbol": "i", "meaning": "磨削行程次数", "unit": "无量纲"},
+      {"symbol": "z_b", "meaning": "螺纹中径的单面磨削余量", "unit": "mm"},
+      {"symbol": "a_p", "meaning": "横向进给量（切深）", "unit": "mm"},
+      {"symbol": "i_1", "meaning": "停止横向进给后的行程次数", "unit": "无量纲"}
+    ],
+    "conditions": "用单线砂轮磨螺纹时：粗磨时 i_1 = 0，精磨时 i_1 = 1~2。",
+    "book_page": 244,
+    "pdf_page": 252,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p245-1",
+    "name": "拉削机动时间（l_P 已知，表6.2-15）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{l_{\\mathrm{P}} + l + l_1}{1000v} i",
+    "formula_plain": "T_j = ((l_P + l + l_1) / (1000 * v)) * i",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "l_P", "meaning": "拉刀工作部分长度（下标为大写正体 P）", "unit": "mm"},
+      {"symbol": "l", "meaning": "工件拉削表面长度", "unit": "mm"},
+      {"symbol": "l_1", "meaning": "附加长度/超出长度（5~10）", "unit": "mm"},
+      {"symbol": "v", "meaning": "拉削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）", "unit": "原文未注单位"},
+      {"symbol": "i", "meaning": "原文未在本表备注中定义（常规含义为拉削行程/使用刀具次数）", "unit": "原文未注单位"}
+    ],
+    "conditions": "适用于 l_P 已知时；l_1 = 5~10；l_P 确定见 HF-p245-2。",
+    "book_page": 245,
+    "pdf_page": 253,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p245-2",
+    "name": "拉刀工作部分长度、齿数与齿距（表6.2-15）",
+    "formula_latex": "l_1 = 5 \\sim 10; \\quad l_{\\mathrm{P}} = (z_1 + z_2)P, \\quad z_1 = \\frac{z_{\\mathrm{b}}}{f_z}; \\quad z_2 = \\frac{l}{P} + 2; \\quad P = A\\sqrt{l}, \\quad A = 1.5 \\sim 2.5",
+    "formula_plain": "l_1 = 5~10; l_P = (z_1 + z_2) * P; z_1 = z_b / f_z; z_2 = l / P + 2; P = A * sqrt(l); A = 1.5~2.5",
+    "symbols": [
+      {"symbol": "l_1", "meaning": "附加/超出长度", "unit": "mm"},
+      {"symbol": "l_P", "meaning": "拉刀工作部分长度", "unit": "mm"},
+      {"symbol": "z_1", "meaning": "切削刀齿的齿数", "unit": "无量纲"},
+      {"symbol": "z_2", "meaning": "校准刀齿的齿数", "unit": "无量纲"},
+      {"symbol": "z_b", "meaning": "单面加工余量", "unit": "mm"},
+      {"symbol": "f_z", "meaning": "拉刀每齿进给量", "unit": "mm/z"},
+      {"symbol": "l", "meaning": "工件拉削表面长度", "unit": "mm"},
+      {"symbol": "P", "meaning": "拉刀的齿距", "unit": "mm"},
+      {"symbol": "A", "meaning": "系数（1.5~2.5）", "unit": "无量纲"}
+    ],
+    "conditions": "用于表6.2-15 中拉刀工作部分长度 l_P 及其齿数/齿距估算，A = 1.5~2.5。",
+    "book_page": 245,
+    "pdf_page": 253,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p245-3",
+    "name": "拉削机动时间（l_P 未知，表6.2-15）",
+    "formula_latex": "T_{\\mathrm{j}} = \\frac{z_{\\mathrm{b}} l \\eta k}{1000 v f_z z}, \\quad z = \\frac{l}{P}",
+    "formula_plain": "T_j = (z_b * l * η * k) / (1000 * v * f_z * z); z = l / P",
+    "symbols": [
+      {"symbol": "T_j", "meaning": "机动时间", "unit": "min"},
+      {"symbol": "z_b", "meaning": "单面加工余量", "unit": "mm"},
+      {"symbol": "l", "meaning": "工件拉削表面长度", "unit": "mm"},
+      {"symbol": "η", "meaning": "考虑校准部分长度的系数（1.17~1.25；无校准部分时 η=1）", "unit": "无量纲"},
+      {"symbol": "k", "meaning": "考虑机床返回行程的系数（1.14~1.5）", "unit": "无量纲"},
+      {"symbol": "v", "meaning": "拉削速度（原文未在本表备注中显式定义单位，由系数 1000 推知为 m/min）", "unit": "原文未注单位"},
+      {"symbol": "f_z", "meaning": "拉刀每齿进给量", "unit": "mm/z"},
+      {"symbol": "z", "meaning": "拉刀同时工作的齿数（z = l/P）", "unit": "无量纲"},
+      {"symbol": "P", "meaning": "拉刀的齿距", "unit": "mm"}
+    ],
+    "conditions": "当 l_P 未知时适用；η=1.17~1.25（无校准部分时 η=1）；k=1.14~1.5；z=l/P。",
+    "book_page": 245,
+    "pdf_page": 253,
+    "modules": ["M6"]
+  }
+]

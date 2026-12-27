@@ -1,0 +1,128 @@
+[
+  {
+    "formula_id": "HF-p43-1",
+    "name": "锻件形状复杂系数",
+    "formula_latex": "S = m_{\\mathrm{i}} / m_{\\mathrm{N}}",
+    "formula_plain": "S = m_i / m_N",
+    "symbols": [
+      {
+        "symbol": "S",
+        "meaning": "锻件形状复杂系数（无量纲，分 S1~S4 级）",
+        "unit": "无量纲"
+      },
+      {
+        "symbol": "m_i",
+        "meaning": "锻件质量",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "m_N",
+        "meaning": "相应的锻件外廓包容体质量（与 m_i 同单位）",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "原文未注明",
+    "book_page": 43,
+    "pdf_page": 51,
+    "modules": [
+      "M2"
+    ]
+  },
+  {
+    "formula_id": "HF-p43-2",
+    "name": "圆形锻件外廓包容体质量",
+    "formula_latex": "m_{\\mathrm{N}} = \\frac{1}{4}\\pi d^2 h \\rho",
+    "formula_plain": "m_N = (1/4) * π * d^2 * h * ρ",
+    "symbols": [
+      {
+        "symbol": "m_N",
+        "meaning": "锻件外廓包容体质量",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "d",
+        "meaning": "包容圆形锻件最大轮廓圆柱体直径（见图2.2-5）",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "h",
+        "meaning": "包容圆形锻件最大轮廓圆柱体高度（见图2.2-5）",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "ρ",
+        "meaning": "钢材密度（7.85g/cm³）",
+        "unit": "g/cm³"
+      }
+    ],
+    "conditions": "圆形锻件（图2.2-5）；计算时 d、h 单位应与 ρ（g/cm³）匹配换算",
+    "book_page": 43,
+    "pdf_page": 51,
+    "modules": [
+      "M2"
+    ]
+  },
+  {
+    "formula_id": "HF-p43-3",
+    "name": "非圆形锻件外廓包容体质量",
+    "formula_latex": "m_{\\mathrm{N}} = l b h \\rho",
+    "formula_plain": "m_N = l * b * h * ρ",
+    "symbols": [
+      {
+        "symbol": "m_N",
+        "meaning": "锻件外廓包容体质量",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "l",
+        "meaning": "包容非圆形锻件最大轮廓长方体长度（见图2.2-6）",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "b",
+        "meaning": "包容非圆形锻件最大轮廓长方体宽度（见图2.2-6）",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "h",
+        "meaning": "包容非圆形锻件最大轮廓长方体高度（见图2.2-6）",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "ρ",
+        "meaning": "钢材密度（7.85g/cm³）",
+        "unit": "g/cm³"
+      }
+    ],
+    "conditions": "非圆形锻件（图2.2-6）；计算时 l、b、h 单位应与 ρ（g/cm³）匹配换算",
+    "book_page": 43,
+    "pdf_page": 51,
+    "modules": [
+      "M2"
+    ]
+  },
+  {
+    "formula_id": "HF-p45-1",
+    "name": "错差",
+    "formula_latex": "\\text{错差} = \\frac{l_1 - l_2}{2} \\text{ 或 } \\frac{b_1 - b_2}{2}",
+    "formula_plain": "错差 = (l_1 - l_2)/2 或 (b_1 - b_2)/2",
+    "symbols": [
+      {
+        "symbol": "l_1、b_1",
+        "meaning": "平行于分模线最大投影长度、宽度",
+        "unit": "原文未注单位"
+      },
+      {
+        "symbol": "l_2、b_2",
+        "meaning": "平行于分模线最小投影长度、宽度",
+        "unit": "原文未注单位"
+      }
+    ],
+    "conditions": "锻件在分模线上、下两部分对应点所偏移的距离（图2.2-9）；错差公差由表2.2-14或表2.2-15确定，其应用与其他公差无关",
+    "book_page": 45,
+    "pdf_page": 53,
+    "modules": [
+      "M2"
+    ]
+  }
+]

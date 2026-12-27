@@ -1,0 +1,50 @@
+[
+  {
+    "formula_id": "HF-p252-1",
+    "name": "磨床单件定额清除工作台切屑时间换算",
+    "formula_latex": "t_{\\text{单件清屑}} = \\frac{t_{\\text{清屑}}}{n} = \\frac{0.18}{n}",
+    "formula_plain": "t_单件清屑 = t_清屑 / n = 0.18 / n",
+    "symbols": [
+      {
+        "symbol": "t_单件清屑",
+        "meaning": "计入单件定额的清除工作台切屑时间（min）"
+      },
+      {
+        "symbol": "t_清屑",
+        "meaning": "清除工作台切屑时间，表6.3-15（续）给值 0.18 min"
+      },
+      {
+        "symbol": "n",
+        "meaning": "同时磨削件数（原文未注单位）"
+      }
+    ],
+    "conditions": "磨床计算单件定额时（摘自表6.3-15（续）注3：“计算单件定额时，清除工作台切屑时间除以同时磨削件数。”）",
+    "book_page": 252,
+    "pdf_page": 260,
+    "modules": ["M6"]
+  },
+  {
+    "formula_id": "HF-p255-1",
+    "name": "多刀半自动车床和仿形车床工件调头或松开转动一定角度时间",
+    "formula_latex": "t_{\\text{调头/转角}} = 0.60 \\times (t_{\\text{装夹}} + t_{\\text{松卸}})",
+    "formula_plain": "t_调头/转角 = 0.60 * (t_装夹 + t_松卸)",
+    "symbols": [
+      {
+        "symbol": "t_调头/转角",
+        "meaning": "工件调头或松开转动一定角度的时间（min）"
+      },
+      {
+        "symbol": "t_装夹",
+        "meaning": "一次装夹工件时间（min，见表6.3-24）"
+      },
+      {
+        "symbol": "t_松卸",
+        "meaning": "一次松卸工件时间（min，见表6.3-25）"
+      }
+    ],
+    "conditions": "多刀半自动车床和仿形车床加工时（摘自表6.3-24 注3：“工件调头或松开转动一定角度的时间，按一次装夹、一次松卸时间之和的 60% 计算。”）",
+    "book_page": 255,
+    "pdf_page": 263,
+    "modules": ["M6"]
+  }
+]

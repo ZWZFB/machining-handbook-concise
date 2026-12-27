@@ -1,0 +1,24 @@
+[
+  {
+    "formula_id": "HF-p138-1",
+    "name": "无空刀槽粗柄带颈丝锥螺纹部分长度尺寸",
+    "formula_latex": "l + (l_1 - l) / 2",
+    "formula_plain": "l + (l1 - l)/2",
+    "symbols": [
+      {
+        "symbol": "l",
+        "meaning": "表3.1-49中带空刀槽时的螺纹部分长度",
+        "unit": "mm"
+      },
+      {
+        "symbol": "l1",
+        "meaning": "表3.1-49中丝锥前端至颈部末端（柄部起点）的长度",
+        "unit": "mm"
+      }
+    ],
+    "conditions": "表3.1-49注：允许无空刀槽，无空刀槽时适用",
+    "book_page": 138,
+    "pdf_page": 146,
+    "modules": ["M3"]
+  }
+]
